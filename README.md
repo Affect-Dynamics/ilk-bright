@@ -1,4 +1,4 @@
-# Affect Dynamics - Meridian
+# Affect Dynamics - ilk
 
 **Reasoning-intensive retrieval powered by ilk and TypeSafe Jev.**
 
