@@ -5,7 +5,7 @@ import {parseArgs} from 'node:util';
 import {fileURLToPath} from 'node:url';
 import {performance} from 'node:perf_hooks';
 import {TASKS,indexDocs,rank,queryTerms,metrics,makeJev,rerank} from './bright.js';
-import {CAPABILITIES,discoverCapabilities,capabilityRank,facetRank,enhancedDocs,codeTokens,protectedMerge} from './capabilities.js';
+import {CAPABILITIES,discoverCapabilities,capabilityRank,facetRank,deterministicFacetRank,enhancedDocs,codeTokens,protectedMerge} from './capabilities.js';
 export const ARMS=['bm25_100','bm25_200','lexical','capability','facets','both','allocation_90_10'];
 const ids=rs=>rs.map(r=>r.id);
 const unique=rs=>[...new Map(rs.map(r=>[r.id,r])).values()];
@@ -18,11 +18,11 @@ export function allocate90_10(base,lexical,capability,extended,budget=200){
  const backfilled=protectedMerge(filled,[lexical,capability,extended],Math.max(0,budget-filled.length));
  return {rows:backfilled,fallback:backfilled.length-filled.length,capabilitySeats:reserved.length-base.length,lexicalSeats:filled.length-reserved.length};
 }
-export function generatePools(idx,ex,q,excluded,probs,{baseSize=100,budget=200}={}){
+export function generatePools(idx,ex,q,excluded,probs,{baseSize=100,budget=200,offline=false}={}){
  const extended=rank(idx,queryTerms(q),excluded,budget),base=extended.slice(0,baseSize);
  const lexical=rank(ex,new Map([...new Set(codeTokens(q))].map(t=>[t,1])),excluded,budget);
  const cap=capabilityRank(ex,probs,excluded,budget);
- const facets=facetRank(ex,q,probs,excluded,budget);
+ const facets=offline?deterministicFacetRank(ex,q,excluded,budget):facetRank(ex,q,probs,excluded,budget);
  const pools={bm25_100:base,bm25_200:extended},fallback={bm25_100:0,bm25_200:0};
  for(const [name,channels] of [['lexical',[lexical]],['capability',[cap]],['facets',[facets]],['both',[cap,lexical]]]){
   const raw=protectedMerge(base,channels,budget-baseSize);
@@ -36,9 +36,10 @@ export function candidateStats(rows,gold,base){const g=new Set(gold.map(String))
 export function uniqueContribution(channels,base,gold){const g=new Set(gold.map(String)),b=new Set(ids(base)),l=new Set(ids(channels.lexical)),c=new Set(ids(channels.capability));const only=(a,other)=>[...a].filter(id=>g.has(id)&&!b.has(id)&&!other.has(id));return {lexicalOnly:only(l,c),capabilityOnly:only(c,l),shared:[...l].filter(id=>g.has(id)&&!b.has(id)&&c.has(id)),lexicalRescue:!base.some(r=>g.has(r.id))&&[...l].some(id=>g.has(id))&&! [...c].some(id=>g.has(id)),capabilityRescue:!base.some(r=>g.has(r.id))&&[...c].some(id=>g.has(id))&&! [...l].some(id=>g.has(id))};}
 export async function runQuery(idx,ex,e,jev,{probs,batch=10,offline=false,baseSize=100,budget=200,blind=false}={}){
  const start=performance.now(),log=[],q=e.query,excluded=e.excluded_ids||[];
- if(!probs){if(offline)throw Error('Offline mode requires saved capability probabilities');probs=await discoverCapabilities(q,jev,log);}
+ if(!probs&&!offline)probs=await discoverCapabilities(q,jev,log);
+ if(!probs)probs=Object.fromEntries(CAPABILITIES.map(([id])=>[id,0]));
  if(!CAPABILITIES.every(([id])=>Number.isFinite(probs[id])&&probs[id]>=0&&probs[id]<=1))throw Error('Incomplete capability probabilities');
- const {pools,channels,fallback,allocation}=generatePools(idx,ex,q,excluded,probs,{baseSize,budget});
+ const {pools,channels,fallback,allocation}=generatePools(idx,ex,q,excluded,probs,{baseSize,budget,offline});
  const union=unique(ARMS.flatMap(a=>pools[a])).sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
  let judged=new Map();
  if(!offline){
@@ -46,7 +47,7 @@ export async function runQuery(idx,ex,e,jev,{probs,batch=10,offline=false,baseSi
   else{const rr=await rerank(idx,q,union,jev,log,batch);judged=new Map(rr.map(r=>[r.id,r.jev]));}
  }
  // Gold is accessed only after candidate selection and judgments are complete.
- const gold=e.gold_ids;const arms={};for(const name of ARMS){const rows=pools[name];const stats=candidateStats(rows,gold,pools.bm25_100);const ranked=offline?null:rows.map((r,i)=>({...r,prior:i,jev:judged.get(r.id)})).sort((a,b)=>b.jev-a.jev||a.prior-b.prior).slice(0,100);arms[name]={...stats,fallback:fallback[name],candidateIds:ids(rows),metrics:ranked?metrics(ranked,gold):null,rankedIds:ranked?ids(ranked):null};}
+ const gold=e.gold_ids;const arms={};for(const name of ARMS){const rows=pools[name];const stats=candidateStats(rows,gold,pools.bm25_100);const ranked=offline?rows.slice().sort((a,b)=>(b.score??0)-(a.score??0)||a.id.localeCompare(b.id)).slice(0,100):rows.map((r,i)=>({...r,prior:i,jev:judged.get(r.id)})).sort((a,b)=>b.jev-a.jev||a.prior-b.prior).slice(0,100);arms[name]={...stats,fallback:fallback[name],candidateIds:ids(rows),metrics:metrics(ranked,gold),rankedIds:ids(ranked)};}
  return {id:String(e.id),query:q,gold,probs,arms,allocation,channels:Object.fromEntries(Object.entries(channels).map(([k,v])=>[k,ids(v)])),unique:uniqueContribution(channels,pools.bm25_100,gold),unionSize:union.length,judgments:Object.fromEntries(judged),posts:log.length,questions:log.reduce((n,r)=>n+r.count,0),ms:performance.now()-start,audit:log};
 }
 export function summarize(rows){const arms={};for(const a of ARMS){const r=rows.map(x=>x.arms[a]);arms[a]={meanCandidates:mean(r.map(x=>x.size)),recall:mean(r.map(x=>x.recall)),oracle:mean(r.map(x=>x.oracle)),addedGold:r.reduce((n,x)=>n+x.addedGold,0),rescued:r.filter(x=>x.rescued).length,empty:r.filter(x=>!x.goldHits).length,fallback:r.reduce((n,x)=>n+x.fallback,0),ndcg10:r[0].metrics?mean(r.map(x=>x.metrics.ndcg10)):null,recall100:r[0].metrics?mean(r.map(x=>x.metrics.recall100)):null,mrr100:r[0].metrics?mean(r.map(x=>x.metrics.mrr100)):null};}return {queries:rows.length,arms,unique:{lexicalOnly:rows.reduce((n,r)=>n+r.unique.lexicalOnly.length,0),capabilityOnly:rows.reduce((n,r)=>n+r.unique.capabilityOnly.length,0),shared:rows.reduce((n,r)=>n+r.unique.shared.length,0),lexicalRescue:rows.filter(r=>r.unique.lexicalRescue).length,capabilityRescue:rows.filter(r=>r.unique.capabilityRescue).length},posts:rows.reduce((n,r)=>n+r.posts,0),questions:rows.reduce((n,r)=>n+r.questions,0),meanMs:mean(rows.map(r=>r.ms)),meanUnion:mean(rows.map(r=>r.unionSize))};}
