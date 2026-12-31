@@ -6,7 +6,7 @@
 
 ## Benchmark results
 
-Meridian achieved **28.99 nDCG@10** on the full BRIGHT short-document benchmark using enhanced lexical retrieval and Jev relevance judgments. BRIGHT's official metric function reproduced our local scores across all twelve datasets for both evaluated configurations. This is a locally validated result, not yet an accepted leaderboard entry.
+Meridian achieved **28.99 nDCG@10** on the full BRIGHT short-document benchmark using enhanced lexical retrieval and Jev relevance judgments. The result placed **21st on the official BRIGHT leaderboard**. BRIGHT's official metric function reproduced our local scores across all twelve datasets for both evaluated configurations.
 
 | Configuration | Macro nDCG@10 (×100) |
 |---|---:|
@@ -71,3 +71,12 @@ See [EVALUATION.md](EVALUATION.md) for the official metric validation, score exp
 - [Development history](docs/development-history.md): earlier versions and experimental notes
 
 Benchmark corpus, credentials, full reports and generated score files are excluded from Git.
+
+
+## Contact
+
+Affect Dynamics  
+Jonathan Turner, President – Systems Architect  
+Email: [jon@affectdynamics.ad](mailto:jon@affectdynamics.ad)  
+GitHub: [@jonaffdyn](https://github.com/jonaffdyn)  
+Website: [affectdynamics.ad](https://affectdynamics.ad)
