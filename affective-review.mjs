@@ -35,7 +35,12 @@ async function main() {
     for(const e of examples){const id=`${task}:${e.id}`; if(artifact.reviews[id])continue;
       const response=await fetch(`${base}/chat/completions`,{method:'POST',headers:{Authorization:`Bearer ${key}`,'Content-Type':'application/json'},body:JSON.stringify({model,temperature,max_tokens:Number(process.env.AFFECTIVE_MAX_TOKENS||1200),response_format:{type:'json_object'},messages:[{role:'system',content:'Apply the Affective Method to clarify the information need for retrieval. Do not answer the query and do not invent facts. Return JSON with actual_question (one concise sentence), evidence_types (2-5 short evidence categories), and facets (2-8 concise, distinct search intents phrased with useful retrieval terms). Preserve the original domain-specific meaning.'},{role:'user',content:JSON.stringify({query_id:String(e.id),query:e.query})}]})});
       const body=await response.json(); if(!response.ok)throw Error(`Model HTTP ${response.status}: ${JSON.stringify(body).slice(0,500)}`);
-      let parsed; try{parsed=JSON.parse(body.choices?.[0]?.message?.content??'');}catch{throw Error(`Model returned invalid JSON for ${id}`);}
+      const content=body.choices?.[0]?.message?.content??''; let parsed;
+      try { parsed=JSON.parse(content); } catch {
+        const start=content.indexOf('{'), end=content.lastIndexOf('}');
+        if(start>=0&&end>start)try{parsed=JSON.parse(content.slice(start,end+1));}catch{}
+        if(!parsed)throw Error(`Model returned invalid JSON for ${id}: ${String(content).slice(0,300)}`);
+      }
       artifact.reviews[id]={task,query_id:String(e.id),query:e.query,...validate(parsed,id)};
       await fs.mkdir(path.dirname(output),{recursive:true}); await fs.writeFile(output+'.tmp',JSON.stringify(artifact,null,2)+'\n'); await fs.rename(output+'.tmp',output);
       console.log(`Reviewed ${id}`);
