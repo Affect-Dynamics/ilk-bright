@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = path.resolve(process.argv[2] || 'round-two-nojev');
-const arms = ['bm25_100', 'bm25_200', 'lexical', 'facets'];
+const arms = ['bm25_100', 'bm25_200', 'lexical', 'lexical_rrf', 'facets'];
 const files = fs.readdirSync(root).map(task => path.join(root, task, `${task}-isolation-summary.json`)).filter(fs.existsSync);
 const rows = files.map(file => JSON.parse(fs.readFileSync(file, 'utf8')));
 if (!rows.length) throw Error(`No isolation summaries found in ${root}`);
