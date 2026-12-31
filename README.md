@@ -56,6 +56,16 @@ node suite.js --cache data --out suite-blind-repro
 
 The runner downloads BRIGHT data, evaluates all twelve tasks sequentially, and checkpoints reports. Repeat the identical command to resume. Default child heap is 8192 MB; use --heap 4096 if appropriate. The original run used dataset revision main, frozen v0.4.1 isolation logic and the v0.4.2 suite wrapper. Existing cache files are reused; use a fresh cache to pin a different revision. The checked-in summaries are historical results, not resume checkpoints.
 
+## Generate the frozen Affective review
+
+Copy `.env.example` to `.env` and set `AFFECTIVE_BASE_URL`, `AFFECTIVE_MODEL`, and `AFFECTIVE_API_KEY`. Download the BRIGHT examples with `node bulk.js --task biology --cache data --revision main`, then generate one task or all tasks:
+
+```bash
+node affective-review.mjs --task biology --cache data --out affective-facets.json
+```
+
+The generator reviews each query independently, validates the JSON response, and checkpoints after every query. Rerunning resumes the artifact. The model is used only to create this frozen input; retrieval can consume it without a model call.
+
 ## Evaluation
 
 See [EVALUATION.md](EVALUATION.md) for the official metric validation, score export commands, limitations and reproduction steps. The retrieval engine is Node.js; Python is needed only to run BRIGHT's official metric function.
