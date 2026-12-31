@@ -5,8 +5,8 @@ import {parseArgs} from 'node:util';
 import {fileURLToPath} from 'node:url';
 import {performance} from 'node:perf_hooks';
 import {TASKS,indexDocs,rank,queryTerms,metrics,makeJev,rerank} from './bright.js';
-import {CAPABILITIES,discoverCapabilities,capabilityRank,enhancedDocs,codeTokens,protectedMerge} from './capabilities.js';
-export const ARMS=['bm25_100','bm25_200','lexical','capability','both','allocation_90_10'];
+import {CAPABILITIES,discoverCapabilities,capabilityRank,facetRank,enhancedDocs,codeTokens,protectedMerge} from './capabilities.js';
+export const ARMS=['bm25_100','bm25_200','lexical','capability','facets','both','allocation_90_10'];
 const ids=rs=>rs.map(r=>r.id);
 const unique=rs=>[...new Map(rs.map(r=>[r.id,r])).values()];
 const digest=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
@@ -22,8 +22,9 @@ export function generatePools(idx,ex,q,excluded,probs,{baseSize=100,budget=200}=
  const extended=rank(idx,queryTerms(q),excluded,budget),base=extended.slice(0,baseSize);
  const lexical=rank(ex,new Map([...new Set(codeTokens(q))].map(t=>[t,1])),excluded,budget);
  const cap=capabilityRank(ex,probs,excluded,budget);
+ const facets=facetRank(ex,q,probs,excluded,budget);
  const pools={bm25_100:base,bm25_200:extended},fallback={bm25_100:0,bm25_200:0};
- for(const [name,channels] of [['lexical',[lexical]],['capability',[cap]],['both',[cap,lexical]]]){
+ for(const [name,channels] of [['lexical',[lexical]],['capability',[cap]],['facets',[facets]],['both',[cap,lexical]]]){
   const raw=protectedMerge(base,channels,budget-baseSize);
   pools[name]=protectedMerge(raw,[extended],Math.max(0,budget-raw.length));fallback[name]=pools[name].length-raw.length;
  }
