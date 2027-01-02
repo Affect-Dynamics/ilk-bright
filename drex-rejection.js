@@ -110,6 +110,7 @@ export async function run({task='economics',data='data',queries=Array.from({leng
   row.tournament=[];
   if(!row.fullPending){
    while(finalists.length>1){
+    const finalRound=finalists.length<=fullGroup;
     const next=[];
     for(let i=0;i<finalists.length;i+=fullGroup){
      const group=finalists.slice(i,i+fullGroup);
@@ -132,7 +133,7 @@ export async function run({task='economics',data='data',queries=Array.from({leng
       if(!p)throw Error('Missing tournament probabilities');
       const ranked=subset.map((x,j)=>({id:x.doc.id,probability:p['d'+j]})).sort((a,b)=>b.probability-a.probability);
       row.tournament.push({ids:subset.map(x=>x.doc.id),ranked});
-      winners.push(...ranked.slice(0,Math.min(advance,ranked.length)).map(r=>subset.find(x=>x.doc.id===r.id)));
+      winners.push(...ranked.slice(0,finalRound?1:Math.min(advance,ranked.length)).map(r=>subset.find(x=>x.doc.id===r.id)));
      }
      if(row.tournamentPending)break;
      next.push(...winners);
@@ -141,7 +142,7 @@ export async function run({task='economics',data='data',queries=Array.from({leng
     if(next.length>=finalists.length){row.tournamentStalled=true;row.finalists=next.map(x=>x.doc.id);break;}
     finalists=next;
    }
-   if(!row.tournamentPending&&!row.winner&&finalists.length===1){row.winner=finalists[0].doc.id;row.winnerGold=gold.has(stem(row.winner));}
+   if(!row.tournamentPending&&!row.tournamentStalled&&finalists.length===1){row.winner=finalists[0].doc.id;row.winnerGold=gold.has(stem(row.winner));}
   }
   rows.push(row);
   console.log(JSON.stringify({queryIndex:qi,negativeCeiling,cutoff,retained:row.retained,goldRetained:row.goldRetained,fullGroups:row.fullGroups.length,calls}));
