@@ -83,7 +83,7 @@ async function main() {
         state:{query:ex.query,document_id:doc.id,document:firstParagraph(doc.content)},
         questions:{relevance:{
           type:'noul',
-          instructions:'Does this article's opening paragraph indicate that the article is relevant to the query? Judge relevance to the query, not surface keyword overlap.',
+          instructions:"Does this article's opening paragraph indicate that the article is relevant to the query? Judge relevance to the query, not surface keyword overlap.",
           criteria:{true:'The article appears relevant to the query.',false:'The article appears irrelevant to the query.'}
         }}
       };
