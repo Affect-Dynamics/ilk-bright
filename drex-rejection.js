@@ -43,7 +43,7 @@ function shortPayload(query,items){
 function fullPayload(query,items){
  return {model:'nace-ai/drex-v2.0',state:{query,instructions:'Rank original full documents by strength of evidence for this query. All candidate texts are complete, not chunks.'},questions:{best:{type:'choice',instructions:'Which complete document provides the strongest evidence?',criteria:Object.fromEntries(items.map((item,i)=>['d'+i,'Document ID: '+item.doc.id+'\n\n'+item.doc.content]))}}};
 }
-export async function run({task='economics',data='data',queries=[1,2,3],shortBatch=12,negatives=6,margin=0.02,floor=12,fullGroup=5,requestCap=200,out='drex-rejection.json'}={}){
+export async function run({task='economics',data='data',queries=[1,2,3],shortBatch=12,negatives=6,margin=0.2,floor=12,fullGroup=5,requestCap=200,shortOnly=false,out='drex-rejection.json'}={}){
  const [docs,examples]=await Promise.all([read(path.join(data,'long',task+'-long_documents.jsonl')),read(path.join(data,task+'-examples.jsonl'))]);
  const descriptions=docs.map(doc=>({doc,summary:synopsis(doc)}));
  const corpusIds=new Set(docs.map(d=>stem(d.id)));
@@ -68,7 +68,8 @@ export async function run({task='economics',data='data',queries=[1,2,3],shortBat
   if(!controlScores.length){rows.push(row);break;}
   const negativeCeiling=Math.max(...controlScores);
   // Margin is deliberately subtracted to retain borderline documents.
-  const cutoff=Math.max(0,negativeCeiling-margin);
+  if(!(margin>=0&&margin<1))throw Error('margin must be between 0 (inclusive) and 1 (exclusive)');
+  const cutoff=negativeCeiling*(1-margin);
   const candidates=scored.filter(x=>!x.control).sort((a,b)=>b.score-a.score||a.doc.id.localeCompare(b.doc.id));
   const retained=candidates.filter(x=>x.score>=cutoff);
   const kept=new Set(retained.map(x=>x.doc.id));
@@ -79,7 +80,7 @@ export async function run({task='economics',data='data',queries=[1,2,3],shortBat
   row.goldInCorpus=[...gold].filter(id=>corpusIds.has(id)).length;
   row.goldRetained=retained.filter(x=>gold.has(stem(x.doc.id))).length;
   row.shortRanked=candidates.map((x,i)=>({id:x.doc.id,rank:i+1,yes:x.score,retained:kept.has(x.doc.id),gold:gold.has(stem(x.doc.id))}));
-  if(pending){rows.push(row);break;}
+  if(pending||shortOnly){rows.push(row);await fs.writeFile(out,JSON.stringify({task,queries,requestCap,requests:calls,rows,note:'Short-stage diagnostic; full document ranking not run.'},null,2)+'\n');if(pending)break;continue;}
   // Full-document groups never discard a surviving document. On context errors, split
   // the group and enqueue both halves. Each survivor is evaluated when budget permits.
   const queue=[];for(let i=0;i<retained.length;i+=fullGroup)queue.push(retained.slice(i,i+fullGroup));
@@ -109,7 +110,7 @@ export async function run({task='economics',data='data',queries=[1,2,3],shortBat
  await fs.writeFile(out,JSON.stringify(report,null,2)+'\n');return report;
 }
 async function main(){
- const {values:v}=parseArgs({options:{task:{type:'string',default:'economics'},data:{type:'string',default:'data'},queries:{type:'string',default:'1,2,3'},'short-batch':{type:'string',default:'12'},negatives:{type:'string',default:'6'},margin:{type:'string',default:'0.02'},floor:{type:'string',default:'12'},'full-group':{type:'string',default:'5'},'request-cap':{type:'string',default:'200'},out:{type:'string',default:'drex-rejection.json'}}});
- await run({task:v.task,data:v.data,queries:v.queries.split(',').map(Number),shortBatch:Number(v['short-batch']),negatives:Number(v.negatives),margin:Number(v.margin),floor:Number(v.floor),fullGroup:Number(v['full-group']),requestCap:Number(v['request-cap']),out:v.out});
+ const {values:v}=parseArgs({options:{task:{type:'string',default:'economics'},data:{type:'string',default:'data'},queries:{type:'string',default:'1,2,3'},'short-batch':{type:'string',default:'12'},negatives:{type:'string',default:'6'},margin:{type:'string',default:'0.02'},floor:{type:'string',default:'12'},'full-group':{type:'string',default:'5'},'request-cap':{type:'string',default:'200'},'short-only':{type:'boolean',default:false},out:{type:'string',default:'drex-rejection.json'}}});
+ await run({task:v.task,data:v.data,queries:v.queries.split(',').map(Number),shortBatch:Number(v['short-batch']),negatives:Number(v.negatives),margin:Number(v.margin),floor:Number(v.floor),fullGroup:Number(v['full-group']),requestCap:Number(v['request-cap']),shortOnly:v['short-only'],out:v.out});
 }
 if(process.argv[1]&&import.meta.url===new URL('file://'+path.resolve(process.argv[1])).href)main().catch(e=>{console.error(e);process.exitCode=1;});
