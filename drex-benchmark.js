@@ -11,14 +11,25 @@ const read=async file=>(await fs.readFile(file,'utf8')).trim().split(/\r?\n/).fi
 const mean=(rows,key)=>rows.reduce((sum,r)=>sum+r[key],0)/(rows.length||1);
 const summary=rows=>Object.fromEntries(['ndcg10','recall100','mrr100'].map(k=>[k,mean(rows,k)]));
 const hash=async input=>{const {createHash}=await import('node:crypto');return createHash('sha256').update(JSON.stringify(input)).digest('hex');};
-export const relevanceQuestion={type:'noul',instructions:'Does this passage itself provide concrete evidence, a solution method, or a necessary reasoning step to answer the query? Judge the supplied passage, not topical vocabulary overlap. Answer yes only when the passage contributes substantively.'};
+export const relevanceLevels=[
+  'Irrelevant: no useful connection to resolving the query.',
+  'Background: related topic or terminology but little actionable evidence.',
+  'Supporting: provides a useful definition, fact, constraint, or partial reasoning step.',
+  'Strong: directly supports a substantial step toward the answer.',
+  'Decisive: contains the answer or a directly applicable solution or proof.'
+];
+export const rankingQuestion=id=>({
+  type:'score',
+  instructions:'For the user query in state, rate passage '+id+' specifically for its usefulness in finding, deriving, or verifying an answer. Judge the evidence or reasoning in that passage, not just shared words. Partial evidence is useful even when it does not solve the query alone. Compare against the same relevance scale used for every passage.',
+  criteria:relevanceLevels
+});
 export function blend(base,scores,weight=0.5){
   if(!Number.isFinite(weight)||weight<0||weight>1)throw Error('Invalid blend weight');
   return base.map((r,i)=>({...r,prior:i,decision:scores.get(r.id)??0,score:(1-weight)*(1-i/base.length)+weight*(scores.get(r.id)??0)}))
     .sort((a,b)=>b.score-a.score||a.prior-b.prior).map(({prior,decision,...r})=>r);
 }
 export async function decide({url,model,key,query,passages,cacheDir,requestCap,stats}){
-  const questions=Object.fromEntries(passages.map((_,i)=>['p'+i,relevanceQuestion]));
+  const questions=Object.fromEntries(passages.map((_,i)=>['p'+i,rankingQuestion('p'+i)]));
   const state={query,passages:passages.map((p,i)=>({reference:'p'+i,text:p.text}))};
   const payload={model,state,questions};
   const fingerprint=await hash({url,payload});
@@ -39,7 +50,7 @@ export async function decide({url,model,key,query,passages,cacheDir,requestCap,s
     await fs.writeFile(file,JSON.stringify(body));
   }
   const out=new Map();
-  passages.forEach((p,i)=>{const value=body.answers?.['p'+i]?.noul;if(typeof value!=='number'||!Number.isFinite(value)||value<0||value>1)throw Error('Invalid Drex probability for p'+i);out.set(p.id,value);});
+  passages.forEach((p,i)=>{const value=body.answers?.['p'+i]?.score;if(typeof value!=='number'||!Number.isFinite(value)||value<0||value>relevanceLevels.length-1)throw Error('Invalid Drex relevance score for p'+i);out.set(p.id,value);});
   stats.inputTokens+=Number(body.usage?.input_tokens||body.usage?.prompt_tokens||0);
   return out;
 }
@@ -57,7 +68,7 @@ export async function evaluate({docs,examples,provider='deepinfra',model,url,key
       for(const [id,p] of result)scores.set(id,p);
     }
     // Keep all 100 baseline IDs: rerank the judged prefix, then append untouched tail.
-    const reranked=[...blend(selected,scores,weight),...baseline.slice(top)];
+    const reranked=[...selected.map((r,i)=>({...r,decision:scores.get(r.id),prior:i})).sort((a,b)=>b.decision-a.decision||a.prior-b.prior).map(({decision,prior,...r})=>r),...baseline.slice(top)];
     const row={id:String(e.id),baseline:metrics(baseline,e.gold_ids),drex:metrics(reranked,e.gold_ids),judgments:scores.size,topIds:reranked.slice(0,10).map(r=>r.id)};
     rows.push(row);
     await fs.writeFile(out,JSON.stringify({provider,model:modelId,endpoint,top,batch,weight,queries:rows.length,stats,summary:{baseline:summary(rows.map(r=>r.baseline)),drex:summary(rows.map(r=>r.drex))},rows},null,2)+'\n');
