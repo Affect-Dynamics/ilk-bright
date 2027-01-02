@@ -10,16 +10,16 @@ export async function run({task='economics',cache='data',queries=[1,2,3],documen
  const parents=new Map(articles.map(a=>[stem(a.id),a])),byId=new Map(docs.map(d=>[String(d.id),d])),rows=[];let requests=0;
  for(const qi of queries){const e=examples[qi];if(!e)throw Error('Unknown query '+qi);
  const goldParents=[...new Set(e.gold_ids.map(stem))],selected=oracle?[...goldParents.map(k=>parents.get(k)).filter(Boolean),...articles.filter(a=>!goldParents.includes(stem(a.id)))].slice(0,documentsPerQuery):articles.slice(0,documentsPerQuery);
- for(const article of selected){const parentKey=stem(article.id),gold=e.gold_ids.filter(id=>stem(id)===parentKey),characters=article.content.length;
- 
- const payload={model:'nace-ai/drex-v2.0',state:{query:e.query,document:{id:article.id,content:article.content},instructions:'Assess the entire supplied original document as one intact source. Preserve its internal structure and relationships. Do not rely on word overlap alone.'},questions:{relevance:{type:'choice',instructions:'Does this full document contain evidence or reasoning that would help resolve the query?',criteria:{yes:'Yes, substantive evidence or reasoning exists in this document.',no:'No, it does not contain substantive evidence or reasoning.'}}}};
+ if(!selected.length){rows.push({queryIndex:qi,complete:false,error:'No documents selected'});continue;}
+ const criteria=Object.fromEntries(selected.map((article,i)=>['d'+i,'Document '+article.id+'\n\n'+article.content]));
+ const payload={model:'nace-ai/drex-v2.0',state:{query:e.query,instructions:'Compare these complete original documents as evidence sources. No excerpts, truncation, or chunking. Prefer substantive evidence over superficial topic similarity.'},questions:{best:{type:'choice',instructions:'Which document contains the strongest evidence to resolve the query?',criteria}}};
  const r=await call(payload,cache,requests<requestCap);requests+=r.requests;
- if(r.pending){rows.push({queryIndex:qi,parentKey,characters,pending:true});continue;}
- const a=r.response.answers?.relevance;if(!a?.probabilities)throw Error('Missing Drex choice probabilities');
- rows.push({queryIndex:qi,parentKey,characters,cacheHit:r.cacheHit,goldPassagesInDocument:gold.length,choice:a.choice,probabilities:a.probabilities,warning:'Whole-document relevance only. No evidence span extraction or BRIGHT passage ranking yet.'});
- console.log(JSON.stringify({queryIndex:qi,parentKey,characters,choice:a.choice,probabilities:a.probabilities,requests}));
- }}
- const report={task,queries,oracle,documentsPerQuery,requestCap,requests,rows,note:'Complete source documents, no chunks or BM25. Oracle mode selects known relevant parents for diagnostic only; not official BRIGHT evaluation.'};
+ const row={queryIndex:qi,complete:!r.pending,cacheHit:r.cacheHit??false,requestBytes:Buffer.byteLength(JSON.stringify(payload)),documents:selected.map((article,i)=>({reference:'d'+i,id:article.id,characters:article.content.length,goldParent:goldParents.includes(stem(article.id))}))};
+ if(!r.pending){const answer=r.response.answers?.best;if(!answer?.probabilities)throw Error('Missing choice probabilities');row.choice=answer.choice;row.ranked=selected.map((article,i)=>({id:article.id,reference:'d'+i,probability:answer.probabilities['d'+i],goldParent:goldParents.includes(stem(article.id))})).sort((x,y)=>y.probability-x.probability);if(row.ranked.some(x=>typeof x.probability!=='number'))throw Error('Invalid probabilities');row.goldParentRank=row.ranked.findIndex(x=>x.goldParent)+1;}
+ rows.push(row);console.log(JSON.stringify({queryIndex:qi,documents:selected.length,requestBytes:row.requestBytes,goldParentRank:row.goldParentRank??null,requests}));
+ }
+
+ const report={task,queries,oracle,documentsPerQuery,requestCap,requests,rows,note:'One choice request per query with intact documents. Oracle mode includes a known relevant parent; not official BRIGHT evaluation.'};
  await fs.writeFile(out,JSON.stringify(report,null,2)+'\n');return report;
 }
 async function main(){const {values:v}=parseArgs({options:{task:{type:'string',default:'economics'},cache:{type:'string',default:'data'},queries:{type:'string',default:'1,2,3'},documents:{type:'string',default:'5'},'request-cap':{type:'string',default:'3'},oracle:{type:'boolean',default:true},out:{type:'string',default:'drex-full-document.json'}}});await run({task:v.task,cache:v.cache,queries:v.queries.split(',').map(Number),documentsPerQuery:Number(v.documents),requestCap:Number(v['request-cap']),oracle:v.oracle,out:v.out});}
