@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {indexDocs} from './bright.js';
+import {indexDocs,rank,queryTerms} from './bright.js';
 import {fullDocumentRank,evaluateFullDocuments} from './full-document-benchmark.js';
 
 const fragments=[
@@ -23,7 +23,6 @@ test('exclusions apply to parent-expanded fragments',()=>{
 });
 test('zero parent weight retains original BM25 ordering when local pool covers results',()=>{
   const idx=indexDocs(fragments);
-  const {rank,queryTerms}=await import('./bright.js');
   const baseline=rank(idx,queryTerms('apple'),[],3).map(r=>r.id);
   const fused=fullDocumentRank(idx,indexDocs(parents),fragments,'apple',[],{top:baseline.length,fragmentPool:3,parentWeight:0}).map(r=>r.id);
   assert.deepEqual(fused,baseline);
