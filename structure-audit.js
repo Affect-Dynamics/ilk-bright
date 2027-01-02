@@ -54,7 +54,13 @@ async function* jsonl(file) {
   const {createReadStream} = await import('node:fs');
   const {createInterface} = await import('node:readline');
   const rl = createInterface({input: createReadStream(file, {encoding: 'utf8'}), crlfDelay: Infinity});
-  for await (const line of rl) if (line.trim()) yield JSON.parse(line);
+  let lineNumber = 0;
+  for await (const line of rl) {
+    lineNumber++;
+    if (!line.trim()) continue;
+    try { yield JSON.parse(line); }
+    catch (error) { throw Error(`${file}:${lineNumber}: ${error.message} (line length ${line.length})`); }
+  }
 }
 
 async function auditFile(file) {
@@ -86,15 +92,16 @@ async function main() {
   }});
   const tasks = values.tasks ? values.tasks.split(',') : TASKS;
   if (!tasks.length || new Set(tasks).size !== tasks.length || tasks.some(t => !TASKS.includes(t))) throw Error('Invalid tasks');
-  const datasets = {};
+  const report = {schemaVersion: 1, methodology: 'Regex-based prevalence audit; signals may include false positives; no relevance labels or model calls.', datasets: {}};
+  try { const previous = JSON.parse(await fs.readFile(values.out, 'utf8')); if (previous.schemaVersion === 1 && previous.datasets) report.datasets = previous.datasets; } catch {}
   for (const task of tasks) {
+    if (report.datasets[task]) { console.log(task, 'already audited; skipping'); continue; }
     const file = path.join(values.cache, task + '-documents.jsonl');
     try { await fs.access(file); } catch { throw Error('Missing ' + file + '. Run: node bulk.js --task ' + task + ' --cache ' + values.cache); }
-    datasets[task] = await auditFile(file);
-    console.log(task, datasets[task].documents, 'documents;', datasets[task].anyStructure, 'with detected structure');
+    report.datasets[task] = await auditFile(file);
+    await fs.writeFile(values.out, JSON.stringify(report, null, 2) + '\n');
+    console.log(task, report.datasets[task].documents, 'documents;', report.datasets[task].anyStructure, 'with detected structure');
   }
-  const report = {schemaVersion: 1, methodology: 'Regex-based prevalence audit; signals may include false positives; no relevance labels or model calls.', datasets};
-  await fs.writeFile(values.out, JSON.stringify(report, null, 2) + '\n');
   console.log('Wrote', values.out);
 }
 
