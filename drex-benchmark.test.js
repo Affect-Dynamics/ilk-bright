@@ -1,9 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {blend,relevanceQuestion} from './drex-benchmark.js';
+import {blend,rankingQuestion,relevanceLevels} from './drex-benchmark.js';
 
-test('Drex question uses a typed binary decision',()=>{
-  assert.equal(relevanceQuestion.type,'noul');
+test('Drex ranking uses a passage-specific ordered score',()=>{
+  assert.equal(rankingQuestion('p3').type,'score');
+  assert.match(rankingQuestion('p3').instructions,/p3/);
+  assert.equal(rankingQuestion('p3').criteria.length,relevanceLevels.length);
 });
 test('blend promotes high relevance while preserving IDs',()=>{
   const base=[{id:'a',score:3},{id:'b',score:2},{id:'c',score:1}];
