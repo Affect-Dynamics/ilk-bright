@@ -43,7 +43,8 @@ function shortPayload(query,items){
 function fullPayload(query,items){
  return {model:'nace-ai/drex-v2.0',state:{query,instructions:'Rank original full documents by strength of evidence for this query. All candidate texts are complete, not chunks.'},questions:{best:{type:'choice',instructions:'Which complete document provides the strongest evidence?',criteria:Object.fromEntries(items.map((item,i)=>['d'+i,'Document ID: '+item.doc.id+'\n\n'+item.doc.content]))}}};
 }
-export async function run({task='economics',data='data',queries=Array.from({length:20},(_,i)=>i),shortBatch=12,negatives=6,margin=0.2,floor=12,fullGroup=5,requestCap=200,shortOnly=false,top=20,out='drex-rejection.json'}={}){
+export async function run({task='economics',data='data',queries=Array.from({length:20},(_,i)=>i),shortBatch=12,negatives=6,margin=0.2,floor=12,fullGroup=5,requestCap=200,shortOnly=false,top=20,advance=2,out='drex-rejection.json'}={}){
+ if(!Number.isInteger(advance)||advance<1||advance>=fullGroup)throw Error('--advance must be >=1 and less than --full-group');
  const [docs,examples]=await Promise.all([read(path.join(data,'long',task+'-long_documents.jsonl')),read(path.join(data,task+'-examples.jsonl'))]);
  const descriptions=docs.map(doc=>({doc,summary:synopsis(doc)}));
  const corpusIds=new Set(docs.map(d=>stem(d.id)));
@@ -103,7 +104,9 @@ export async function run({task='economics',data='data',queries=Array.from({leng
   }
   // Tournament across complete-document group winners. Split on context errors;
   // no document is shortened. A single finalist wins without an extra request.
-  let finalists=row.fullGroups.filter(g=>g.ranked?.length).map(g=>retained.find(x=>x.doc.id===g.ranked[0].id)).filter(Boolean);
+  let finalists=row.fullGroups.filter(g=>g.ranked?.length).flatMap(g=>g.ranked.slice(0,advance).map(r=>retained.find(x=>x.doc.id===r.id))).filter(Boolean);
+  row.goldAdvanced=finalists.filter(x=>gold.has(stem(x.doc.id))).length;
+  row.advanced=finalists.length;
   row.tournament=[];
   if(!row.fullPending){
    while(finalists.length>1){
@@ -129,16 +132,16 @@ export async function run({task='economics',data='data',queries=Array.from({leng
       if(!p)throw Error('Missing tournament probabilities');
       const ranked=subset.map((x,j)=>({id:x.doc.id,probability:p['d'+j]})).sort((a,b)=>b.probability-a.probability);
       row.tournament.push({ids:subset.map(x=>x.doc.id),ranked});
-      winners.push(subset.find(x=>x.doc.id===ranked[0].id));
+      winners.push(...ranked.slice(0,Math.min(advance,ranked.length)).map(r=>subset.find(x=>x.doc.id===r.id)));
      }
      if(row.tournamentPending)break;
      next.push(...winners);
     }
     if(row.tournamentPending)break;
-    if(next.length>=finalists.length)throw Error('Tournament did not reduce candidates; lower --full-group or inspect document context limits');
+    if(next.length>=finalists.length){row.tournamentStalled=true;row.finalists=next.map(x=>x.doc.id);break;}
     finalists=next;
    }
-   if(!row.tournamentPending&&finalists.length===1){row.winner=finalists[0].doc.id;row.winnerGold=gold.has(stem(row.winner));}
+   if(!row.tournamentPending&&!row.tournamentStalled&&finalists.length===1){row.winner=finalists[0].doc.id;row.winnerGold=gold.has(stem(row.winner));}
   }
   rows.push(row);
   console.log(JSON.stringify({queryIndex:qi,negativeCeiling,cutoff,retained:row.retained,goldRetained:row.goldRetained,fullGroups:row.fullGroups.length,calls}));
@@ -149,7 +152,7 @@ export async function run({task='economics',data='data',queries=Array.from({leng
  await fs.writeFile(out,JSON.stringify(report,null,2)+'\n');return report;
 }
 async function main(){
- const {values:v}=parseArgs({options:{task:{type:'string',default:'economics'},data:{type:'string',default:'data'},queries:{type:'string',default:'0-19'},'short-batch':{type:'string',default:'12'},negatives:{type:'string',default:'6'},margin:{type:'string',default:'0.02'},floor:{type:'string',default:'12'},'full-group':{type:'string',default:'5'},'request-cap':{type:'string',default:'200'},'short-only':{type:'boolean',default:false},top:{type:'string',default:'20'},out:{type:'string',default:'drex-rejection.json'}}});
- await run({task:v.task,data:v.data,queries:v.queries.split(',').flatMap(part=>{const m=/^(\d+)-(\d+)$/.exec(part.trim());return m?Array.from({length:Number(m[2])-Number(m[1])+1},(_,i)=>Number(m[1])+i):[Number(part)];}),shortBatch:Number(v['short-batch']),negatives:Number(v.negatives),margin:Number(v.margin),floor:Number(v.floor),fullGroup:Number(v['full-group']),requestCap:Number(v['request-cap']),shortOnly:v['short-only'],top:Number(v.top),out:v.out});
+ const {values:v}=parseArgs({options:{task:{type:'string',default:'economics'},data:{type:'string',default:'data'},queries:{type:'string',default:'0-19'},'short-batch':{type:'string',default:'12'},negatives:{type:'string',default:'6'},margin:{type:'string',default:'0.02'},floor:{type:'string',default:'12'},'full-group':{type:'string',default:'5'},'request-cap':{type:'string',default:'200'},'short-only':{type:'boolean',default:false},top:{type:'string',default:'20'},advance:{type:'string',default:'2'},out:{type:'string',default:'drex-rejection.json'}}});
+ await run({task:v.task,data:v.data,queries:v.queries.split(',').flatMap(part=>{const m=/^(\d+)-(\d+)$/.exec(part.trim());return m?Array.from({length:Number(m[2])-Number(m[1])+1},(_,i)=>Number(m[1])+i):[Number(part)];}),shortBatch:Number(v['short-batch']),negatives:Number(v.negatives),margin:Number(v.margin),floor:Number(v.floor),fullGroup:Number(v['full-group']),requestCap:Number(v['request-cap']),shortOnly:v['short-only'],top:Number(v.top),advance:Number(v.advance),out:v.out});
 }
 if(process.argv[1]&&import.meta.url===new URL('file://'+path.resolve(process.argv[1])).href)main().catch(e=>{console.error(e);process.exitCode=1;});
