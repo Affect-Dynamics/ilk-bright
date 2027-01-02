@@ -141,7 +141,7 @@ export async function run({task='economics',data='data',queries=Array.from({leng
     if(next.length>=finalists.length){row.tournamentStalled=true;row.finalists=next.map(x=>x.doc.id);break;}
     finalists=next;
    }
-   if(!row.tournamentPending&&!row.tournamentStalled&&finalists.length===1){row.winner=finalists[0].doc.id;row.winnerGold=gold.has(stem(row.winner));}
+   if(!row.tournamentPending&&!row.winner&&finalists.length===1){row.winner=finalists[0].doc.id;row.winnerGold=gold.has(stem(row.winner));}
   }
   rows.push(row);
   console.log(JSON.stringify({queryIndex:qi,negativeCeiling,cutoff,retained:row.retained,goldRetained:row.goldRetained,fullGroups:row.fullGroups.length,calls}));
