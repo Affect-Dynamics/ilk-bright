@@ -1,0 +1,2245 @@
+{
+  "task": "economics",
+  "methodology": "Offline BM25 on original fragments vs section inheritance vs section + neighboring fragments; same queries, gold labels, exclusions and candidate budget. No model calls. Unique exact offsets plus unambiguous sequence-anchored repeats; unresolved fragments retained.",
+  "queries": 103,
+  "documents": 50220,
+  "alignment": {
+    "documents": 50220,
+    "exact": 41556,
+    "normalized": 13,
+    "unmatched": 8651,
+    "repeated": 8648,
+    "withHeading": 27668,
+    "withNeighbor": 41552
+  },
+  "audit": [
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_0.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 0,
+      "heading": "",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_6.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_6.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 3689,
+      "heading": "",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_0.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_11.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_11.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 4060,
+      "heading": "",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_6.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_12.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_12.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 4079,
+      "heading": "",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_11.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_14.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_14.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 4264,
+      "heading": "Celebrating 75 Years",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_12.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_15.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_15.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 4619,
+      "heading": "Celebrating 75 Years",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_14.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_20.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_20.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 5269,
+      "heading": "Celebrating 75 Years",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_15.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_21.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_21.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 5303,
+      "heading": "",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_20.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_23.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_23.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 5498,
+      "heading": "2023: Looking Back on a Year of Milestones",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_21.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_24.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_24.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 5822,
+      "heading": "2023: Looking Back on a Year of Milestones",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_23.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_29.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_29.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 6194,
+      "heading": "",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_24.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_31.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_31.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 6382,
+      "heading": "Follow Pew on Instagram",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_29.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_34.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_34.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 6763,
+      "heading": "Follow Pew on Instagram",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_31.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_35.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_35.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 6786,
+      "heading": "Follow Pew on Instagram",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_34.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_37.txt"
+      ]
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_37.txt",
+      "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+      "offset": 8203,
+      "heading": "Follow Pew on Instagram",
+      "neighborIds": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_35.txt",
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_39.txt"
+      ]
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "ndcg10": 0.10800750289124525,
+      "recall100": 0.33813043355315375,
+      "mrr100": 0.14428845731669063
+    },
+    "section": {
+      "ndcg10": 0.11557064131088561,
+      "recall100": 0.3171113770972041,
+      "mrr100": 0.15559815358974943
+    },
+    "context": {
+      "ndcg10": 0.09045256530478886,
+      "recall100": 0.29766189729349063,
+      "mrr100": 0.1243265945533208
+    }
+  },
+  "rows": [
+    {
+      "id": "0",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "1",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.16666666666666666,
+          "mrr100": 0.010869565217391304
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "2",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.3333333333333333,
+          "mrr100": 0.015151515151515152
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.6666666666666666,
+          "mrr100": 0.018867924528301886
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.6666666666666666,
+          "mrr100": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "id": "3",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.034482758620689655
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.034482758620689655
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.03571428571428571
+        }
+      }
+    },
+    {
+      "id": "4",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "5",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.1,
+          "mrr100": 0.010416666666666666
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "6",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "7",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "8",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.46927872602275644,
+          "recall100": 0.6666666666666666,
+          "mrr100": 1
+        },
+        "section": {
+          "ndcg10": 0.46927872602275644,
+          "recall100": 1,
+          "mrr100": 1
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.09090909090909091
+        }
+      }
+    },
+    {
+      "id": "9",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "10",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.14285714285714285,
+          "mrr100": 0.018518518518518517
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.2857142857142857,
+          "mrr100": 0.0196078431372549
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.2857142857142857,
+          "mrr100": 0.02
+        }
+      }
+    },
+    {
+      "id": "11",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "12",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "13",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.625,
+          "mrr100": 0.09090909090909091
+        },
+        "section": {
+          "ndcg10": 0.14926017916129347,
+          "recall100": 0.625,
+          "mrr100": 0.1111111111111111
+        },
+        "context": {
+          "ndcg10": 0.1744142429082534,
+          "recall100": 0.625,
+          "mrr100": 0.16666666666666666
+        }
+      }
+    },
+    {
+      "id": "14",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "15",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.018518518518518517
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.010638297872340425
+        }
+      }
+    },
+    {
+      "id": "16",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "17",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.21222636597291458,
+          "recall100": 0.9090909090909091,
+          "mrr100": 0.5
+        },
+        "section": {
+          "ndcg10": 0.21726071285222986,
+          "recall100": 0.9090909090909091,
+          "mrr100": 0.5
+        },
+        "context": {
+          "ndcg10": 0.20248323207250624,
+          "recall100": 0.9090909090909091,
+          "mrr100": 0.5
+        }
+      }
+    },
+    {
+      "id": "18",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 1,
+          "recall100": 1,
+          "mrr100": 1
+        },
+        "section": {
+          "ndcg10": 1,
+          "recall100": 1,
+          "mrr100": 1
+        },
+        "context": {
+          "ndcg10": 1,
+          "recall100": 1,
+          "mrr100": 1
+        }
+      }
+    },
+    {
+      "id": "19",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.5,
+          "mrr100": 0.07142857142857142
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.5,
+          "mrr100": 0.07692307692307693
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.3333333333333333,
+          "mrr100": 0.038461538461538464
+        }
+      }
+    },
+    {
+      "id": "20",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.2857142857142857,
+          "mrr100": 0.023809523809523808
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.2857142857142857,
+          "mrr100": 0.029411764705882353
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.2857142857142857,
+          "mrr100": 0.02
+        }
+      }
+    },
+    {
+      "id": "21",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.07692307692307693
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.3333333333333333,
+          "mrr100": 0.05
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.03333333333333333
+        }
+      }
+    },
+    {
+      "id": "22",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.09090909090909091
+        },
+        "section": {
+          "ndcg10": 0.17723928678404774,
+          "recall100": 1,
+          "mrr100": 0.1
+        },
+        "context": {
+          "ndcg10": 0.17723928678404774,
+          "recall100": 1,
+          "mrr100": 0.1
+        }
+      }
+    },
+    {
+      "id": "23",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "24",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "25",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.47684658870035296,
+          "recall100": 0.24561403508771928,
+          "mrr100": 0.5
+        },
+        "section": {
+          "ndcg10": 0.5806020001118019,
+          "recall100": 0.24561403508771928,
+          "mrr100": 0.5
+        },
+        "context": {
+          "ndcg10": 0.5341769051617135,
+          "recall100": 0.3508771929824561,
+          "mrr100": 0.5
+        }
+      }
+    },
+    {
+      "id": "26",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.5494344239412028,
+          "recall100": 0.5416666666666666,
+          "mrr100": 0.5
+        },
+        "section": {
+          "ndcg10": 0.611755947233009,
+          "recall100": 0.5416666666666666,
+          "mrr100": 0.5
+        },
+        "context": {
+          "ndcg10": 0.6214990811334173,
+          "recall100": 0.625,
+          "mrr100": 0.5
+        }
+      }
+    },
+    {
+      "id": "27",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.38685280723454163,
+          "recall100": 1,
+          "mrr100": 0.2
+        },
+        "section": {
+          "ndcg10": 0.3333333333333333,
+          "recall100": 1,
+          "mrr100": 0.14285714285714285
+        },
+        "context": {
+          "ndcg10": 0.3562071871080222,
+          "recall100": 1,
+          "mrr100": 0.16666666666666666
+        }
+      }
+    },
+    {
+      "id": "28",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.31488013066763093,
+          "recall100": 0.75,
+          "mrr100": 1
+        },
+        "section": {
+          "ndcg10": 0.31488013066763093,
+          "recall100": 0.8333333333333334,
+          "mrr100": 1
+        },
+        "context": {
+          "ndcg10": 0.13698471029831175,
+          "recall100": 0.5833333333333334,
+          "mrr100": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "id": "29",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.16716045496620227,
+          "recall100": 0.6666666666666666,
+          "mrr100": 0.16666666666666666
+        },
+        "section": {
+          "ndcg10": 0.18154179253735267,
+          "recall100": 0.6666666666666666,
+          "mrr100": 0.2
+        },
+        "context": {
+          "ndcg10": 0.2960819109658652,
+          "recall100": 0.6666666666666666,
+          "mrr100": 0.5
+        }
+      }
+    },
+    {
+      "id": "30",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "31",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.2,
+          "mrr100": 0.015873015873015872
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.2,
+          "mrr100": 0.012987012987012988
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "32",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.06943122193677727,
+          "recall100": 0.09090909090909091,
+          "mrr100": 0.125
+        },
+        "section": {
+          "ndcg10": 0.07336392209936005,
+          "recall100": 0.09090909090909091,
+          "mrr100": 0.14285714285714285
+        },
+        "context": {
+          "ndcg10": 0.08514311764162098,
+          "recall100": 0.09090909090909091,
+          "mrr100": 0.2
+        }
+      }
+    },
+    {
+      "id": "33",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.5,
+          "recall100": 1,
+          "mrr100": 0.3333333333333333
+        },
+        "section": {
+          "ndcg10": 1,
+          "recall100": 1,
+          "mrr100": 1
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.08333333333333333
+        }
+      }
+    },
+    {
+      "id": "34",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "35",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "36",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "37",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "38",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.19519002499605084,
+          "recall100": 0.75,
+          "mrr100": 0.3333333333333333
+        },
+        "section": {
+          "ndcg10": 0.24630238874073,
+          "recall100": 0.5,
+          "mrr100": 0.5
+        },
+        "context": {
+          "ndcg10": 0.24630238874073,
+          "recall100": 0.75,
+          "mrr100": 0.5
+        }
+      }
+    },
+    {
+      "id": "39",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.19092086617893467,
+          "recall100": 0.8333333333333334,
+          "mrr100": 0.5
+        },
+        "section": {
+          "ndcg10": 0.30260241349881345,
+          "recall100": 0.8333333333333334,
+          "mrr100": 1
+        },
+        "context": {
+          "ndcg10": 0.13032376591037062,
+          "recall100": 0.6666666666666666,
+          "mrr100": 0.25
+        }
+      }
+    },
+    {
+      "id": "40",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "41",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.2857142857142857,
+          "mrr100": 0.014705882352941176
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "42",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "43",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "44",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.07142857142857142,
+          "mrr100": 0.047619047619047616
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.07142857142857142,
+          "mrr100": 0.04
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.07142857142857142,
+          "mrr100": 0.010752688172043012
+        }
+      }
+    },
+    {
+      "id": "45",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "46",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.46927872602275644,
+          "recall100": 0.3333333333333333,
+          "mrr100": 1
+        },
+        "section": {
+          "ndcg10": 0.46927872602275644,
+          "recall100": 0.3333333333333333,
+          "mrr100": 1
+        },
+        "context": {
+          "ndcg10": 0.46927872602275644,
+          "recall100": 0.3333333333333333,
+          "mrr100": 1
+        }
+      }
+    },
+    {
+      "id": "47",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.1,
+          "mrr100": 0.037037037037037035
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.1,
+          "mrr100": 0.034482758620689655
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.03333333333333333,
+          "mrr100": 0.011904761904761904
+        }
+      }
+    },
+    {
+      "id": "48",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "49",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.6390097281865127,
+          "recall100": 0.46153846153846156,
+          "mrr100": 1
+        },
+        "section": {
+          "ndcg10": 0.6363762929310753,
+          "recall100": 0.4358974358974359,
+          "mrr100": 1
+        },
+        "context": {
+          "ndcg10": 0.7241528458281337,
+          "recall100": 0.5128205128205128,
+          "mrr100": 1
+        }
+      }
+    },
+    {
+      "id": "50",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "51",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.5,
+          "mrr100": 0.041666666666666664
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.5,
+          "mrr100": 0.018867924528301886
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.5,
+          "mrr100": 0.02040816326530612
+        }
+      }
+    },
+    {
+      "id": "52",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.44149241373678083,
+          "recall100": 1,
+          "mrr100": 0.5
+        },
+        "section": {
+          "ndcg10": 0.44149241373678083,
+          "recall100": 1,
+          "mrr100": 0.5
+        },
+        "context": {
+          "ndcg10": 0.3903800499921017,
+          "recall100": 1,
+          "mrr100": 1
+        }
+      }
+    },
+    {
+      "id": "53",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "54",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "55",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.125,
+          "mrr100": 0.01818181818181818
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.125,
+          "mrr100": 0.015625
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "56",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.025
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.025
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.05263157894736842
+        }
+      }
+    },
+    {
+      "id": "57",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.14126697285982898,
+          "recall100": 0.3333333333333333,
+          "mrr100": 0.1111111111111111
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.3333333333333333,
+          "mrr100": 0.09090909090909091
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.3333333333333333,
+          "mrr100": 0.016129032258064516
+        }
+      }
+    },
+    {
+      "id": "58",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "59",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.2890648263178879,
+          "recall100": 1,
+          "mrr100": 0.1
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.058823529411764705
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.017857142857142856
+        }
+      }
+    },
+    {
+      "id": "60",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.5,
+          "mrr100": 0.041666666666666664
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.25,
+          "mrr100": 0.02631578947368421
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.25,
+          "mrr100": 0.023809523809523808
+        }
+      }
+    },
+    {
+      "id": "61",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "62",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.5,
+          "mrr100": 0.013888888888888888
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.5,
+          "mrr100": 0.012195121951219513
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "63",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "64",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "65",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.10869565217391304,
+          "mrr100": 0.08333333333333333
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.10869565217391304,
+          "mrr100": 0.05555555555555555
+        },
+        "context": {
+          "ndcg10": 0.06943122193677727,
+          "recall100": 0.10869565217391304,
+          "mrr100": 0.125
+        }
+      }
+    },
+    {
+      "id": "66",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.5,
+          "mrr100": 0.05
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.5,
+          "mrr100": 0.012987012987012988
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "67",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.3333333333333333,
+          "recall100": 1,
+          "mrr100": 0.14285714285714285
+        },
+        "section": {
+          "ndcg10": 0.3333333333333333,
+          "recall100": 1,
+          "mrr100": 0.14285714285714285
+        },
+        "context": {
+          "ndcg10": 0.2890648263178879,
+          "recall100": 1,
+          "mrr100": 0.1
+        }
+      }
+    },
+    {
+      "id": "68",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "69",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "70",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.5437713091520254,
+          "recall100": 1,
+          "mrr100": 0.3333333333333333
+        },
+        "section": {
+          "ndcg10": 0.5437713091520254,
+          "recall100": 1,
+          "mrr100": 0.3333333333333333
+        },
+        "context": {
+          "ndcg10": 0.40298313359773236,
+          "recall100": 1,
+          "mrr100": 0.16666666666666666
+        }
+      }
+    },
+    {
+      "id": "71",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "72",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "73",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.1111111111111111,
+          "mrr100": 0.02127659574468085
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.1111111111111111,
+          "mrr100": 0.02127659574468085
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.16666666666666666,
+          "mrr100": 0.021739130434782608
+        }
+      }
+    },
+    {
+      "id": "74",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.2,
+          "mrr100": 0.02564102564102564
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.2,
+          "mrr100": 0.024390243902439025
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.2,
+          "mrr100": 0.01694915254237288
+        }
+      }
+    },
+    {
+      "id": "75",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.08333333333333333
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.09090909090909091
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.75,
+          "mrr100": 0.047619047619047616
+        }
+      }
+    },
+    {
+      "id": "76",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "77",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "78",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.02127659574468085
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.023809523809523808
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.5,
+          "mrr100": 0.011904761904761904
+        }
+      }
+    },
+    {
+      "id": "79",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.6879509227782195,
+          "recall100": 0.4588235294117647,
+          "mrr100": 1
+        },
+        "section": {
+          "ndcg10": 0.7133080652109929,
+          "recall100": 0.4588235294117647,
+          "mrr100": 1
+        },
+        "context": {
+          "ndcg10": 0.6429424283490954,
+          "recall100": 0.4470588235294118,
+          "mrr100": 1
+        }
+      }
+    },
+    {
+      "id": "80",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "81",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.015873015873015872
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.011627906976744186
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.016129032258064516
+        }
+      }
+    },
+    {
+      "id": "82",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.5,
+          "mrr100": 0.013157894736842105
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.5,
+          "mrr100": 0.014705882352941176
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "83",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.22009176629808017,
+          "recall100": 0.23076923076923078,
+          "mrr100": 1
+        },
+        "section": {
+          "ndcg10": 0.22009176629808017,
+          "recall100": 0.23076923076923078,
+          "mrr100": 1
+        },
+        "context": {
+          "ndcg10": 0.22009176629808017,
+          "recall100": 0.11538461538461539,
+          "mrr100": 1
+        }
+      }
+    },
+    {
+      "id": "84",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.07336392209936005,
+          "recall100": 0.1,
+          "mrr100": 0.14285714285714285
+        },
+        "section": {
+          "ndcg10": 0.06625422345438903,
+          "recall100": 0.1,
+          "mrr100": 0.1111111111111111
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.1,
+          "mrr100": 0.06666666666666667
+        }
+      }
+    },
+    {
+      "id": "85",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.5,
+          "recall100": 1,
+          "mrr100": 0.3333333333333333
+        },
+        "section": {
+          "ndcg10": 0.6309297535714575,
+          "recall100": 1,
+          "mrr100": 0.5
+        },
+        "context": {
+          "ndcg10": 0.43067655807339306,
+          "recall100": 1,
+          "mrr100": 0.25
+        }
+      }
+    },
+    {
+      "id": "86",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "87",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "88",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.6309297535714575,
+          "recall100": 1,
+          "mrr100": 0.5
+        },
+        "section": {
+          "ndcg10": 0.6309297535714575,
+          "recall100": 1,
+          "mrr100": 0.5
+        },
+        "context": {
+          "ndcg10": 0.6309297535714575,
+          "recall100": 1,
+          "mrr100": 0.5
+        }
+      }
+    },
+    {
+      "id": "89",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 1,
+          "recall100": 1,
+          "mrr100": 1
+        },
+        "section": {
+          "ndcg10": 1,
+          "recall100": 1,
+          "mrr100": 1
+        },
+        "context": {
+          "ndcg10": 0.3562071871080222,
+          "recall100": 1,
+          "mrr100": 0.16666666666666666
+        }
+      }
+    },
+    {
+      "id": "90",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "91",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "92",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.37037037037037035,
+          "mrr100": 0.05
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.25925925925925924,
+          "mrr100": 0.034482758620689655
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0.25925925925925924,
+          "mrr100": 0.043478260869565216
+        }
+      }
+    },
+    {
+      "id": "93",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.19342640361727081,
+          "recall100": 1,
+          "mrr100": 0.125
+        },
+        "section": {
+          "ndcg10": 0.20438239758848611,
+          "recall100": 1,
+          "mrr100": 0.14285714285714285
+        },
+        "context": {
+          "ndcg10": 0.3706656904013186,
+          "recall100": 1,
+          "mrr100": 0.125
+        }
+      }
+    },
+    {
+      "id": "94",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0.09090909090909091,
+          "mrr100": 0.011235955056179775
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "95",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.3562071871080222,
+          "recall100": 1,
+          "mrr100": 0.16666666666666666
+        },
+        "section": {
+          "ndcg10": 0.3562071871080222,
+          "recall100": 1,
+          "mrr100": 0.16666666666666666
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.07692307692307693
+        }
+      }
+    },
+    {
+      "id": "96",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0.07336392209936005,
+          "recall100": 0.1388888888888889,
+          "mrr100": 0.14285714285714285
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0.027777777777777776,
+          "mrr100": 0.06666666666666667
+        },
+        "context": {
+          "ndcg10": 0.3589542101716347,
+          "recall100": 0.1388888888888889,
+          "mrr100": 1
+        }
+      }
+    },
+    {
+      "id": "97",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "98",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.012658227848101266
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 1,
+          "mrr100": 0.012048192771084338
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "99",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "100",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "101",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    },
+    {
+      "id": "102",
+      "metrics": {
+        "baseline": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "section": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        },
+        "context": {
+          "ndcg10": 0,
+          "recall100": 0,
+          "mrr100": 0
+        }
+      }
+    }
+  ]
+}

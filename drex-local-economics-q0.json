@@ -1,0 +1,3665 @@
+{
+  "task": "economics",
+  "queries": [
+    0
+  ],
+  "requestCap": 300,
+  "requests": 61,
+  "rows": [
+    {
+      "queryIndex": 0,
+      "query": "In what way do developed countries steal trillions of dollars from developing countries?\n\nAccording to the Guardian, rich Western countries 'steal' large amounts of money from poor countries, much more than they give in development aid.\n\nIf we add theft through trade in services to the mix, it brings total net resource outflows to about $3tn per year. That’s 24 times more than the aid budget. In other words, for every $1 of aid that developing countries receive, they lose $24 in net outflows. These outflows strip developing countries of an important source of revenue and finance for development. The GFI report finds that increasingly large net outflows have caused economic growth rates in developing countries to decline, and are directly responsible for falling living standards.\n\nI would like to know in what way the money is ‘stolen’, if this is illegal and if this is indeed ‘directly responsible for falling living standards’.",
+      "shortScored": 516,
+      "totalDocuments": 516,
+      "controls": [
+        {
+          "id": "adjustinflation/inflationadjustment2023.txt",
+          "score": 0.0198
+        },
+        {
+          "id": "bell_number/AAAI02cosamechanismpdf.txt",
+          "score": 0.0079
+        },
+        {
+          "id": "bell_number/MurrayandDelhunty2000pdf.txt",
+          "score": 0.0082
+        },
+        {
+          "id": "bid_auction/generaltermsshtml.txt",
+          "score": 0.0193
+        },
+        {
+          "id": "blotto/itemid31283026.txt",
+          "score": 0.0235
+        },
+        {
+          "id": "blotto/negotiationgames.txt",
+          "score": 0.025
+        }
+      ],
+      "pending": false,
+      "fullGroups": [],
+      "negativeCeiling": 0.025,
+      "cutoff": 0.0245,
+      "selectionMode": "top-20",
+      "retained": 20,
+      "goldInCorpus": 1,
+      "goldRetained": 1,
+      "shortRanked": [
+        {
+          "id": "efficiency_equity/jep25383.txt",
+          "rank": 1,
+          "yes": 0.5544,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "domestic_foreign/foreigndebtasp.txt",
+          "rank": 2,
+          "yes": 0.4998,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "domestic_foreign/externaldebtasp.txt",
+          "rank": 3,
+          "yes": 0.4437,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "tax_evasion/whycaymanislandsconsideredtaxhavenasp.txt",
+          "rank": 4,
+          "yes": 0.4377,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "stole/ajol.txt",
+          "rank": 5,
+          "yes": 0.4278,
+          "retained": true,
+          "gold": true
+        },
+        {
+          "id": "globalization_developing/effectseconomicgloba.txt",
+          "rank": 6,
+          "yes": 0.3968,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "domestic_foreign/Externaldebt.txt",
+          "rank": 7,
+          "yes": 0.3962,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "tax_evasion/2350664pdfrefreqidfastlydefault3Aa3ced6ea50c1465ac18e25d786e32b4aabsegmentsorigininitiatoracceptTC1.txt",
+          "rank": 8,
+          "yes": 0.3733,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "stole/ODA2022summarypdf.txt",
+          "rank": 9,
+          "yes": 0.3617,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "gaza_aid/2016246Mooliopdf.txt",
+          "rank": 10,
+          "yes": 0.3383,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "globalization_developing/globalizationproduct.txt",
+          "rank": 11,
+          "yes": 0.3287,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "government_interest/86397.txt",
+          "rank": 12,
+          "yes": 0.327,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "capitalism_central_bank/0308518X221133114.txt",
+          "rank": 13,
+          "yes": 0.2844,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "gain_from_trade/Gainsfromtrade.txt",
+          "rank": 14,
+          "yes": 0.2603,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "globalization_developing/220.txt",
+          "rank": 15,
+          "yes": 0.2438,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "stole/foreigndirectinvestmenttradeandaidalternativemigration.txt",
+          "rank": 16,
+          "yes": 0.2415,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "elastic_substitution/dlsch11pdf.txt",
+          "rank": 17,
+          "yes": 0.2326,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "single_currency/ghoshpdf.txt",
+          "rank": 18,
+          "yes": 0.2276,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "purchasing_power/022.txt",
+          "rank": 19,
+          "yes": 0.2256,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "stole/articleA007enxml.txt",
+          "rank": 20,
+          "yes": 0.2248,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "negative_commercial/bispap66gpdf.txt",
+          "rank": 21,
+          "yes": 0.2204,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "country_firm/S0969593121001724.txt",
+          "rank": 22,
+          "yes": 0.1989,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "capitalism_central_bank/bookivchapter3.txt",
+          "rank": 23,
+          "yes": 0.1987,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "tax_evasion/corporateincometaxdefinitionhistoryeffectiverate3306024.txt",
+          "rank": 24,
+          "yes": 0.1957,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "government_interest/Globaldebt.txt",
+          "rank": 25,
+          "yes": 0.1827,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "valuepriceprofit/ch02htmc10.txt",
+          "rank": 26,
+          "yes": 0.1794,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "stole/mythwesternaid.txt",
+          "rank": 27,
+          "yes": 0.1723,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "valuepriceprofit/basicshtm.txt",
+          "rank": 28,
+          "yes": 0.1585,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "purchasing_power/purchasingpowerparitiesppphtm.txt",
+          "rank": 29,
+          "yes": 0.1584,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "deregulation/S1042957312000277cas.txt",
+          "rank": 30,
+          "yes": 0.1484,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "government_debt/S026.txt",
+          "rank": 31,
+          "yes": 0.1462,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "globalization_developing/s11356019073724.txt",
+          "rank": 32,
+          "yes": 0.1388,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "tax_evasion/taxevasion.txt",
+          "rank": 33,
+          "yes": 0.1387,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "domestic_foreign/wp0733pdf.txt",
+          "rank": 34,
+          "yes": 0.1362,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "capitalism_central_bank/jctv32nxzdq.txt",
+          "rank": 35,
+          "yes": 0.1345,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "micro_foundation/jctvcmxp1g.txt",
+          "rank": 36,
+          "yes": 0.1262,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "russia_rich/Resourcecurse.txt",
+          "rank": 37,
+          "yes": 0.1242,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "economy_wealth/wealthasp.txt",
+          "rank": 38,
+          "yes": 0.1233,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gain_from_trade/theimpactappleinchasontheeconomyfc2845185c87.txt",
+          "rank": 39,
+          "yes": 0.1198,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "economy_wealth/EconomyoftheUnitedStates.txt",
+          "rank": 40,
+          "yes": 0.1188,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "efficiency_equity/tradebetweenefficien.txt",
+          "rank": 41,
+          "yes": 0.1187,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "debt2gdp/NationaldebtoftheUnitedStates.txt",
+          "rank": 42,
+          "yes": 0.1178,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inheritance_inequality/830.txt",
+          "rank": 43,
+          "yes": 0.1177,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "tax_evasion/taxevasioninchina.txt",
+          "rank": 44,
+          "yes": 0.1157,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "country_firm/2apramreportcommande.txt",
+          "rank": 45,
+          "yes": 0.1053,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fill_in_data_gap/weeklytrackerofgdpgrowth.txt",
+          "rank": 46,
+          "yes": 0.1034,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "domestic_foreign/Keynesianeconomics.txt",
+          "rank": 47,
+          "yes": 0.1019,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "principal_agent/principalagentproble.txt",
+          "rank": 48,
+          "yes": 0.1014,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "negative_commercial/1748787020232281646afR.txt",
+          "rank": 49,
+          "yes": 0.1006,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "economic_growth/wp1128pdf.txt",
+          "rank": 50,
+          "yes": 0.0985,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "dollar_flow/economicsystems.txt",
+          "rank": 51,
+          "yes": 0.0964,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "government_debt/nationaldebt.txt",
+          "rank": 52,
+          "yes": 0.0962,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "abolish_trade/6063510.txt",
+          "rank": 53,
+          "yes": 0.0918,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "public_debt_default/government.txt",
+          "rank": 54,
+          "yes": 0.0916,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "government_interest/other20210111ahtm.txt",
+          "rank": 55,
+          "yes": 0.0908,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "public_debt_default/ssrn.txt",
+          "rank": 56,
+          "yes": 0.0904,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "country_firm/330499443TheImpactof.txt",
+          "rank": 57,
+          "yes": 0.0902,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "globalization_developing/impactglobalizationd.txt",
+          "rank": 58,
+          "yes": 0.089,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "negative_commercial/bispap71pdf.txt",
+          "rank": 59,
+          "yes": 0.0884,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gaza_aid/preliminaryassessmenteconomicimpactdestructiongazaandprospectseconomicrecovery.txt",
+          "rank": 60,
+          "yes": 0.0867,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gdp_wellbeing/howdoyoucalculategdpincomeapproachasp.txt",
+          "rank": 61,
+          "yes": 0.0844,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "government_interest/formatpdflangen.txt",
+          "rank": 62,
+          "yes": 0.0834,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "dollar_flow/economicsystem.txt",
+          "rank": 63,
+          "yes": 0.0829,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gdp_wellbeing/grossdomesticproducthowitismeasured.txt",
+          "rank": 64,
+          "yes": 0.0825,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "freeze_gemany_japan/2119167.txt",
+          "rank": 65,
+          "yes": 0.0808,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "purchasing_power/Povertythreshold.txt",
+          "rank": 66,
+          "yes": 0.0806,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "negative_gdp/calculatinggdp.txt",
+          "rank": 67,
+          "yes": 0.0802,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "government_interest/paperinformationpaperid112315.txt",
+          "rank": 68,
+          "yes": 0.0793,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "network_effects/S1573448X06030317.txt",
+          "rank": 69,
+          "yes": 0.078,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inflation_interest/neofisherismpdf.txt",
+          "rank": 70,
+          "yes": 0.0769,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "negative_commercial/ko230930apdf.txt",
+          "rank": 71,
+          "yes": 0.0768,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ruble_sanction/sanctionsandrussiaswarlimitingputinscapabilities.txt",
+          "rank": 72,
+          "yes": 0.075,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "capitalism_central_bank/adamsmithandcapitali.txt",
+          "rank": 73,
+          "yes": 0.0731,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "water_economic_nature/1627.txt",
+          "rank": 74,
+          "yes": 0.0729,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "debt2gdp/publicdebt.txt",
+          "rank": 75,
+          "yes": 0.0728,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "water_economic_nature/nature.txt",
+          "rank": 76,
+          "yes": 0.072,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "dollar_flow/Circularflowofincome.txt",
+          "rank": 77,
+          "yes": 0.0717,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "exchange_cbdc/S2214845020300351.txt",
+          "rank": 78,
+          "yes": 0.0712,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "single_currency/2015.txt",
+          "rank": 79,
+          "yes": 0.0709,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "capitalism_central_bank/Matsoncommongoodhtml.txt",
+          "rank": 80,
+          "yes": 0.0707,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "new_keynesian/newkeynesianmodelsandtheirfittothedata.txt",
+          "rank": 81,
+          "yes": 0.0697,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "purchasing_power_us_frence/purchasingpowerparitiesfrequentlyaskedquestionsfaqshtm.txt",
+          "rank": 82,
+          "yes": 0.0688,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "debt2gdp/uspublicdebthtml.txt",
+          "rank": 83,
+          "yes": 0.0685,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "food_percent/inputoutputaccountsdata.txt",
+          "rank": 84,
+          "yes": 0.0676,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "abolish_trade/lseacukstorageLIBRARYSecondarylibfilesharedrepositoryContentLSE20BrexitVote20blogbrexit02pdf.txt",
+          "rank": 85,
+          "yes": 0.0669,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "new_keynesian/w24845pdf.txt",
+          "rank": 86,
+          "yes": 0.0661,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "efficiency_equity/equityefficiencytrad1.txt",
+          "rank": 87,
+          "yes": 0.066,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "network_effects/1907343.txt",
+          "rank": 88,
+          "yes": 0.0649,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "negative_commercial/f100c0aecd5ca91bfa69bff0a2b6cb82pdf.txt",
+          "rank": 89,
+          "yes": 0.0646,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "hyperbolicsine/en.txt",
+          "rank": 90,
+          "yes": 0.0638,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "new_keynesian/jep32387.txt",
+          "rank": 91,
+          "yes": 0.0634,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "printmoney_inflation/vol.txt",
+          "rank": 92,
+          "yes": 0.0625,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "e85_oil/document2.txt",
+          "rank": 93,
+          "yes": 0.0624,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "valuepriceprofit/KarlMarx.txt",
+          "rank": 94,
+          "yes": 0.0614,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "econ_social/esrc.txt",
+          "rank": 95,
+          "yes": 0.061,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gaza_aid/eutostepupaiddeliveriestogazaduringpauseinisraelhamaswar.txt",
+          "rank": 96,
+          "yes": 0.0599,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "dollar_flow/moneyandpayments20220120pdf.txt",
+          "rank": 97,
+          "yes": 0.0583,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gdp_wellbeing/wellbeingandgdphtm.txt",
+          "rank": 98,
+          "yes": 0.058,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "efficiency_equity/equityefficiencytrad.txt",
+          "rank": 99,
+          "yes": 0.0579,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "oil_price_cap/businessreview20220928willanoilpricecapmanagetoreducethepdf.txt",
+          "rank": 100,
+          "yes": 0.0578,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "single_currency/Optimumcurrencyarea.txt",
+          "rank": 101,
+          "yes": 0.0572,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "cpi_shift/articleA001enxml.txt",
+          "rank": 102,
+          "yes": 0.0552,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "government_debt/whydebtgood.txt",
+          "rank": 103,
+          "yes": 0.0551,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "single_currency/moneysupplyandexchangerate.txt",
+          "rank": 104,
+          "yes": 0.0532,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "government_debt/top10.txt",
+          "rank": 105,
+          "yes": 0.0527,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fed/whenpublicopiniononpolicyisdrivenbymisconceptionsrefutethem.txt",
+          "rank": 106,
+          "yes": 0.0526,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "public_debt_default/debitopubblicohtml.txt",
+          "rank": 107,
+          "yes": 0.0518,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "economic_growth/SolowE28093Swanmodel.txt",
+          "rank": 108,
+          "yes": 0.0504,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gdp_network/InputE28093outputmodel.txt",
+          "rank": 109,
+          "yes": 0.0503,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ceopay/theceopayproblemandwhatwecandoaboutit.txt",
+          "rank": 110,
+          "yes": 0.0502,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "onrrp/fedreversereposhitanewrecordanunhealthydevelopment.txt",
+          "rank": 111,
+          "yes": 0.0498,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "exchange_cbdc/centralbankdigitalcurrenciescbdc.txt",
+          "rank": 112,
+          "yes": 0.0495,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "purchasing_power/measuringcostsalariedlaborlatinamericaandcaribbean.txt",
+          "rank": 113,
+          "yes": 0.0493,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "russia_sanction_oil/howrussiarescuedtheruble.txt",
+          "rank": 114,
+          "yes": 0.0485,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "elastic_substitution/ugfinalpdf.txt",
+          "rank": 115,
+          "yes": 0.0482,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "germany_inflation/w14596.txt",
+          "rank": 116,
+          "yes": 0.0481,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "kalman_filter/97811372818384.txt",
+          "rank": 117,
+          "yes": 0.048,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "us_german/chapter02pdf.txt",
+          "rank": 118,
+          "yes": 0.048,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "freeze_gemany_japan/36546ed0c1534747bb56bf89192e92da.txt",
+          "rank": 119,
+          "yes": 0.047,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "oil_price_cap/acaponrussianoilpricesg7eyesuntriedriskyplan01662246906.txt",
+          "rank": 120,
+          "yes": 0.0468,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "negative_gdp/whatisgdpwhyitsimportanttoeconomistsinvestors.txt",
+          "rank": 121,
+          "yes": 0.0467,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "russia_rich/chronicleswarukrainesnaturalresourcesthesecdevgroup.txt",
+          "rank": 122,
+          "yes": 0.0465,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "federal_reserve_tax/vol2035.txt",
+          "rank": 123,
+          "yes": 0.0456,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "freeze_gemany_japan/AAC00.txt",
+          "rank": 124,
+          "yes": 0.0455,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bronze_coin/goldascurrency.txt",
+          "rank": 125,
+          "yes": 0.0453,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bronze_coin/Goldcoin.txt",
+          "rank": 126,
+          "yes": 0.0453,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "nominal_interest_rate/Nominalinterestrate.txt",
+          "rank": 127,
+          "yes": 0.045,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "differenceindifference/taxingwagesmethodologypdf.txt",
+          "rank": 128,
+          "yes": 0.0448,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "economic_growth/Dynamicstochasticgeneralequilibrium.txt",
+          "rank": 129,
+          "yes": 0.0445,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gaza_aid/eu.txt",
+          "rank": 130,
+          "yes": 0.0427,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "coordination_game/gametheory.txt",
+          "rank": 131,
+          "yes": 0.0424,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "evergrande/greecedebtcrisisdefaultanalysisimf.txt",
+          "rank": 132,
+          "yes": 0.0422,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "exchange_cbdc/HKMAWP0808fullpdf.txt",
+          "rank": 133,
+          "yes": 0.0416,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "negative_gdp/childsplayopportunitieschinatoyindustry.txt",
+          "rank": 134,
+          "yes": 0.0408,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ces_production/j14676419201200730x.txt",
+          "rank": 135,
+          "yes": 0.0406,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "adjustinflation/Compoundinterest.txt",
+          "rank": 136,
+          "yes": 0.0405,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "russia_sanction_oil/ussanctionsrussiacentralbankhtml.txt",
+          "rank": 137,
+          "yes": 0.0405,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "deregulation/2007E280932008financ.txt",
+          "rank": 138,
+          "yes": 0.0404,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "economic_growth/dsgemodel.txt",
+          "rank": 139,
+          "yes": 0.0403,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "diminish_return/Giventhelawofdiminishingreturnsandopportunitycostsdoesiteconomicallymakesensetoeradicateadisease.txt",
+          "rank": 140,
+          "yes": 0.0402,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "deposit_interest/moneycreationinthemoderneconomypdf.txt",
+          "rank": 141,
+          "yes": 0.0401,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "interest_rate_parity/InterestrateparityUncoveredinterestrateparity.txt",
+          "rank": 142,
+          "yes": 0.0391,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inflation_interest/EconomicReviewV108N4ChristopoulosMcAdamTzavalispdf.txt",
+          "rank": 143,
+          "yes": 0.0388,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "e85_oil/s415.txt",
+          "rank": 144,
+          "yes": 0.0387,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "omo_money_supply/openmarketoperationsasp.txt",
+          "rank": 145,
+          "yes": 0.0387,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "printmoney_inflation/checkandapprovegovernmentspendingandtaxation.txt",
+          "rank": 146,
+          "yes": 0.0381,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ceopay/ceopayin2022.txt",
+          "rank": 147,
+          "yes": 0.0378,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "deregulation/whatcaused2008global.txt",
+          "rank": 148,
+          "yes": 0.0376,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ceopay/ceopayin2021.txt",
+          "rank": 149,
+          "yes": 0.0373,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ceopay/ExecutiveExcess1999pdf.txt",
+          "rank": 150,
+          "yes": 0.0373,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inheritance_inequality/inheritancesandinequalityoverlifecyclewhatwilltheymeanyoungergenerations.txt",
+          "rank": 151,
+          "yes": 0.0371,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "stochastic_dominance/VonNeumannE28093Morgensternutilitytheorem.txt",
+          "rank": 152,
+          "yes": 0.0369,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "merger_paradox/jpet12448.txt",
+          "rank": 153,
+          "yes": 0.0365,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "impression_management/01492063221126707.txt",
+          "rank": 154,
+          "yes": 0.0363,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inheritance_inequality/howdoinheritancesshapewealthinequalitytheoryandevidence.txt",
+          "rank": 155,
+          "yes": 0.0361,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "debt2gdp/whendoesfederaldebtreachunsustainablelevels.txt",
+          "rank": 156,
+          "yes": 0.036,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "debt2gdp/usnationaldebtgdp.txt",
+          "rank": 157,
+          "yes": 0.0359,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "printmoney_inflation/raisingmoneyfromtherichdoesntrequireincreasingtaxrates.txt",
+          "rank": 158,
+          "yes": 0.0359,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bid_auction/economicvistagoingoncegoingtwice.txt",
+          "rank": 159,
+          "yes": 0.0357,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "deregulation/48614398pdf.txt",
+          "rank": 160,
+          "yes": 0.0356,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "water_economic_nature/economicsandnaturedasgupta.txt",
+          "rank": 161,
+          "yes": 0.0356,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "volunteerdillema/moralhazardasp.txt",
+          "rank": 162,
+          "yes": 0.0355,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "russia_rich/waragainstukrainewhatifrussiawins.txt",
+          "rank": 163,
+          "yes": 0.0353,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inflation_interest/inflationfederalreserveinterestrates.txt",
+          "rank": 164,
+          "yes": 0.035,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "economy_wealth/indexphptitleGlossaryEconomicactivity.txt",
+          "rank": 165,
+          "yes": 0.0349,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "volunteerdillema/Moralhazard.txt",
+          "rank": 166,
+          "yes": 0.0349,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ppf_retire/ProductionE28093possibilityfrontier.txt",
+          "rank": 167,
+          "yes": 0.0348,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "valuepriceprofit/S0304393221000040.txt",
+          "rank": 168,
+          "yes": 0.0347,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "debt2gdp/householddebt.txt",
+          "rank": 169,
+          "yes": 0.0346,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fed/1739867.txt",
+          "rank": 170,
+          "yes": 0.0346,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "coordination_game/gametheoryasp.txt",
+          "rank": 171,
+          "yes": 0.0343,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "new_keynesian/benchmarkdsge.txt",
+          "rank": 172,
+          "yes": 0.0341,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "diminish_return/theproductionpossibilitiesfrontierandsocialchoices.txt",
+          "rank": 173,
+          "yes": 0.034,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "elastic_substitution/notesRBCpdf.txt",
+          "rank": 174,
+          "yes": 0.0339,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "nominal_interest_rate/ECTA17408.txt",
+          "rank": 175,
+          "yes": 0.0335,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "dollar_flow/commercialbankinggoodcareerpath.txt",
+          "rank": 176,
+          "yes": 0.0334,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "diminish_return/theproductionpossibilitiesfrontierandsocialchoicescnx2.txt",
+          "rank": 177,
+          "yes": 0.0333,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "federal_reserve_tax/treasuryfedreserveas.txt",
+          "rank": 178,
+          "yes": 0.0333,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "economy_wealth/WealthinequalityintheUnitedStates.txt",
+          "rank": 179,
+          "yes": 0.0332,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "kalman_filter/ssrn.txt",
+          "rank": 180,
+          "yes": 0.0329,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "volunteerdillema/Tragedyofthecommons.txt",
+          "rank": 181,
+          "yes": 0.0325,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "principal_agent/investigatingtheconc.txt",
+          "rank": 182,
+          "yes": 0.0323,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "cpi_shift/consumerpriceindex.txt",
+          "rank": 183,
+          "yes": 0.0322,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "country_firm/granular.txt",
+          "rank": 184,
+          "yes": 0.0321,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "water_economic_nature/economicsfornature.txt",
+          "rank": 185,
+          "yes": 0.032,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "pluralistic/pluralisticignorance.txt",
+          "rank": 186,
+          "yes": 0.0319,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "walrasian_demand/t.txt",
+          "rank": 187,
+          "yes": 0.0319,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fill_in_data_gap/grossdomesticproductGDP.txt",
+          "rank": 188,
+          "yes": 0.0318,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "cpi_shift/HVPIehtml.txt",
+          "rank": 189,
+          "yes": 0.0317,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "interest_rate_parity/ronromaniannewleuasp.txt",
+          "rank": 190,
+          "yes": 0.0317,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "deposit_interest/interestrate.txt",
+          "rank": 191,
+          "yes": 0.0314,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "econ_social/PMC5640760.txt",
+          "rank": 192,
+          "yes": 0.0314,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "new_keynesian/mciasp.txt",
+          "rank": 193,
+          "yes": 0.0313,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "differenceindifference/4492gvvbankshocksvfeb27pdf.txt",
+          "rank": 194,
+          "yes": 0.0311,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "merger_paradox/Dividendpuzzle.txt",
+          "rank": 195,
+          "yes": 0.031,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fed_reserve_balance/rem240207.txt",
+          "rank": 196,
+          "yes": 0.0309,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "germany_inflation/1973theendofbrettonwoodswhenexchangerateslearnedtofloat666280.txt",
+          "rank": 197,
+          "yes": 0.0309,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "purchasing_power_us_frence/IndexaspxDataSetCodeCTSETR.txt",
+          "rank": 198,
+          "yes": 0.0309,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "food_percent/ddn202012281.txt",
+          "rank": 199,
+          "yes": 0.0308,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "micro_foundation/S016407041830243X.txt",
+          "rank": 200,
+          "yes": 0.0308,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "weather_data/beyonddata.txt",
+          "rank": 201,
+          "yes": 0.0308,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "basel3/IN11332.txt",
+          "rank": 202,
+          "yes": 0.0307,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "optimal_stopping/repeatedpdf.txt",
+          "rank": 203,
+          "yes": 0.0306,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "russia_rich/themineralresourcesofukraine.txt",
+          "rank": 204,
+          "yes": 0.0306,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "volunteerdillema/174243pdfrefreqidfastlydefault3A88b79b5167e1aaf791f6cb7976234486absegmentsorigininitiatoracceptTC1.txt",
+          "rank": 205,
+          "yes": 0.0302,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "walrasian_demand/2662648pdfrefreqidfastlydefault3Ae88a78b5f374f737e025fa3fc1194b58absegmentsorigininitiatoracceptTC1.txt",
+          "rank": 206,
+          "yes": 0.0302,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fdic/pr24014html.txt",
+          "rank": 207,
+          "yes": 0.0301,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "treatment_difference/180309015.txt",
+          "rank": 208,
+          "yes": 0.0299,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "federal_reserve_tax/budgetdeficitasp.txt",
+          "rank": 209,
+          "yes": 0.0294,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "valuepriceprofit/2297708pdfrefreqidfastlydefault3Ac3fcba47afcaa308581e3fa0753a3f0aabsegmentsorigininitiatoracceptTC1.txt",
+          "rank": 210,
+          "yes": 0.0294,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "interest_rate_parity/eurron.txt",
+          "rank": 211,
+          "yes": 0.0293,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "elastic_substitution/ps10.txt",
+          "rank": 212,
+          "yes": 0.0292,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "econ_social/economicsoffinancial.txt",
+          "rank": 213,
+          "yes": 0.0291,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gdp_wellbeing/S0929119920301899.txt",
+          "rank": 214,
+          "yes": 0.0291,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "merger_paradox/Siegel27sparadox.txt",
+          "rank": 215,
+          "yes": 0.029,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "deregulation/GrammE28093LeachE280.txt",
+          "rank": 216,
+          "yes": 0.0289,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "government_debt/nationaldebtasp.txt",
+          "rank": 217,
+          "yes": 0.0285,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "treatment_difference/180308807.txt",
+          "rank": 218,
+          "yes": 0.0285,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "freeze_gemany_japan/StaffChapter3html.txt",
+          "rank": 219,
+          "yes": 0.0284,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "deposit_interest/defaulthtm.txt",
+          "rank": 220,
+          "yes": 0.0283,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fixed_effect/backdoorcriterion.txt",
+          "rank": 221,
+          "yes": 0.0282,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "nominal_interest_rate/nominalinterestrateasp.txt",
+          "rank": 222,
+          "yes": 0.0282,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "network_effects/todaysrealstorythefa.txt",
+          "rank": 223,
+          "yes": 0.0281,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fdic/about.txt",
+          "rank": 224,
+          "yes": 0.028,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "interest_free_loan/interestfreeloans1.txt",
+          "rank": 225,
+          "yes": 0.0279,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "optimal_stopping/2351065.txt",
+          "rank": 226,
+          "yes": 0.0279,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "onrrp/2326853pdfrefreqidfastlydefault3A1e0b8cbcb0976b37cc46b0f2f97e70ababsegmentsorigininitiatoracceptTC1.txt",
+          "rank": 227,
+          "yes": 0.0278,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fdic/indexhtml.txt",
+          "rank": 228,
+          "yes": 0.0277,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inheritance_inequality/inheritanceandwealthinequalityevidencefrompopulationregisters.txt",
+          "rank": 229,
+          "yes": 0.0277,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "food_percent/foodexpendituresharegdp.txt",
+          "rank": 230,
+          "yes": 0.0275,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "food_percent/comparison.txt",
+          "rank": 231,
+          "yes": 0.0274,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "economy_wealth/whatexplainsrapidriseusnationalwealth.txt",
+          "rank": 232,
+          "yes": 0.0272,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "network_effects/Stiglerpdf.txt",
+          "rank": 233,
+          "yes": 0.0271,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inflation_interest/inflationinterestraterelationshipasp.txt",
+          "rank": 234,
+          "yes": 0.027,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "adjustinflation/whenpricesgowildtheimpactofhighinflationvaluationdamagesanddisputes.txt",
+          "rank": 235,
+          "yes": 0.0269,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "russia_rich/mining.txt",
+          "rank": 236,
+          "yes": 0.0269,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "purchasing_power_us_frence/whoiswealthiestfranceoramerica.txt",
+          "rank": 237,
+          "yes": 0.0263,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "coordination_game/nashequilibriumasp.txt",
+          "rank": 238,
+          "yes": 0.0261,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fdic/pr24008html.txt",
+          "rank": 239,
+          "yes": 0.0261,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "samsung_contribution/Samsung.txt",
+          "rank": 240,
+          "yes": 0.0261,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "evergrande/evergrandecollapseliquidationchinadebtdeveloperpropertygiant.txt",
+          "rank": 241,
+          "yes": 0.0258,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fed_reserve_balance/20151231.txt",
+          "rank": 242,
+          "yes": 0.0258,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "evergrande/enoughisenoughwith300billionindebtcourtsaysitstimetoliquidatechinasevergran.txt",
+          "rank": 243,
+          "yes": 0.0257,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "economic_growth/Balancedgrowthequilibrium.txt",
+          "rank": 244,
+          "yes": 0.0254,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "nominal_interest_rate/0111reuss1html.txt",
+          "rank": 245,
+          "yes": 0.0254,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "matching_price/matchingordersasp.txt",
+          "rank": 246,
+          "yes": 0.0253,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "basel3/theimpactoffederalreservepolicyonthefedsfinancialconditionsindex.txt",
+          "rank": 247,
+          "yes": 0.0252,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fed_reserve_balance/understandingthefedbalancesheetasp.txt",
+          "rank": 248,
+          "yes": 0.0252,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fed/whoownsthefederalreservebanks.txt",
+          "rank": 249,
+          "yes": 0.0252,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "blotto/negotiationgames.txt",
+          "rank": 250,
+          "yes": 0.025,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "exchange_cbdc/centralbankdigitalcurrency.txt",
+          "rank": 251,
+          "yes": 0.0243,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "purchasing_power/wagedisparityandinequalityinlatinamerica20162.txt",
+          "rank": 252,
+          "yes": 0.0243,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "omo_money_supply/0205bennhtml.txt",
+          "rank": 253,
+          "yes": 0.0242,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "constrained_optimization/1393AConstrainedOpti.txt",
+          "rank": 254,
+          "yes": 0.024,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "diminish_return/Supermodularfunction.txt",
+          "rank": 255,
+          "yes": 0.024,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "germany_inflation/19750630inflationpdf.txt",
+          "rank": 256,
+          "yes": 0.0236,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ruble_sanction/russiasanctionscentralbankrublehtml.txt",
+          "rank": 257,
+          "yes": 0.0236,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "blotto/itemid31283026.txt",
+          "rank": 258,
+          "yes": 0.0235,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "uspopulationgrowth/fertilityrateshtm.txt",
+          "rank": 259,
+          "yes": 0.0235,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "omo_money_supply/rqt1212gpdf.txt",
+          "rank": 260,
+          "yes": 0.0234,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "pluralistic/1872200redirectedFromfulltext.txt",
+          "rank": 261,
+          "yes": 0.0233,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "public_debt_default/publicdebtfaqs.txt",
+          "rank": 262,
+          "yes": 0.0231,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fed/howfederalreserveimpactsyourmoney.txt",
+          "rank": 263,
+          "yes": 0.023,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "nash_continuous/23306059.txt",
+          "rank": 264,
+          "yes": 0.023,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "onrrp/howthefedsovernightreverserepofacilityworks.txt",
+          "rank": 265,
+          "yes": 0.0229,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "merger_paradox/equitypremiumpuzzleepp.txt",
+          "rank": 266,
+          "yes": 0.0228,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "onrrp/reporeverserepoagreements.txt",
+          "rank": 267,
+          "yes": 0.0226,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "differenceindifference/Syntheticcontrolmethod.txt",
+          "rank": 268,
+          "yes": 0.0223,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "principal_agent/bearerofbadnews1.txt",
+          "rank": 269,
+          "yes": 0.0223,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "e85_oil/biofuel.txt",
+          "rank": 270,
+          "yes": 0.0221,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "invest_risk_return/riskreturn.txt",
+          "rank": 271,
+          "yes": 0.0221,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "oil_price_cap/030724interactiverussiacrudeexportsg7pricecapukrainewaruralsopecoiltankershipping.txt",
+          "rank": 272,
+          "yes": 0.0221,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "diminish_return/problem6whatismeantbyconstantopportunitycostsandin.txt",
+          "rank": 273,
+          "yes": 0.022,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "elastic_substitution/Elasticityofsubstitution.txt",
+          "rank": 274,
+          "yes": 0.0219,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "frisch/27919613pdfrefreqidf.txt",
+          "rank": 275,
+          "yes": 0.0219,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inflation_unemployment/S0304393215000793.txt",
+          "rank": 276,
+          "yes": 0.0218,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "frisch/FrischE28093WaughE28.txt",
+          "rank": 277,
+          "yes": 0.0217,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "federal_reserve_tax/deficittracker.txt",
+          "rank": 278,
+          "yes": 0.0216,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "interest_rate_parity/2798.txt",
+          "rank": 279,
+          "yes": 0.0216,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inheritance_inequality/inheritanceinequality.txt",
+          "rank": 280,
+          "yes": 0.0215,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fixed_effect/S0165176522001823.txt",
+          "rank": 281,
+          "yes": 0.0214,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "Irreversibility/valuecreation.txt",
+          "rank": 282,
+          "yes": 0.0213,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "printmoney_inflation/bonds.txt",
+          "rank": 283,
+          "yes": 0.0212,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "weather_data/businessmodelcanvastemplate.txt",
+          "rank": 284,
+          "yes": 0.0212,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "federal_reserve_tax/chapter4editionpreli.txt",
+          "rank": 285,
+          "yes": 0.0211,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "nominal_interest_rate/quantitativeeasingasp.txt",
+          "rank": 286,
+          "yes": 0.021,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bid_auction/AuctionNavigatingtheTreasuryBillAuctionProcesshtml.txt",
+          "rank": 287,
+          "yes": 0.0209,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "germany_inflation/greatinflation.txt",
+          "rank": 288,
+          "yes": 0.0209,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "micro_foundation/islmmodelasp.txt",
+          "rank": 289,
+          "yes": 0.0209,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "forbidden_regression/0930.txt",
+          "rank": 290,
+          "yes": 0.0207,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "weather_data/understandinglicensingbusinessmodel.txt",
+          "rank": 291,
+          "yes": 0.0206,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fed_reserve_balance/federalreservebalancesheet.txt",
+          "rank": 292,
+          "yes": 0.0204,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "negative_gdp/chapter07pdf.txt",
+          "rank": 293,
+          "yes": 0.0204,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "onrrp/howdoesfedinfluenceinterestratesusingnewtools.txt",
+          "rank": 294,
+          "yes": 0.0203,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inflation_unemployment/fedsaimtoreduceinflationto2risksarecessionnewresearchsuggests.txt",
+          "rank": 295,
+          "yes": 0.02,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "pluralistic/pluralisticignorance1.txt",
+          "rank": 296,
+          "yes": 0.0199,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "adjustinflation/inflationadjustment2023.txt",
+          "rank": 297,
+          "yes": 0.0198,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "walrasian_demand/lecture05pdf.txt",
+          "rank": 298,
+          "yes": 0.0198,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "samsung_contribution/samsungfacts.txt",
+          "rank": 299,
+          "yes": 0.0196,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "interest_free_loan/Consolbond.txt",
+          "rank": 300,
+          "yes": 0.0194,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "basel3/EPR2022CPFFboyarchenkopdfsclangen.txt",
+          "rank": 301,
+          "yes": 0.0193,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bid_auction/generaltermsshtml.txt",
+          "rank": 302,
+          "yes": 0.0193,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "differenceindifference/wagetaxemployers.txt",
+          "rank": 303,
+          "yes": 0.0193,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inflation_unemployment/whatisphillipscurvewhyflattened.txt",
+          "rank": 304,
+          "yes": 0.0193,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fed_reserve_balance/bstfedsbalancesheethtm.txt",
+          "rank": 305,
+          "yes": 0.0191,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "abolish_trade/YearWithoutaSummer.txt",
+          "rank": 306,
+          "yes": 0.0189,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "interest_free_loan/viewcontentcgiarticle2011contextmulr.txt",
+          "rank": 307,
+          "yes": 0.0188,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "abolish_trade/russiaukrainewarimpactsupplychainsinflationhtml.txt",
+          "rank": 308,
+          "yes": 0.0187,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ces_production/lecture4ces.txt",
+          "rank": 309,
+          "yes": 0.0187,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "econ_social/typeiandtypeiierrors.txt",
+          "rank": 310,
+          "yes": 0.0187,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "coordination_game/Coordinationgame.txt",
+          "rank": 311,
+          "yes": 0.0185,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "sabotage_product/monopoly3rddegreepricediscrimination.txt",
+          "rank": 312,
+          "yes": 0.0185,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "decoy_effect/S2405844020303042.txt",
+          "rank": 313,
+          "yes": 0.0184,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "invest_risk_return/riskandreturn.txt",
+          "rank": 314,
+          "yes": 0.0184,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "coordination_game/Prisoner27sdilemma.txt",
+          "rank": 315,
+          "yes": 0.0183,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "invest_risk_return/riskreturntradeoffasp.txt",
+          "rank": 316,
+          "yes": 0.0183,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "oil_price_cap/APeekAtRussiasResponseToTheG7OilPriceCaphtml.txt",
+          "rank": 317,
+          "yes": 0.0183,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "russia_sanction_oil/sanction_energy_urls.txt",
+          "rank": 318,
+          "yes": 0.0183,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "stochastic_dominance/temporalvonneumannmorgensterninducedpreferences.txt",
+          "rank": 319,
+          "yes": 0.0183,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bronze_coin/Aesgrave.txt",
+          "rank": 320,
+          "yes": 0.0182,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bronze_coin/Historyofcoppercurre.txt",
+          "rank": 321,
+          "yes": 0.0182,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ruble_sanction/7225332html.txt",
+          "rank": 322,
+          "yes": 0.0182,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "stochastic_dominance/Stochasticdominance.txt",
+          "rank": 323,
+          "yes": 0.0182,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "germany_inflation/1970sgreatinflationasp.txt",
+          "rank": 324,
+          "yes": 0.0181,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bootstrap/180904016pdf.txt",
+          "rank": 325,
+          "yes": 0.0179,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "basel3/leverageratios.txt",
+          "rank": 326,
+          "yes": 0.0177,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "evergrande/indexhtml.txt",
+          "rank": 327,
+          "yes": 0.0177,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "matching_price/insandoutsshortselling.txt",
+          "rank": 328,
+          "yes": 0.0177,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "network_effects/ftcsuesfacebookilleg.txt",
+          "rank": 329,
+          "yes": 0.0177,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "deposit_interest/currencyhtml.txt",
+          "rank": 330,
+          "yes": 0.0176,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "blotto/Blottogame.txt",
+          "rank": 331,
+          "yes": 0.0175,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "weather_data/coststructure.txt",
+          "rank": 332,
+          "yes": 0.0175,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bid_auction/ci112pdf.txt",
+          "rank": 333,
+          "yes": 0.0172,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "e85_oil/0105.txt",
+          "rank": 334,
+          "yes": 0.0172,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "food_percent/2063AApplicationsLeontiefModels.txt",
+          "rank": 335,
+          "yes": 0.0172,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inflation_unemployment/phillipscurveunemploymentvsinflation5324686.txt",
+          "rank": 336,
+          "yes": 0.0172,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "julia_python/nojuliaisnot34000000000timesfasterthanpythonf63e956313d7.txt",
+          "rank": 337,
+          "yes": 0.0172,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ppf_retire/NBK56641.txt",
+          "rank": 338,
+          "yes": 0.0172,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "printmoney_inflation/introductiontobonds.txt",
+          "rank": 339,
+          "yes": 0.0171,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "single_currency/howdointerestratesandinflationaffectforex230117.txt",
+          "rank": 340,
+          "yes": 0.0171,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "blotto/negotiationgameswhohaspowertomkinnaird.txt",
+          "rank": 341,
+          "yes": 0.017,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "Irreversibility/743.txt",
+          "rank": 342,
+          "yes": 0.0168,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inflation_unemployment/paperscfmabstractid4438769.txt",
+          "rank": 343,
+          "yes": 0.0162,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "interest_free_loan/interestfreeloans.txt",
+          "rank": 344,
+          "yes": 0.0161,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bootstrap/618.txt",
+          "rank": 345,
+          "yes": 0.016,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bronze_coin/howdoweusesilverinto.txt",
+          "rank": 346,
+          "yes": 0.0159,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "exchange_cbdc/cbdcwhitepapermay2023html.txt",
+          "rank": 347,
+          "yes": 0.0153,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ruble_sanction/89890648cms.txt",
+          "rank": 348,
+          "yes": 0.0153,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "water_economic_nature/commodity.txt",
+          "rank": 349,
+          "yes": 0.0153,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "country_firm/viewtopicphpt20987.txt",
+          "rank": 350,
+          "yes": 0.0152,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "public_debt_default/GFDDDM04.txt",
+          "rank": 351,
+          "yes": 0.015,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bell_number/Weakordering.txt",
+          "rank": 352,
+          "yes": 0.0149,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "forbidden_regression/de13baumpdf.txt",
+          "rank": 353,
+          "yes": 0.0149,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "relationship_moderator/moderatingvariable.txt",
+          "rank": 354,
+          "yes": 0.0149,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "pluralistic/dealingpluralisticignorancefrederikbisbjerg.txt",
+          "rank": 355,
+          "yes": 0.0148,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "hyperbolicsine/BellemareWichmanIHSFebruary2019pdf.txt",
+          "rank": 356,
+          "yes": 0.0147,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "chi_squared/Chisquareddistribution.txt",
+          "rank": 357,
+          "yes": 0.0145,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "constrained_optimization/content.txt",
+          "rank": 358,
+          "yes": 0.0145,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "omo_money_supply/treasurysecurities.txt",
+          "rank": 359,
+          "yes": 0.0145,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "tesla_free_charging/elonmuskmakesteslasuperchargersfreeinisraelamidtensions18025061htm.txt",
+          "rank": 360,
+          "yes": 0.0144,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "negative_gdp/investmentnominalgdp.txt",
+          "rank": 361,
+          "yes": 0.0143,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "blotto/ProcurementGuidanceNegotiationandBestFinalOfferpdf.txt",
+          "rank": 362,
+          "yes": 0.0142,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "freeze_gemany_japan/axispowersinworldwarii.txt",
+          "rank": 363,
+          "yes": 0.0142,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "econ_social/typeiandtypeiierrors1.txt",
+          "rank": 364,
+          "yes": 0.014,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ces_production/productionfunction.txt",
+          "rank": 365,
+          "yes": 0.0139,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "likelyhood/Formfitandfunction.txt",
+          "rank": 366,
+          "yes": 0.0135,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "omo_money_supply/bstopenmarketopshtm.txt",
+          "rank": 367,
+          "yes": 0.0135,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "relationship_moderator/36816472.txt",
+          "rank": 368,
+          "yes": 0.0134,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ruble_sanction/rublecollapseukrainerussiawar.txt",
+          "rank": 369,
+          "yes": 0.0134,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "deposit_interest/usfederalreserveinterestrategadsource1gclidCj0KCQjw5cOwBhCiARIsAJ5njubY7roReD8pZnXaznsNYIWpUO4CkMcdaCxTjy6RsLGeT4X421SQaAuWrEALwwcB.txt",
+          "rank": 370,
+          "yes": 0.0133,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gdp_wellbeing/externalsourcesoffinanceadvantagesanddisadvantages.txt",
+          "rank": 371,
+          "yes": 0.0133,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "likelyhood/lecture2015pdf.txt",
+          "rank": 372,
+          "yes": 0.0133,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "stochastic_dominance/vonNeumannMorgensternutilityfunction.txt",
+          "rank": 373,
+          "yes": 0.0133,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "forbidden_regression/notesonforbiddenregressionspdf.txt",
+          "rank": 374,
+          "yes": 0.0132,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "optimal_stopping/S0167637721000493.txt",
+          "rank": 375,
+          "yes": 0.013,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "nash_continuous/48cb7ae4210825b7de3d7fc0bcc8553fMIT6254S10lec06bpdf.txt",
+          "rank": 376,
+          "yes": 0.0129,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "optimal_stopping/1469768820222095924.txt",
+          "rank": 377,
+          "yes": 0.0128,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "invest_risk_return/1807.txt",
+          "rank": 378,
+          "yes": 0.0127,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "nash_continuous/2999512pdfrefreqidfastlydefault3Aaccb45262d2fb733289ffa4ea35f9081absegmentsorigininitiatoracceptTC1.txt",
+          "rank": 379,
+          "yes": 0.0127,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "likelyhood/Likelihoodratiotest.txt",
+          "rank": 380,
+          "yes": 0.0126,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "principal_agent/bearerofbadnews.txt",
+          "rank": 381,
+          "yes": 0.0125,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "tesla_free_charging/article767885.txt",
+          "rank": 382,
+          "yes": 0.0123,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "e85_oil/es05.txt",
+          "rank": 383,
+          "yes": 0.0122,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "micro_foundation/S1574008004800051.txt",
+          "rank": 384,
+          "yes": 0.0121,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "Irreversibility/33265832.txt",
+          "rank": 385,
+          "yes": 0.012,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "decoy_effect/Decoyeffect.txt",
+          "rank": 386,
+          "yes": 0.0119,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "volunteerdillema/tragedyofthecommonsimpactonsustainabilityissues.txt",
+          "rank": 387,
+          "yes": 0.0119,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "evergrande/chinaspropertygiantevergrandeorderedtoliquidateasdebttalksfail.txt",
+          "rank": 388,
+          "yes": 0.0117,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "impression_management/Signallingeconomics.txt",
+          "rank": 389,
+          "yes": 0.0117,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bootstrap/asymptoticnormality.txt",
+          "rank": 390,
+          "yes": 0.0116,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "constrained_optimization/Maximizehtml.txt",
+          "rank": 391,
+          "yes": 0.0115,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fixed_effect/103fixedeffectsregressionhtml.txt",
+          "rank": 392,
+          "yes": 0.0114,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fed/suddenlyexpectationsforfedratecutsareallovertheplacebb093851.txt",
+          "rank": 393,
+          "yes": 0.0113,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gain_from_trade/whydoyougethungryaftereatinganapple.txt",
+          "rank": 394,
+          "yes": 0.0113,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "Irreversibility/Irreversibleprocess.txt",
+          "rank": 395,
+          "yes": 0.0113,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gdp_network/networkgraph.txt",
+          "rank": 396,
+          "yes": 0.0112,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "cpi_shift/drivinggrowthrolekeyperformanceindicators.txt",
+          "rank": 397,
+          "yes": 0.0111,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "kalman_filter/384545ABCCB0044179727B81288D0952.txt",
+          "rank": 398,
+          "yes": 0.011,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "micro_foundation/behavioralnewkeynesianmodelpdf.txt",
+          "rank": 399,
+          "yes": 0.011,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "adjustinflation/inflationadjustedreturnasp.txt",
+          "rank": 400,
+          "yes": 0.0109,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bootstrap/nmeth3414.txt",
+          "rank": 401,
+          "yes": 0.0109,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "tesla_free_charging/Complementarygood.txt",
+          "rank": 402,
+          "yes": 0.0108,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "kalman_filter/akalmanfilterapproachtoestimatingtheuknairu.txt",
+          "rank": 403,
+          "yes": 0.0107,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "likelyhood/fitpdf.txt",
+          "rank": 404,
+          "yes": 0.0107,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "samsung_contribution/top10chaebolchiefsdrivingconglomeratesinsouthkorea.txt",
+          "rank": 405,
+          "yes": 0.0107,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "walrasian_demand/EC5012020PS32020Solutionspdf.txt",
+          "rank": 406,
+          "yes": 0.0107,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ppf_retire/eadf5038e4904f9b892a9ef9e3a82382pdf.txt",
+          "rank": 407,
+          "yes": 0.0106,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "principal_agent/qprincipalbridgeengi.txt",
+          "rank": 408,
+          "yes": 0.0106,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "quadratic_form/matrix.txt",
+          "rank": 409,
+          "yes": 0.0106,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fdic/understandingthefunctionofthefdic.txt",
+          "rank": 410,
+          "yes": 0.0105,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "forbidden_regression/Instrumental20Variable20Estimation20with20Heteroskedasticity20and20Many20Instrumentspdf.txt",
+          "rank": 411,
+          "yes": 0.0105,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "frisch/FanQingliangEndogeno.txt",
+          "rank": 412,
+          "yes": 0.0105,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "impression_management/Impressionmanagement.txt",
+          "rank": 413,
+          "yes": 0.0104,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ces_production/meaningofproductionf.txt",
+          "rank": 414,
+          "yes": 0.0103,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "russia_sanction_oil/2023Russianoilproductssanctionsandpricecap.txt",
+          "rank": 415,
+          "yes": 0.0103,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "city_geometry/city_formula.txt",
+          "rank": 416,
+          "yes": 0.0101,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "samsung_contribution/timingiseverythingwithasc606thenewrevenuerecognitionstandard.txt",
+          "rank": 417,
+          "yes": 0.0101,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "city_geometry/thegeometriccity.txt",
+          "rank": 418,
+          "yes": 0.01,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "matching_price/Howmuchdoesitcosttobuy100sharesofstock.txt",
+          "rank": 419,
+          "yes": 0.0099,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fill_in_data_gap/CubicHermitespline.txt",
+          "rank": 420,
+          "yes": 0.0098,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "decoy_effect/thetransitivityaxiom.txt",
+          "rank": 421,
+          "yes": 0.0097,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "uspopulationgrowth/59899.txt",
+          "rank": 422,
+          "yes": 0.0097,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+          "rank": 423,
+          "yes": 0.0097,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gdp_network/S0303243422000228.txt",
+          "rank": 424,
+          "yes": 0.0096,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "frisch/errortermasp.txt",
+          "rank": 425,
+          "yes": 0.0095,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "oil_price_cap/indexhtml.txt",
+          "rank": 426,
+          "yes": 0.0095,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ppf_retire/41669697pdfrefreqidfastlydefault3Aa1403ef875a21366d708ef282c703813absegmentsorigininitiatoracceptTC1.txt",
+          "rank": 427,
+          "yes": 0.0095,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "relationship_moderator/acomprehensiveguidet.txt",
+          "rank": 428,
+          "yes": 0.0095,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "city_geometry/1183544087fulltabArt.txt",
+          "rank": 429,
+          "yes": 0.0094,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "forbidden_regression/1536867X19893614.txt",
+          "rank": 430,
+          "yes": 0.0093,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "uspopulationgrowth/Totalfertilityrate.txt",
+          "rank": 431,
+          "yes": 0.0093,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "frisch/Instrumentalvariable.txt",
+          "rank": 432,
+          "yes": 0.0092,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "julia_python/nyfed.txt",
+          "rank": 433,
+          "yes": 0.0092,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "merger_paradox/eppasp.txt",
+          "rank": 434,
+          "yes": 0.0092,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "adjustinflation/impactofinflationonbusinessvaluations.txt",
+          "rank": 435,
+          "yes": 0.0091,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "chi_squared/review.txt",
+          "rank": 436,
+          "yes": 0.0091,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "quadratic_form/summationpdf.txt",
+          "rank": 437,
+          "yes": 0.0091,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "walrasian_demand/homework2econs501fall2016ansallpdf.txt",
+          "rank": 438,
+          "yes": 0.0091,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ces_production/productionfunctionme.txt",
+          "rank": 439,
+          "yes": 0.009,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "efficiency_equity/495.txt",
+          "rank": 440,
+          "yes": 0.009,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ppf_retire/S0164070421000860.txt",
+          "rank": 441,
+          "yes": 0.009,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "quadratic_form/Quadraticequation.txt",
+          "rank": 442,
+          "yes": 0.009,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "impression_management/drivingcompanyvaluew.txt",
+          "rank": 443,
+          "yes": 0.0089,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "hyperbolicsine/loghtml.txt",
+          "rank": 444,
+          "yes": 0.0087,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "us_german/germanbusinessculture.txt",
+          "rank": 445,
+          "yes": 0.0085,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "stochastic_dominance/exponentialrandomnumbergeneration.txt",
+          "rank": 446,
+          "yes": 0.0084,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "decoy_effect/michelregenwetter1pdf.txt",
+          "rank": 447,
+          "yes": 0.0083,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "Irreversibility/230616370pdf.txt",
+          "rank": 448,
+          "yes": 0.0083,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "julia_python/juliavspython.txt",
+          "rank": 449,
+          "yes": 0.0083,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "treatment_difference/w29691pdf.txt",
+          "rank": 450,
+          "yes": 0.0083,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bell_number/MurrayandDelhunty2000pdf.txt",
+          "rank": 451,
+          "yes": 0.0082,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "chi_squared/new.txt",
+          "rank": 452,
+          "yes": 0.0082,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "city_geometry/9783319307503.txt",
+          "rank": 453,
+          "yes": 0.0082,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "nash_continuous/ch10.txt",
+          "rank": 454,
+          "yes": 0.0082,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "sabotage_product/theendofethereumminingcouldbeabonanzaforgpushoppers.txt",
+          "rank": 455,
+          "yes": 0.0082,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "abolish_trade/1815eruptionofMountTambora.txt",
+          "rank": 456,
+          "yes": 0.0081,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "purchasing_power_us_frence/whycoketastesbetterinfrance.txt",
+          "rank": 457,
+          "yes": 0.0081,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bid_auction/howauctionswork.txt",
+          "rank": 458,
+          "yes": 0.008,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "kalman_filter/howcanyouapplystatespacemethodsdesignw6rce.txt",
+          "rank": 459,
+          "yes": 0.008,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bell_number/AAAI02cosamechanismpdf.txt",
+          "rank": 460,
+          "yes": 0.0079,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "interest_free_loan/provideinterestfreeloanphplangen.txt",
+          "rank": 461,
+          "yes": 0.0079,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "relationship_moderator/interactionpdf.txt",
+          "rank": 462,
+          "yes": 0.0079,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "treatment_difference/soyouvebeentolddd109.txt",
+          "rank": 463,
+          "yes": 0.0079,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "uspopulationgrowth/ImmigrantsComingAmericaOlderAges.txt",
+          "rank": 464,
+          "yes": 0.0079,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "tesla_free_charging/elonmuskdeclaresallteslasuperchargersinisraelfree.txt",
+          "rank": 465,
+          "yes": 0.0078,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bell_number/7148306pdf.txt",
+          "rank": 466,
+          "yes": 0.0077,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "constrained_optimization/algebraicconstraint.txt",
+          "rank": 467,
+          "yes": 0.0077,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gaza_aid/indexhtml.txt",
+          "rank": 468,
+          "yes": 0.0077,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "interest_rate_parity/shortterminterestrate.txt",
+          "rank": 469,
+          "yes": 0.0077,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "sabotage_product/4727825.txt",
+          "rank": 470,
+          "yes": 0.0076,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "matching_price/stockgainsandlossesasp.txt",
+          "rank": 471,
+          "yes": 0.0072,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "differenceindifference/1720899differenceindifferencestwowayfixedeffectsmodel.txt",
+          "rank": 472,
+          "yes": 0.0071,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fixed_effect/9477591.txt",
+          "rank": 473,
+          "yes": 0.007,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gdp_network/gdpnetwork.txt",
+          "rank": 474,
+          "yes": 0.007,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "optimal_stopping/dxZhou2020epdf.txt",
+          "rank": 475,
+          "yes": 0.007,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "pluralistic/pluralisticignorance11.txt",
+          "rank": 476,
+          "yes": 0.007,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "nash_continuous/indrajitmallickarticleontheexistenceofpurestrategypdf.txt",
+          "rank": 477,
+          "yes": 0.0069,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "us_german/2449414.txt",
+          "rank": 478,
+          "yes": 0.0069,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "chi_squared/component.txt",
+          "rank": 479,
+          "yes": 0.0068,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "chi_squared/TGeoEltucxxhtml.txt",
+          "rank": 480,
+          "yes": 0.0067,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "russia_sanction_oil/indexhtml.txt",
+          "rank": 481,
+          "yes": 0.0067,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "inflation_interest/howdoesraisinginterestrateshelpinflation.txt",
+          "rank": 482,
+          "yes": 0.0064,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "ceopay/hasceototalcompensationpubliclylistedcompaniesrunbibb.txt",
+          "rank": 483,
+          "yes": 0.0063,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "sabotage_product/nvidiagpuminerultimateguidemininggraphicscardskessiegngjc.txt",
+          "rank": 484,
+          "yes": 0.0062,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "sabotage_product/nvidialhrexplainedwhatisalitehashrategpuhtml.txt",
+          "rank": 485,
+          "yes": 0.0062,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "tesla_free_charging/teslasuperchargersinisraelarenowfreeforusersdeclareselonmusk41697084486407html.txt",
+          "rank": 486,
+          "yes": 0.0062,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bell_number/preferencemapknowconsumerproducts.txt",
+          "rank": 487,
+          "yes": 0.0061,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "weather_data/incidentandemergencymanagementmarket.txt",
+          "rank": 488,
+          "yes": 0.0061,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fill_in_data_gap/PMC7527444.txt",
+          "rank": 489,
+          "yes": 0.006,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fill_in_data_gap/pascualgranadojpdf.txt",
+          "rank": 490,
+          "yes": 0.0058,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "samsung_contribution/samsungsalesstatistics.txt",
+          "rank": 491,
+          "yes": 0.0058,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "decoy_effect/microeconomics.txt",
+          "rank": 492,
+          "yes": 0.0057,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gain_from_trade/ifyourenothungryenoughtoeatanapple.txt",
+          "rank": 493,
+          "yes": 0.0057,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "purchasing_power_us_frence/mcdonaldsfrancemenu.txt",
+          "rank": 494,
+          "yes": 0.0057,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "basel3/115009834408RegulatoryCapitalRequirementsforLineofCreditProducts.txt",
+          "rank": 495,
+          "yes": 0.0056,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "quadratic_form/quadraticformofamatrixhtml.txt",
+          "rank": 496,
+          "yes": 0.0056,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "julia_python/juliavspythonacomparisonoftwopopularprogramminglanguages.txt",
+          "rank": 497,
+          "yes": 0.0055,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "city_geometry/a10828symbolismandge.txt",
+          "rank": 498,
+          "yes": 0.0054,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "treatment_difference/PMC14669.txt",
+          "rank": 499,
+          "yes": 0.0053,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "hyperbolicsine/datatransformationsformultiplelinearregression.txt",
+          "rank": 500,
+          "yes": 0.005,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "fixed_effect/fixedeffectregressionsimplyexplainedab690bd885cf.txt",
+          "rank": 501,
+          "yes": 0.0049,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "invest_risk_return/riskreturns.txt",
+          "rank": 502,
+          "yes": 0.0049,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "cpi_shift/ultimateperformanceindexguide.txt",
+          "rank": 503,
+          "yes": 0.0048,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gain_from_trade/ifyoudontwantanappleareyoutrulyhungry.txt",
+          "rank": 504,
+          "yes": 0.0048,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "us_german/en.txt",
+          "rank": 505,
+          "yes": 0.0048,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "us_german/ErwerbderdeutschenStaatsbuergerschaftdurchEingbuergerungenhtml.txt",
+          "rank": 506,
+          "yes": 0.0047,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "relationship_moderator/PMC8050118.txt",
+          "rank": 507,
+          "yes": 0.0046,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "hyperbolicsine/logtransformationpurposeandinterpretation9444b4b049c9.txt",
+          "rank": 508,
+          "yes": 0.0045,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "impression_management/bodylanguageofgoodfi.txt",
+          "rank": 509,
+          "yes": 0.0042,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "likelyhood/functionalformsforsimplelinearregression.txt",
+          "rank": 510,
+          "yes": 0.0042,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "quadratic_form/quadratics.txt",
+          "rank": 511,
+          "yes": 0.0042,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "bootstrap/asymptoticnormality1.txt",
+          "rank": 512,
+          "yes": 0.0041,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "matching_price/johnbuys100sharesofstockat100persharethepricegoesupby301825html.txt",
+          "rank": 513,
+          "yes": 0.004,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "julia_python/pythonvsjuliawhichisthebestlanguagefordatascience.txt",
+          "rank": 514,
+          "yes": 0.0035,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "gdp_network/restaurantrealestate.txt",
+          "rank": 515,
+          "yes": 0.0033,
+          "retained": false,
+          "gold": false
+        },
+        {
+          "id": "constrained_optimization/constrainednonlinear.txt",
+          "rank": 516,
+          "yes": 0.0032,
+          "retained": false,
+          "gold": false
+        }
+      ]
+    }
+  ],
+  "note": "Non-oracle query-relative negative calibration. Full documents are never truncated. Group probabilities are not globally comparable; this is a discovery/coverage diagnostic, not BRIGHT nDCG."
+}

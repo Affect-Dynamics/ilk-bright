@@ -1,0 +1,116 @@
+{
+  "config": {
+    "task": "earth_science",
+    "corpusHash": "e97936c85c0a89a525e3a02d02d09263c904d68b8915e827f8a7db7cdd6137cb",
+    "queryHash": "9012b84db6bfa7882cb4f62935d9bac8f41a2137f53d0f5a5dd9dd2e7d593af3",
+    "replayHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "batch": 10,
+    "excerpt": 1800,
+    "profile": "published",
+    "prompt": "original",
+    "grade": "choice",
+    "maxDocs": 200,
+    "arms": [
+      "bm25_100",
+      "bm25_200",
+      "lexical",
+      "capability",
+      "both",
+      "allocation_90_10"
+    ],
+    "offline": false,
+    "blind": true,
+    "model": "drex-latest",
+    "base": "https://console.nace.ai/v1/systemone",
+    "audit": false,
+    "version": "0.4.1"
+  },
+  "queries": 10,
+  "arms": {
+    "bm25_100": {
+      "meanCandidates": 100,
+      "recall": 0.5633333333333332,
+      "oracle": 0.6233437074123478,
+      "addedGold": 0,
+      "rescued": 0,
+      "empty": 2,
+      "fallback": 0,
+      "ndcg10": 0.24760385080622888,
+      "recall100": 0.5633333333333332,
+      "mrr100": 0.23349831862126944
+    },
+    "bm25_200": {
+      "meanCandidates": 200,
+      "recall": 0.6633333333333333,
+      "oracle": 0.7032238619928168,
+      "addedGold": 4,
+      "rescued": 0,
+      "empty": 2,
+      "fallback": 0,
+      "ndcg10": 0.22818116481712708,
+      "recall100": 0.6466666666666666,
+      "mrr100": 0.21123406341941808
+    },
+    "lexical": {
+      "meanCandidates": 200,
+      "recall": 0.7133333333333333,
+      "oracle": 0.741909142716271,
+      "addedGold": 5,
+      "rescued": 0,
+      "empty": 2,
+      "fallback": 0,
+      "ndcg10": 0.22818116481712708,
+      "recall100": 0.5966666666666667,
+      "mrr100": 0.21114348370927316
+    },
+    "capability": {
+      "meanCandidates": 200,
+      "recall": 0.6133333333333334,
+      "oracle": 0.662028988135802,
+      "addedGold": 1,
+      "rescued": 0,
+      "empty": 2,
+      "fallback": 0,
+      "ndcg10": 0.24760385080622888,
+      "recall100": 0.6133333333333334,
+      "mrr100": 0.23407236729817377
+    },
+    "both": {
+      "meanCandidates": 200,
+      "recall": 0.6466666666666667,
+      "oracle": 0.6901914854017797,
+      "addedGold": 3,
+      "rescued": 0,
+      "empty": 2,
+      "fallback": 0,
+      "ndcg10": 0.24760385080622888,
+      "recall100": 0.63,
+      "mrr100": 0.23247605363984675
+    },
+    "allocation_90_10": {
+      "meanCandidates": 200,
+      "recall": 0.7133333333333333,
+      "oracle": 0.741909142716271,
+      "addedGold": 5,
+      "rescued": 0,
+      "empty": 2,
+      "fallback": 0,
+      "ndcg10": 0.22818116481712708,
+      "recall100": 0.58,
+      "mrr100": 0.21075293753865182
+    }
+  },
+  "unique": {
+    "lexicalOnly": 4,
+    "capabilityOnly": 1,
+    "shared": 1,
+    "lexicalRescue": 0,
+    "capabilityRescue": 1
+  },
+  "posts": 50,
+  "questions": 510,
+  "inputTokens": 374354,
+  "outputTokens": 0,
+  "meanMs": 3721.232280000001,
+  "meanUnion": 200
+}

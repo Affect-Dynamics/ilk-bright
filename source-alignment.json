@@ -1,0 +1,241 @@
+{
+  "task": "economics",
+  "revision": "main",
+  "method": "Source ID stem + exact/whitespace-normalized text alignment; no gold labels or model calls",
+  "stats": {
+    "shortDocuments": 50220,
+    "longDocuments": 516,
+    "stemCandidates": 50220,
+    "exactMatches": 50204,
+    "normalizedMatches": 13,
+    "ambiguousParents": 0,
+    "unmatched": 3
+  },
+  "examples": [
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_76.txt",
+      "stem": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets",
+      "candidateParents": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+          "offset": 18223,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "Changing societal norms and other factors have reshaped recent generations of\nAmerican families. Following the baby boom from 1946 to 1964, birth rates\nplummeted through the early 1970s, then fluctuat"
+    },
+    {
+      "id": "uspopulationgrowth/59899_20.txt",
+      "stem": "uspopulationgrowth/59899",
+      "candidateParents": [
+        "uspopulationgrowth/59899.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/59899.txt",
+          "offset": 3175,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "Table of Contents"
+    },
+    {
+      "id": "uspopulationgrowth/Totalfertilityrate_142.txt",
+      "stem": "uspopulationgrowth/Totalfertilityrate",
+      "candidateParents": [
+        "uspopulationgrowth/Totalfertilityrate.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/Totalfertilityrate.txt",
+          "offset": 48772,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "###  Northern America  [  [ edit\n](/w/index.php?title=Total_fertility_rate&action=edit&section=28 \"Edit\nsection: Northern America\") ]"
+    },
+    {
+      "id": "uspopulationgrowth/Totalfertilityrate_170.txt",
+      "stem": "uspopulationgrowth/Totalfertilityrate",
+      "candidateParents": [
+        "uspopulationgrowth/Totalfertilityrate.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/Totalfertilityrate.txt",
+          "offset": 81598,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "* This page was last edited on 10 March 2024, at 16:35  (UTC)  .\n* Text is available under the [ Creative Commons Attribution-ShareAlike License 4.0 ](//en.wikipedia.org/wiki/Wikipedia:Text_of_the_Cre"
+    },
+    {
+      "id": "uspopulationgrowth/Totalfertilityrate_59.txt",
+      "stem": "uspopulationgrowth/Totalfertilityrate",
+      "candidateParents": [
+        "uspopulationgrowth/Totalfertilityrate.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/Totalfertilityrate.txt",
+          "offset": 18986,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "The TPFR (total _period_ fertility rate) is affected by a [ tempo effect\n](/wiki/Tempo_effect \"Tempo effect\") —if age of childbearing increases (and\nlife cycle fertility is unchanged) then while the a"
+    },
+    {
+      "id": "uspopulationgrowth/Totalfertilityrate_29.txt",
+      "stem": "uspopulationgrowth/Totalfertilityrate",
+      "candidateParents": [
+        "uspopulationgrowth/Totalfertilityrate.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/Totalfertilityrate.txt",
+          "offset": 39,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "move to sidebar  hide"
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_141.txt",
+      "stem": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets",
+      "candidateParents": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+          "offset": 60034,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "Topics:  [ Fiscal & Economic Policy ](/en/topics/fiscal-and-economic-policy) &\n[ U.S. State Policy ](/en/topics/us-state-policy)"
+    },
+    {
+      "id": "uspopulationgrowth/59899_88.txt",
+      "stem": "uspopulationgrowth/59899",
+      "candidateParents": [
+        "uspopulationgrowth/59899.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/59899.txt",
+          "offset": 18727,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "To estimate the size of the labor force, CBO uses the civilian\nnoninstitutionalized population. To project that population, CBO uses the\nhistorical ratio of the Social Security area population to the "
+    },
+    {
+      "id": "uspopulationgrowth/59899_225.txt",
+      "stem": "uspopulationgrowth/59899",
+      "candidateParents": [
+        "uspopulationgrowth/59899.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/59899.txt",
+          "offset": 57543,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "2  . For a complete definition of the other-foreign-national category and\nother categories of immigrants used in this report, see  Appendix C  . The\nother categories are LPR+ (lawful permanent residen"
+    },
+    {
+      "id": "uspopulationgrowth/ImmigrantsComingAmericaOlderAges_7.txt",
+      "stem": "uspopulationgrowth/ImmigrantsComingAmericaOlderAges",
+      "candidateParents": [
+        "uspopulationgrowth/ImmigrantsComingAmericaOlderAges.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/ImmigrantsComingAmericaOlderAges.txt",
+          "offset": 28453,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "population has aged significantly in the last two decades.\n**The Increasing Age of all Immigrants.** Figure 10 shows the average age of\nall immigrants — newcomers and established immigrants — relative"
+    },
+    {
+      "id": "uspopulationgrowth/Totalfertilityrate_151.txt",
+      "stem": "uspopulationgrowth/Totalfertilityrate",
+      "candidateParents": [
+        "uspopulationgrowth/Totalfertilityrate.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/Totalfertilityrate.txt",
+          "offset": 49999,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "The total fertility rate in the United States after [ World War II\n](/wiki/World_War_II \"World War II\") peaked at about 3.8 children per female\nin the late 1950s, dropped to below replacement in the e"
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_11.txt",
+      "stem": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets",
+      "candidateParents": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+          "offset": 4060,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "Pew's Anniversary"
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_38.txt",
+      "stem": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets",
+      "candidateParents": [
+        "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets.txt",
+          "offset": 1493,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "* [ Communities ](/en/projects#communities)\n* [ Courts & Communities ](/en/projects/courts-and-communities)\n* [ Philadelphia ](/en/projects/supporting-the-greater-philadelphia-area)\n* [ Philadelphia R"
+    },
+    {
+      "id": "uspopulationgrowth/fertilityrateshtm_74.txt",
+      "stem": "uspopulationgrowth/fertilityrateshtm",
+      "candidateParents": [
+        "uspopulationgrowth/fertilityrateshtm.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/fertilityrateshtm.txt",
+          "offset": 6017,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "Copy the URL to open this chart with all your selections."
+    },
+    {
+      "id": "uspopulationgrowth/59899_252.txt",
+      "stem": "uspopulationgrowth/59899",
+      "candidateParents": [
+        "uspopulationgrowth/59899.txt"
+      ],
+      "matches": [
+        {
+          "parentId": "uspopulationgrowth/59899.txt",
+          "offset": 68055,
+          "method": "exact"
+        }
+      ],
+      "excerpt": "The **total fertility rate** represents the average number of children that a\nwoman would have if, in each year of her life, she experienced the birth rates\nobserved or assumed for that year and if sh"
+    }
+  ]
+}

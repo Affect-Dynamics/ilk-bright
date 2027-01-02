@@ -1,0 +1,82 @@
+=== CONNECTION ===
+POST https://api.deepinfra.com/v1/decisions
+Headers: Authorization: Bearer <key> ; Content-Type: application/json
+model: nace-ai/drex-max-v2
+
+=== QUERY 0 ===
+"We know (think?) that Earth has three Hadley cells per hemisphere, but from observing gas giants such as Jupiter, we see that they have many more cells. According to a link from a comment in this question, Titan might have one cell going from north to south poles.\n\nWhat factors affect the number of cells a planet has, and how? Or to put it another way, given a hypothetical planet with atmosphere, what facts would you need to know in order to guess at how many cells it has?"
+
+=== CHOICE RERANK REQUEST (the only model call for cheap/lexical choice) ===
+requests for this query: 1  |  candidates/options: 200  |  full request bytes: 118739
+{
+  "model": "nace-ai/drex-max-v2",
+  "state": {
+    "query": "We know (think?) that Earth has three Hadley cells per hemisphere, but from observing gas giants such as Jupiter, we see that they have many more cells. According to a link from a comment in this question, Titan might have one cell going from north to south poles.\n\nWhat factors affect the number of cells a planet has, and how? Or to put it another way, given a hypothetical planet with atmosphere, what facts would you need to know in order to guess at how many cells it has?",
+    "candidates": [
+      {
+        "id": "doc_000000",
+        "text": " you think that one should look at these stocks barring the volatility which could happen 10-15-20% nobody knows, but the leadership sector you think is with PSUs as a bracket and within that, defence and railways could be subparts?<br></strong>I think so and I mean just to point out there is a lot of talk about the PSUs over many years and I just wish your people who come on the show and speak folios there, see a company like Bharat Electronics which I own and I am not recommending in any way or form other than educating the public about"
+      },
+      {
+        "id": "doc_000001",
+        "text": " change, along with other factors.\nGreenhouse gases (GHGs) are the gases in the atmosphere that raise the surface temper..."
+      },
+      "... 198 more candidates"
+    ]
+  },
+  "questions": {
+    "c0": {
+      "type": "noul_note",
+      "instructions": "Which document is most likely to contain evidence, a solution method, or a necessary reasoning step that helps resolve the query? Choose the single best document.",
+      "criteria": "{ \"doc_000000\": null, ... 200 keys }"
+    }
+  }
+}
+candidate[0].text length: 544 chars (excerpt max 600)
+choice instructions: "Which document is most likely to contain evidence, a solution method, or a necessary reasoning step that helps resolve the query? Choose the single best document."
+criteria keys (all null descriptions): ["doc_000000","doc_000001","doc_000002","doc_000003"] ...
+
+=== NOUL RERANK REQUEST SAMPLE (grade=noul, batch=16) ===
+groups: 13 | first group: 16 candidates, 16 questions
+{
+  "questions": {
+    "d0": {
+      "type": "noul",
+      "instructions": "Does document \"doc_000000\" contain evidence or a method that helps resolve the query? Judge the supplied text, not shared vocabulary."
+    },
+    "d1": {
+      "type": "noul",
+      "instructions": "Does document \"doc_000001\" contain evidence or a method that helps resolve the query? Judge the supplied text, not shared vocabulary."
+    }
+  }
+}
+
+=== CAPABILITY DISCOVERY (only when active arms need it, e.g. profile published) ===
+CAPABILITIES: 50 noul questions per query, chunked 16/request -> 4 requests; state is just {query}
+{
+  "state": {
+    "query": "We know (think?) that Earth has three Hadley cells per hemisphere, but from observing gas giants such as Jupiter, we see that they have many more cells. According to a link from a comment in this question, Titan might have one cell going from north to south poles.\n\nWhat factors affect the number of cells a planet has, and how? Or to put it another way, given a hypothetical planet with atmosphere, what facts would you need to know in order to guess at how many cells it has?"
+  },
+  "questions": {
+    "arithmetic": {
+      "type": "noul",
+      "instructions": "Would knowledge of arithmetic addition subtraction multiplication division numeric operators materially help solve the query? Judge required or useful solution capabilities, not shared vocabulary. Evaluate independently."
+    }
+  }
+}
+
+=== SCORE GRADING (grade=score) ===
+{
+  "questions": {
+    "d0": {
+      "type": "score",
+      "instructions": "How relevant is document \"doc_000000\" to answering the query?",
+      "criteria": [
+        "Not relevant",
+        "Marginally relevant",
+        "Relevant",
+        "Directly answers"
+      ]
+    }
+  }
+}

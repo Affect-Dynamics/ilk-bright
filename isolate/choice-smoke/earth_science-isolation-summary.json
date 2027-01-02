@@ -1,0 +1,50 @@
+{
+  "config": {
+    "task": "earth_science",
+    "corpusHash": "e97936c85c0a89a525e3a02d02d09263c904d68b8915e827f8a7db7cdd6137cb",
+    "queryHash": "55af7d82c10584586934446ec052b396cedb442b8fa625d8e5e037d4c9cad95b",
+    "replayHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "batch": 16,
+    "excerpt": 600,
+    "profile": "cheap",
+    "prompt": "short",
+    "grade": "choice",
+    "arms": [
+      "lexical"
+    ],
+    "offline": false,
+    "blind": true,
+    "model": "nace-ai/drex-max-v2",
+    "base": "https://api.deepinfra.com/v1/decisions",
+    "audit": false,
+    "version": "0.4.1"
+  },
+  "queries": 1,
+  "arms": {
+    "lexical": {
+      "meanCandidates": 200,
+      "recall": 1,
+      "oracle": 1,
+      "addedGold": 1,
+      "rescued": 0,
+      "empty": 0,
+      "fallback": 0,
+      "ndcg10": 0,
+      "recall100": 0.5,
+      "mrr100": 0.014285714285714285
+    }
+  },
+  "unique": {
+    "lexicalOnly": 0,
+    "capabilityOnly": 0,
+    "shared": 1,
+    "lexicalRescue": 0,
+    "capabilityRescue": 0
+  },
+  "posts": 5,
+  "questions": 51,
+  "inputTokens": 15818,
+  "outputTokens": 8283,
+  "meanMs": 2387.1013000000003,
+  "meanUnion": 200
+}

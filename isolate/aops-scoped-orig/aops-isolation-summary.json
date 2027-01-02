@@ -1,0 +1,57 @@
+{
+  "config": {
+    "task": "aops",
+    "corpusHash": "795de3788f1ed8d61babff7791954a9f3650e591e1d2d97ff8fba32570257f54",
+    "queryHash": "2c3305cc84bc41f61d1b1a6929a7cb389deab799d7ec068d4f403deb5819ce87",
+    "replayHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "batch": 16,
+    "excerpt": 0,
+    "profile": "full",
+    "prompt": "original",
+    "grade": "noul",
+    "maxDocs": 200,
+    "choiceStyle": "ids",
+    "arms": [
+      "lexical"
+    ],
+    "offline": false,
+    "blind": true,
+    "model": "drex-latest",
+    "base": "https://console.nace.ai/v1/systemone",
+    "audit": false,
+    "docPrefixes": [
+      "aops_",
+      "math_train",
+      "math_test"
+    ],
+    "version": "0.4.1"
+  },
+  "queries": 34,
+  "arms": {
+    "lexical": {
+      "meanCandidates": 200,
+      "recall": 0.2928921568627451,
+      "oracle": 0.37538969161341695,
+      "addedGold": 14,
+      "rescued": 5,
+      "empty": 11,
+      "fallback": 0,
+      "ndcg10": 0.10346063881099207,
+      "recall100": 0.2107843137254902,
+      "mrr100": 0.18074977816172363
+    }
+  },
+  "unique": {
+    "lexicalOnly": 12,
+    "capabilityOnly": 8,
+    "shared": 2,
+    "lexicalRescue": 4,
+    "capabilityRescue": 3
+  },
+  "posts": 442,
+  "questions": 6800,
+  "inputTokens": 3893158,
+  "outputTokens": 0,
+  "meanMs": 11569.81346470588,
+  "meanUnion": 200
+}

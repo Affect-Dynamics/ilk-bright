@@ -1,0 +1,51 @@
+import fs from 'node:fs';
+import * as b from '../bright.js';
+import * as c from '../capabilities.js';
+import * as iso from '../isolate.js';
+const read=f=>fs.readFileSync(f,'utf8').trim().split(/\r?\n/).filter(Boolean).map(JSON.parse);
+const docs=read('data/earth_science-documents.jsonl'),ex=read('data/earth_science-examples.jsonl');
+const e=ex[0],q=e.query;
+const idx=b.indexDocs(docs),enh=b.indexDocs(docs.map(d=>({...d,content:c.codeTokens(d.content).join(' ')})));
+iso.setActiveArms(['lexical']);
+const probs=c.deterministicCapabilities(q);
+const {pools}=iso.generatePools(idx,enh,q,e.excluded_ids||[],probs,{offline:true});
+const union=[...new Map(['lexical'].flatMap(a=>pools[a]).map(r=>[r.id,r])).values()].sort((x,y)=>x.id<y.id?-1:x.id>y.id?1:0);
+const al=new Map(union.map((r,i)=>[r.id,'doc_'+String(i).padStart(6,'0')]));
+const view={byId:new Map(union.map(r=>[al.get(r.id),idx.byId.get(r.id)]))};
+const rows=union.map(r=>({...r,id:al.get(r.id)}));
+const grp=b.rerankRequests(view,q,rows,{excerptMax:600,promptStyle:'short',grade:'choice'});
+const t0=grp[0];
+const settings=b.modelSettings();
+const out=[];
+out.push('=== CONNECTION ===');
+out.push('POST '+(settings.base||'<base>'));
+out.push('Headers: Authorization: Bearer <key> ; Content-Type: application/json');
+out.push('model: '+(settings.model||'<model>'));
+out.push('');
+out.push('=== QUERY 0 ===');
+out.push(JSON.stringify(q));
+out.push('');
+out.push('=== CHOICE RERANK REQUEST (the only model call for cheap/lexical choice) ===');
+out.push('requests for this query: '+grp.length+'  |  candidates/options: '+t0.state.candidates.length+'  |  full request bytes: '+Buffer.byteLength(JSON.stringify({model:settings.model,state:t0.state,questions:t0.questions})));
+out.push(JSON.stringify({
+ model:settings.model,
+ state:{query:q,candidates:[t0.state.candidates[0],{id:t0.state.candidates[1].id,text:t0.state.candidates[1].text.slice(0,120)+'...'},'... '+(t0.state.candidates.length-2)+' more candidates']},
+ questions:{c0:{type:'noul_note',instructions:t0.questions.c0.instructions,criteria:'{ "'+Object.keys(t0.questions.c0.criteria)[0]+'": null, ... '+Object.keys(t0.questions.c0.criteria).length+' keys }'}}
+},null,2));
+out.push('candidate[0].text length: '+t0.state.candidates[0].text.length+' chars (excerpt max 600)');
+out.push('choice instructions: '+JSON.stringify(t0.questions.c0.instructions));
+out.push('criteria keys (all null descriptions): '+JSON.stringify(Object.keys(t0.questions.c0.criteria).slice(0,4))+' ...');
+out.push('');
+out.push('=== NOUL RERANK REQUEST SAMPLE (grade=noul, batch=16) ===');
+const gn=b.rerankRequests(view,q,rows,{batch:16,promptStyle:'short',grade:'noul'});
+out.push('groups: '+gn.length+' | first group: '+gn[0].state.candidates.length+' candidates, '+Object.keys(gn[0].questions).length+' questions');
+out.push(JSON.stringify({questions:Object.fromEntries(Object.entries(gn[0].questions).slice(0,2))},null,2));
+out.push('');
+out.push('=== CAPABILITY DISCOVERY (only when active arms need it, e.g. profile published) ===');
+out.push('CAPABILITIES: '+c.CAPABILITIES.length+' noul questions per query, chunked 16/request -> '+Math.ceil(c.CAPABILITIES.length/16)+' requests; state is just {query}');
+out.push(JSON.stringify({state:{query:q},questions:{[c.CAPABILITIES[0][0]]:{type:'noul',instructions:'Would knowledge of '+c.CAPABILITIES[0][1]+' materially help solve the query? Judge required or useful solution capabilities, not shared vocabulary. Evaluate independently.'}}},null,2));
+out.push('');
+out.push('=== SCORE GRADING (grade=score) ===');
+out.push(JSON.stringify({questions:{d0:{type:'score',instructions:'How relevant is document "doc_000000" to answering the query?',criteria:b.RERANK_LEVELS}}},null,2));
+fs.writeFileSync('isolate/payload-sample.txt',out.join('\n'));
+console.log('wrote isolate/payload-sample.txt');

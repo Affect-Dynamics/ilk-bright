@@ -1,0 +1,343 @@
+{
+  "task": "economics",
+  "method": "Conservative, lossless structure inspection; no retrieval or model calls",
+  "selected": [
+    {
+      "id": "uspopulationgrowth/Totalfertilityrate_142.txt",
+      "source": "###  Northern America  [  [ edit\n](/w/index.php?title=Total_fertility_rate&action=edit&section=28 \"Edit\nsection: Northern America\") ]",
+      "parsed": {
+        "length": 133,
+        "nodes": [
+          {
+            "kind": "markdown-heading",
+            "level": 3,
+            "label": "Northern America  [  [ edit",
+            "start": 0,
+            "end": 32,
+            "line": 1,
+            "confidence": "explicit",
+            "index": 0,
+            "parent": null,
+            "contentStart": 32,
+            "contentEnd": 133
+          }
+        ],
+        "references": [],
+        "passages": [
+          {
+            "start": 0,
+            "end": 133,
+            "parent": 0,
+            "context": [
+              "Northern America  [  [ edit"
+            ],
+            "text": "###  Northern America  [  [ edit\n](/w/index.php?title=Total_fertility_rate&action=edit&section=28 \"Edit\nsection: Northern America\") ]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "uspopulationgrowth/Totalfertilityrate_170.txt",
+      "source": "* This page was last edited on 10 March 2024, at 16:35  (UTC)  .\n* Text is available under the [ Creative Commons Attribution-ShareAlike License 4.0 ](//en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License) [ ](//en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License) ; additional terms may apply. By using this site, you agree to the [ Terms of Use ](//foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use) and [ Privacy Policy ](//foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy) . Wikipedia® is a registered trademark of the [ Wikimedia Foundation, Inc. ](//www.wikimediafoundation.org/) , a non-profit organization.",
+      "parsed": {
+        "length": 771,
+        "nodes": [],
+        "references": [
+          {
+            "kind": "reference",
+            "value": "Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License",
+            "start": 175,
+            "end": 262
+          },
+          {
+            "kind": "reference",
+            "value": "Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License",
+            "start": 292,
+            "end": 379
+          }
+        ],
+        "passages": [
+          {
+            "start": 0,
+            "end": 771,
+            "parent": null,
+            "context": [],
+            "text": "* This page was last edited on 10 March 2024, at 16:35  (UTC)  .\n* Text is available under the [ Creative Commons Attribution-ShareAlike License 4.0 ](//en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License) [ ](//en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License) ; additional terms may apply. By using this site, you agree to the [ Terms of Use ](//foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use) and [ Privacy Policy ](//foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy) . Wikipedia® is a registered trademark of the [ Wikimedia Foundation, Inc. ](//www.wikimediafoundation.org/) , a non-profit organization."
+          }
+        ]
+      }
+    },
+    {
+      "id": "uspopulationgrowth/Totalfertilityrate_59.txt",
+      "source": "The TPFR (total _period_ fertility rate) is affected by a [ tempo effect\n](/wiki/Tempo_effect \"Tempo effect\") —if age of childbearing increases (and\nlife cycle fertility is unchanged) then while the age of childbearing is\nincreasing, TPFR will be lower (because the births are occurring later), and\nthen the age of childbearing stops increasing, the TPFR will increase (due to\nthe deferred births occurring in the later period) even though the life cycle\nfertility has been unchanged. In other words, the TPFR is a misleading measure\nof life cycle fertility when childbearing age is changing, due to this\nstatistical artifact. This is a significant factor in some countries, such as\nthe [ Czech Republic ](/wiki/Czech_Republic \"Czech Republic\") and [ Spain\n](/wiki/Spain \"Spain\") in the 1990s. Some measures seek to adjust for this\ntiming effect to gain a better measure of life-cycle fertility.",
+      "parsed": {
+        "length": 895,
+        "nodes": [],
+        "references": [
+          {
+            "kind": "reference",
+            "value": "/wiki/Tempo_effect",
+            "start": 75,
+            "end": 93
+          },
+          {
+            "kind": "reference",
+            "value": "/wiki/Czech_Republic",
+            "start": 706,
+            "end": 726
+          },
+          {
+            "kind": "reference",
+            "value": "/wiki/Spain",
+            "start": 759,
+            "end": 770
+          }
+        ],
+        "passages": [
+          {
+            "start": 0,
+            "end": 895,
+            "parent": null,
+            "context": [],
+            "text": "The TPFR (total _period_ fertility rate) is affected by a [ tempo effect\n](/wiki/Tempo_effect \"Tempo effect\") —if age of childbearing increases (and\nlife cycle fertility is unchanged) then while the age of childbearing is\nincreasing, TPFR will be lower (because the births are occurring later), and\nthen the age of childbearing stops increasing, the TPFR will increase (due to\nthe deferred births occurring in the later period) even though the life cycle\nfertility has been unchanged. In other words, the TPFR is a misleading measure\nof life cycle fertility when childbearing age is changing, due to this\nstatistical artifact. This is a significant factor in some countries, such as\nthe [ Czech Republic ](/wiki/Czech_Republic \"Czech Republic\") and [ Spain\n](/wiki/Spain \"Spain\") in the 1990s. Some measures seek to adjust for this\ntiming effect to gain a better measure of life-cycle fertility."
+          }
+        ]
+      }
+    },
+    {
+      "id": "uspopulationgrowth/Totalfertilityrate_151.txt",
+      "source": "The total fertility rate in the United States after [ World War II\n](/wiki/World_War_II \"World War II\") peaked at about 3.8 children per female\nin the late 1950s, dropped to below replacement in the early 70s, and by 1999\nwas at 2 children.  [53]  Currently, the fertility is below replacement among\nthose native born, and above replacement among [ immigrant ](/wiki/Immigration\n\"Immigration\") families, most of whom come to the US from countries with\nhigher fertility. However, the fertility rate of immigrants to the US has been\nfound to decrease sharply in the second generation, correlating with improved\neducation and income.  [54]  In 2021, the US TFR was 1.664, ranging between\nover 2 in some states and under 1.6 in others.  [55]",
+      "parsed": {
+        "length": 737,
+        "nodes": [],
+        "references": [
+          {
+            "kind": "reference",
+            "value": "/wiki/World_War_II",
+            "start": 69,
+            "end": 87
+          },
+          {
+            "kind": "reference",
+            "value": "/wiki/Immigration",
+            "start": 361,
+            "end": 378
+          }
+        ],
+        "passages": [
+          {
+            "start": 0,
+            "end": 737,
+            "parent": null,
+            "context": [],
+            "text": "The total fertility rate in the United States after [ World War II\n](/wiki/World_War_II \"World War II\") peaked at about 3.8 children per female\nin the late 1950s, dropped to below replacement in the early 70s, and by 1999\nwas at 2 children.  [53]  Currently, the fertility is below replacement among\nthose native born, and above replacement among [ immigrant ](/wiki/Immigration\n\"Immigration\") families, most of whom come to the US from countries with\nhigher fertility. However, the fertility rate of immigrants to the US has been\nfound to decrease sharply in the second generation, correlating with improved\neducation and income.  [54]  In 2021, the US TFR was 1.664, ranging between\nover 2 in some states and under 1.6 in others.  [55]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "uspopulationgrowth/Totalfertilityrate_123.txt",
+      "source": "Japan had a TFR of 1.26 in 2022.  [38]  Japan's population is rapidly aging\ndue to both a long life expectancy and a low birth rate. The total population\nis shrinking, losing 430,000 in 2018 to a total of 126.4 million.  [39]  Hong\nKong and Singapore mitigate this through [ immigrant workers\n](/wiki/Immigration_to_Singapore \"Immigration to Singapore\") , but in Japan, a\nserious demographic imbalance has developed, partly due to limited [\nimmigration to Japan ](/wiki/Immigration_to_Japan \"Immigration to Japan\") .",
+      "parsed": {
+        "length": 516,
+        "nodes": [],
+        "references": [
+          {
+            "kind": "reference",
+            "value": "/wiki/Immigration_to_Singapore",
+            "start": 295,
+            "end": 325
+          },
+          {
+            "kind": "reference",
+            "value": "/wiki/Immigration_to_Japan",
+            "start": 464,
+            "end": 490
+          }
+        ],
+        "passages": [
+          {
+            "start": 0,
+            "end": 516,
+            "parent": null,
+            "context": [],
+            "text": "Japan had a TFR of 1.26 in 2022.  [38]  Japan's population is rapidly aging\ndue to both a long life expectancy and a low birth rate. The total population\nis shrinking, losing 430,000 in 2018 to a total of 126.4 million.  [39]  Hong\nKong and Singapore mitigate this through [ immigrant workers\n](/wiki/Immigration_to_Singapore \"Immigration to Singapore\") , but in Japan, a\nserious demographic imbalance has developed, partly due to limited [\nimmigration to Japan ](/wiki/Immigration_to_Japan \"Immigration to Japan\") ."
+          }
+        ]
+      }
+    },
+    {
+      "id": "uspopulationgrowth/thelongtermdeclineinfertilityandwhatitmeansforstatebudgets_138.txt",
+      "source": "1. A. Linn, “Weak Economy Means Fewer Babies (at Least for Now),” _USA Today_ , July 9, 2013, [ https://www.today.com/money/weak-economy-means-fewer-babies-least-now-6c10471907 ](https://www.today.com/money/weak-economy-means-fewer-babies-least-now-6c10471907) ; A. Morse, “Stable Fertility Rates 1990-2019 Mask Distinct Variations by Age,” U.S. Census Bureau, accessed June 15, 2022, [ https://www.census.gov/library/stories/2022/04/fertility-rates-declined-for-younger-women-increased-for-older-women.html ](https://www.census.gov/library/stories/2022/04/fertility-rates-declined-for-younger-women-increased-for-older-women.html) ; A.H. Munnell, A. Chen, and G.T. Sanzenbacher, “Is the Drop in Fertility Temporary or Permanent?” (Center for Retirement Research at Boston College, 2018), [ https://crr.bc.edu/briefs/is-the-drop-in-fertility-temporary-or-permanent/ ](https://crr.bc.edu/briefs/is-the-drop-in-fertility-temporary-or-permanent/) .\n2. M.J.K. Osterman et al., “Births: Final Data for 2020” (National Center for Health Statistics, 2022), [ https://dx.doi.org/10.15620/cdc:112078 ](https://dx.doi.org/10.15620/cdc:112078) .\n3. J. Schachter, P. Borsella, and A. Knapp, “New Population Estimates Show COVID-19 Pandemic Significantly Disrupted MigrationAcross Borders,” U.S Census Bureau, accessed June 13, 2022, [ https://www.census.gov/library/stories/2021/12/net-international-migration-at-lowest-levels-in-decades.html ](https://www.census.gov/library/stories/2021/12/net-international-migration-at-lowest-levels-in-decades.html) .\n4. L. Rogers, “COVID-19, Declining Birth Rates and International Migration Resulted in Historically Small Population Gains,” U.S. Census Bureau, accessed June 14, 2022, [ https://www.census.gov/library/stories/2021/12/us-population-grew-in-2021-slowest-rate-since-founding-of-the-nation.html ](https://www.census.gov/library/stories/2021/12/us-population-grew-in-2021-slowest-rate-since-founding-of-the-nation.html) .\n5. National Center for Education Statistics, “Enrollment in Public Elementary and Secondary Schools, by Region, State, and Jurisdiction: Selected Years, Fall 1990 through Fall 2030,” Digest of Education Statistics, accessed Sept. 1, 2022, [ https://nces.ed.gov/programs/digest/d22/tables/dt22_203.20.asp ](https://nces.ed.gov/programs/digest/d22/tables/dt22_203.20.asp) ; Power to Decide, “Progress Pays Off” (2018), [ https://powertodecide.org/sites/default/files/media/savings-fact-sheet-national.pdf ](https://powertodecide.org/sites/default/files/media/savings-fact-sheet-national.pdf) .\n6. Morse, “Stable Fertility Rates 1990-2019.”\n7. Historical figures were compiled from annual National Vital Statistics Reports and tables provided by the Centers for Disease Control and Prevention.\n8. National Center for Health Statistics, CDC WONDER Online Database: Natality, accessed May 30, 2022, [ http://wonder.cdc.gov/natality-current.html ](http://wonder.cdc.gov/natality-current.html) ; U.S. Census Bureau, Annual Estimates of the Resident Population by Sex, Race, and Hispanic Origin: April 1, 2010 to July 1, 2019, accessed July 20, 2022, [ https://www.census.gov/data/tables/time-series/demo/popest/2010s-state-detail.html ](https://www.census.gov/data/tables/time-series/demo/popest/2010s-state-detail.html) .\n9. E.A. Parrado, “How High Is Hispanic/Mexican Fertility in the United States? Immigration and Tempo Considerations,” _Demography_ 48, no. 3 (2011): 1059-80, [ http://www.jstor.org/stable/41237824 ](http://www.jstor.org/stable/41237824) .\n10. G. Livingston, “Hispanic Women No Longer Account for the Majority of Immigrant Births in the U.S.” (the Pew Research Center, 2019), [ https://www.pewresearch.org/fact-tank/2019/08/08/hispanic-women-no-longer-account-for-the-majority-of-immigrant-births-in-the-u-s/ ](https://www.pewresearch.org/fact-tank/2019/08/08/hispanic-women-no-longer-account-for-the-majority-of-immigrant-births-in-the-u-s/) .\n11. State of Washington Office of Financial Management, “Forecast of the State Population” (2021), [ https://ofm.wa.gov/washington-data-research/population-demographics/population-forecasts-and-projections/state-population-forecast ](https://ofm.wa.gov/washington-data-research/population-demographics/population-forecasts-and-projections/state-population-forecast) .\n12. National Center for Health Statistics, CDC WONDER Online Database: Natality - Mother’s Hispanic Origin, 2007-2020, accessed June 27, 2022, [ https://wonder.cdc.gov/natality-current.html ](https://wonder.cdc.gov/natality-current.html) , [ https://wonder.cdc.gov/controller/saved/D66/D295F356 ](https://wonder.cdc.gov/controller/saved/D66/D295F356) .\n13. S. Pringle, “Arizona Continues Trend of Fewer Babies, in Part Because of Bad Economy,” Cronkite News, Oct. 11, 2012, [ https://cronkitenewsonline.com/2012/10/arizona-continues-trend-of-fewer-babies-in-part-because-of-bad-economy/index.html ](https://cronkitenewsonline.com/2012/10/arizona-continues-trend-of-fewer-babies-in-part-because-of-bad-economy/index.html) .\n14. B.E. Hamilton, J.A. Martin, and M.J.K. Osterman, “Births: Provisional Data for 2021” (National Center for Health Statistics, 2022), [ https://www.cdc.gov/nchs/data/vsrr/vsrr020.pdf ](https://www.cdc.gov/nchs/data/vsrr/vsrr020.pdf) ; National Center for Health Statistics, CDC WONDER Online Database: Natality.\n15. G. Livingston and D. Thomas, “Why Is the Teen Birth Rate Falling?” (the Pew Research Center, 2019), [ https://www.pewresearch.org/fact-tank/2019/08/02/why-is-the-teen-birth-rate-falling/ ](https://www.pewresearch.org/fact-tank/2019/08/02/why-is-the-teen-birth-rate-falling/) .\n16. Colorado Department of Public Health and Environment, “Taking the Unintended out of Pregnancy: Colorado’s Success With Long-Acting Reversible Contraception” (2017), [ https://cdphe.colorado.gov/fpp/about-us/colorados-success-long-acting-reversible-contraception-larc#:~:text=Births%20to%20women%20without%20a,1.2%20years%20among%20all%20women ](https://cdphe.colorado.gov/fpp/about-us/colorados-success-long-acting-reversible-contraception-larc#:~:text=Births%20to%20women%20without%20a,1.2%20years%20among%20all%20women) .\n17. C. DeGroen, “Colorado Fertility: Recent Trends and Expectations of Change” (Colorado State Demography Office, 2017), [ https://drive.google.com/file/d/1LNYxEeHfjbPMMYBLik7-gHx_IgS-ybnu/view ](https://drive.google.com/file/d/1LNYxEeHfjbPMMYBLik7-gHx_IgS-ybnu/view) .\n18. M.S. Kearney, P.B. Levine, and L. Pardue, “The Puzzle of Falling U.S. Birth Rates since the Great Recession,” _Journal of Economic Perspectives_ 36, no. 1 (2022): 151-76, [ https://www.aeaweb.org/articles?id=10.1257/jep.36.1.151 ](https://www.aeaweb.org/articles?id=10.1257/jep.36.1.151) .\n19. Osterman et al., “Births: Final Data for 2020”; U.S. Census Bureau, “Median Age at First Marriage: 1890 to Present” (2021), [ https://www.census.gov/content/dam/Census/library/visualizations/time-series/demo/families-and-households/ms-2.pdf ](https://www.census.gov/content/dam/Census/library/visualizations/time-series/demo/families-and-households/ms-2.pdf) .\n20. Morse, “Stable Fertility Rates 1990-2019”; Osterman et al., “Births: Final Data for 2020.”\n21. M.S. Kearney and P. Levine, “Will Births in the U.S. Rebound? Probably Not.,” Brookings Institution, May 24, 2021, [ https://www.brookings.edu/blog/up-front/2021/05/24/will-births-in-the-us-rebound-probably-not/ ](https://www.brookings.edu/blog/up-front/2021/05/24/will-births-in-the-us-rebound-probably-not/) .\n22. A. Brown, “Growing Share of Childless Adults in U.S. Don’t Expect to Ever Have Children” (the Pew Research Center, 2021), [ https://www.pewresearch.org/fact-tank/2021/11/19/growing-share-of-childless-adults-in-u-s-dont-expect-to-ever-have-children/ ](https://www.pewresearch.org/fact-tank/2021/11/19/growing-share-of-childless-adults-in-u-s-dont-expect-to-ever-have-children/) .\n23. National Center for Health Statistics, CDC WONDER Online Database: Natality.\n24. A.L. Owen, “The Fracking Boom, Labor Structure, and Adolescent Fertility,” _Population Research and Policy Review_ (2022), [ https://doi.org/10.1007/s11113-022-09722-6 ](https://doi.org/10.1007/s11113-022-09722-6) ; P. Springer, “N.D. Baby Boom: State Records 10,000 Birth for First Time in Almost 25 Years,” _INFORUM_ , Jan. 11, 2014, [ https://www.inforum.com/newsmd/nd-baby-boom-state-records-10-000-birth-for-first-time-in-almost-25-years ](https://www.inforum.com/newsmd/nd-baby-boom-state-records-10-000-birth-for-first-time-in-almost-25-years) .\n25. Hamilton, Martin, and Osterman, “Births: Provisional Data for 2021.”\n26. Ibid.; J.A. Martin et al., “Births: Final Data for 2015” (National Center for Health Statistics, 2017), [ https://www.cdc.gov/nchs/data/nvsr/nvsr66/nvsr66_01.pdf ](https://www.cdc.gov/nchs/data/nvsr/nvsr66/nvsr66_01.pdf) ; Osterman et al., “Births: Final Data for 2020”; U.S. Census Bureau, “Live Births, Birth Rates, and Fertility Rates, by Race: United States, 1909-2003” ( [ https://www.cdc.gov/nchs/data/statab/natfinal2003.annvol1_01.pdf ](https://www.cdc.gov/nchs/data/statab/natfinal2003.annvol1_01.pdf) .\n27. M. Stobbe, “U.S. Births Rose Last Year but Still Less Than Before Pandemic,” Associated Press, May 24, 2022, [ https://apnews.com/article/covid-science-health-pandemics-a19eb76d3c0b6077a7c2d1ae92a4a67f ](https://apnews.com/article/covid-science-health-pandemics-a19eb76d3c0b6077a7c2d1ae92a4a67f) .\n28. D. Brighton, S. Trenholm, and B. Kleppner, “Final Report of the Vermont Tax Structure Commission” (2021), [ https://ljfo.vermont.gov/assets/Subjects/Final-Report/10306868b9/TSC-Final-Report-2-8-2021.pdf ](https://ljfo.vermont.gov/assets/Subjects/Final-Report/10306868b9/TSC-Final-Report-2-8-2021.pdf) ; R. Eischens, “State Education Spending Projections Down $326 Million in New Budget Forecast,” _Minnesota Reformer_ , Dec. 7, 2021, [ https://minnesotareformer.com/2021/12/07/state-education-spending-projections-down-326-million-in-new-budget-forecast/ ](https://minnesotareformer.com/2021/12/07/state-education-spending-projections-down-326-million-in-new-budget-forecast/) .\n29. Fitch Ratings, “Fitch Downgrades State of Connecticut Rating to ‘A+’; Outlook Stable,” accessed June 21, 2022, [ https://www.fitchratings.com/research/us-public-finance/fitch-downgrades-state-of-connecticut-rating-to-a-outlook-stable-12-05-2017 ](https://www.fitchratings.com/research/us-public-finance/fitch-downgrades-state-of-connecticut-rating-to-a-outlook-stable-12-05-2017) .\n30. State of California, Governor’s Budget Summary, (2022), [ https://www.ebudget.ca.gov/2022-23/pdf/BudgetSummary/FullBudgetSummary.pdf ](https://www.ebudget.ca.gov/2022-23/pdf/BudgetSummary/FullBudgetSummary.pdf) .\n31. D. Boyd, “Demographics, Aging, and State Taxes” (State and Local Government Finance Project, Rockefeller College, SUNY Albany, 2019), [ https://www.pewtrusts.org/-/media/assets/2020/01/demographics_aging_and_state_taxes.pdf ](https://www.pewtrusts.org/-/media/assets/2020/01/demographics_aging_and_state_taxes.pdf) .\n32. J. Poulette and A. Hecht, “Montana’s Changing Demographics” (Montana Legislative Fiscal Division, 2019), [ https://leg.mt.gov/content/Publications/fiscal/2021-Interim/Jan-2020/Demographic-Report-FINAL.pdf ](https://leg.mt.gov/content/Publications/fiscal/2021-Interim/Jan-2020/Demographic-Report-FINAL.pdf) .\n33. F. Yang, “Policy Changes Could Boost Women’s Participation in U.S. Workforce,” Federal Reserve Bank of Dallas, accessed July 25, 2022, [ https://www.dallasfed.org/research/swe/2020/swe2001/swe2001d.aspx ](https://www.dallasfed.org/research/swe/2020/swe2001/swe2001d.aspx) .\n34. Colorado Governor’s Office of State Planning and Budgeting, Colorado Economic and Fiscal Outlook - March 2022, (2022), [ https://drive.google.com/file/d/1oHD5MwhImciWoCUV6cX5o5v5huy7G9YN/view ](https://drive.google.com/file/d/1oHD5MwhImciWoCUV6cX5o5v5huy7G9YN/view) .\n35. A. Felix and K. Watkins, “The Impact of an Aging U.S. Population on State Tax Revenues,” _Economic Review, Federal Reserve Bank of Kansas City_ (2013): 95-127, [ https://ideas.repec.org/a/fip/fedker/00002.html ](https://ideas.repec.org/a/fip/fedker/00002.html) .\n36. The Pew Charitable Trusts, “How States Raise Their Tax Dollars: FY 2020,” accessed June 21, 2022, [ https://www.pewtrusts.org/en/research-and-analysis/data-visualizations/2021/how-states-raise-their-tax-dollars-fy2020 ](https://www.pewtrusts.org/en/research-and-analysis/data-visualizations/2021/how-states-raise-their-tax-dollars-fy2020) .\n37. Ibid.\n38. Boyd, “Demographics, Aging, and State Taxes.”\n39. For more examples of federal programs, see: Federal Funds Information for States, “2010 Census: Impact on Federal Grant Allocations” (2010), [ https://ffis.org/PUBS/special-analysis/10/1 ](https://ffis.org/PUBS/special-analysis/10/1) .\n40. Brighton, Trenholm, and Kleppner, “Final Report of the Vermont Tax Structure Commission.”\n41. Act 138, H.510, Vermont General Assembly (2022), [ https://legislature.vermont.gov/bill/status/2022/H.510 ](https://legislature.vermont.gov/bill/status/2022/H.510) ; L. Duffort, “Vermont House Gives Tentative Green Light to $1,200 Child Tax Credit,” VTDigger, Feb. 8, 2022, [ https://vtdigger.org/2022/02/08/vermont-house-gives-tentative-green-light-to-1200-child-tax-credit/ ](https://vtdigger.org/2022/02/08/vermont-house-gives-tentative-green-light-to-1200-child-tax-credit/) .\n42. A. Fischer, C. Duncombe, and E. Syverson, “50-State Comparison: K-12 and Special Education Funding,” Education Commission of the States, accessed June 22, 2022, [ https://www.ecs.org/50-state-comparison-k-12-and-special-education-funding/ ](https://www.ecs.org/50-state-comparison-k-12-and-special-education-funding/) .\n43. Pew calculations comparing end-of-session projections and February 2022 estimates. Minnesota Management and Budget, Budget & Economic Forecast: November 2021, (2021), [ https://mn.gov/mmb-stat/000/az/forecast/2021/budget-and-economic-forecast/november-2021-forecast.pdf ](https://mn.gov/mmb-stat/000/az/forecast/2021/budget-and-economic-forecast/november-2021-forecast.pdf) ; Minnesota Management and Budget, Budget & Economic Forecast: February 2022, (2022), [ https://mn.gov/mmb-stat/000/az/forecast/2022/budget-and-economic-forecast/february-2022-forecast.pdf ](https://mn.gov/mmb-stat/000/az/forecast/2022/budget-and-economic-forecast/february-2022-forecast.pdf) .\n44. Minnesota Management and Budget, Budget & Economic Forecast: February 2022; National Center for Education Statistics, “Enrollment in Public Elementary and Secondary Schools”; Western Interstate Commission for Higher Education, “High School Graduate Trends: A Glimpse of the Future Before COVID-19 Intervened,” accessed July 19, 2022, [ https://knocking.wiche.edu/report/ ](https://knocking.wiche.edu/report/) .\n45. National Center for Education Statistics, “Enrollment in Public Elementary and Secondary Schools.”\n46. D. Walters, “Opinion: Enrollment Declines Squeeze Local School Finances in California,” _Times of San Diego_ , Dec. 18, 2021, [ https://timesofsandiego.com/opinion/2021/12/18/opinion-enrollment-declines-squeeze-local-school-finances-in-california/ ](https://timesofsandiego.com/opinion/2021/12/18/opinion-enrollment-declines-squeeze-local-school-finances-in-california/) .\n47. J. Marcus, “Declining Birthrate Means Hard Times Ahead for Colleges,” _The Washington Post_ , May 22, 2021, [ https://www.washingtonpost.com/local/education/college-enrollment-birthrate-decline/2021/05/21/52d7e5a6-ba47-11eb-a5fe-bb49dc89a248_story.html ](https://www.washingtonpost.com/local/education/college-enrollment-birthrate-decline/2021/05/21/52d7e5a6-ba47-11eb-a5fe-bb49dc89a248_story.html) .\n48. Breckinridge Capital Advisors, “College Towns Provide Economic Resilience,” accessed Sept. 21, 2022, [ https://www.breckinridge.com/insights/details/college-towns-provide-economic-resilience/ ](https://www.breckinridge.com/insights/details/college-towns-provide-economic-resilience/) ; National Association of State Budget Officers, “State Expenditure Report” (2021), [ https://higherlogicdownload.s3.amazonaws.com/NASBO/9d2d2db1-c943-4f1b-b750-0fca152d64c2/UploadedImages/SER%20Archive/2021_State_Expenditure_Report_S.pdf ](https://higherlogicdownload.s3.amazonaws.com/NASBO/9d2d2db1-c943-4f1b-b750-0fca152d64c2/UploadedImages/SER%20Archive/2021_State_Expenditure_Report_S.pdf) .\n49. National Association of State Budget Officers, “State Expenditure Report.”\n50. S.D. Hoffman, “By the Numbers: The Public Costs of Teen Childbearing” (National Campaign to Prevent Teen Pregnancy, 2006).\n51. National Center for Health Statistics, CDC WONDER Online Database: Natality.\n52. Hoffman, “Public Costs of Teen Childbearing”; A.S. Ng and K. Kaye, “Teen Childbearing and Child Welfare” (The National Campaign to Prevent Teen and Unplanned Pregnancy, 2013), [ https://www.courts.ca.gov/documents/BTB24-2J-11.pdf ](https://www.courts.ca.gov/documents/BTB24-2J-11.pdf) .\n53. Hoffman, “Public Costs of Teen Childbearing.”\n54. C. Kallen, “State Tax and Expenditure Limitations and Supermajority Requirements: New and Updated Data” (working paper, American Enterprise Institute, Washington, DC, 2017), [ https://www.aei.org/research-products/working-paper/state-tax-and-expenditure-limitations-and-supermajority-requirements-new-and-updated-data/ ](https://www.aei.org/research-products/working-paper/state-tax-and-expenditure-limitations-and-supermajority-requirements-new-and-updated-data/) .\n55. G. Sobetski, The Tabor Revenue Limit, (2018), [ https://leg.colorado.gov/sites/default/files/the_tabor_revenue_limit.pdf ](https://leg.colorado.gov/sites/default/files/the_tabor_revenue_limit.pdf) .\n56. Colorado Governor’s Office of State Planning and Budgeting, Colorado Outlook.\n57. J. Biernacka-Lievestro and A. Fall, “A Third of States Lost Population in 2021,” The Pew Charitable Trusts, April 25, 2022, [ https://www.pewtrusts.org/en/research-and-analysis/articles/2022/04/25/a-third-of-states-lost-population-in-2021 ](https://www.pewtrusts.org/en/research-and-analysis/articles/2022/04/25/a-third-of-states-lost-population-in-2021) .\n58. U.S. Census Bureau, Annual and Cumulative Estimates of the Components of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2021, accessed June 16, 2022, [ https://www2.census.gov/programs-surveys/popest/tables/2020-2021/state/totals/NST-EST2021-COMP.xlsx ](https://www2.census.gov/programs-surveys/popest/tables/2020-2021/state/totals/NST-EST2021-COMP.xlsx) .\n59. Boyd, “Demographics, Aging, and State Taxes.”\n60. Oregon Office of Economic Analysis, Oregon Economic and Revenue Forecast: June 2022, [ https://www.oregon.gov/das/OEA/Documents/forecast0622.pdf ](https://www.oregon.gov/das/OEA/Documents/forecast0622.pdf) .\n61. J. Theal and J. Fleming, “Budget Surpluses Push States’ Financial Reserves to All-Time Highs,” The Pew Charitable Trusts, May 10, 2022, [ https://www.pewtrusts.org/en/research-and-analysis/articles/2022/05/10/budget-surpluses-push-states-financial-reserves-to-all-time-highs ](https://www.pewtrusts.org/en/research-and-analysis/articles/2022/05/10/budget-surpluses-push-states-financial-reserves-to-all-time-highs) .",
+      "parsed": {
+        "length": 19203,
+        "nodes": [
+          {
+            "kind": "numbered",
+            "level": 1,
+            "label": "A. Linn, “Weak Economy Means Fewer Babies (at Least for Now),” _USA Today_ , July 9, 2013, [ https://www.today.com/money/weak-economy-means-fewer-babies-least-now-6c10471907 ](https://www.today.com/money/weak-economy-means-fewer-babies-least-now-6c10471907) ; A. Morse, “Stable Fertility Rates 1990-2019 Mask Distinct Variations by Age,” U.S. Census Bureau, accessed June 15, 2022, [ https://www.census.gov/library/stories/2022/04/fertility-rates-declined-for-younger-women-increased-for-older-women.html ](https://www.census.gov/library/stories/2022/04/fertility-rates-declined-for-younger-women-increased-for-older-women.html) ; A.H. Munnell, A. Chen, and G.T. Sanzenbacher, “Is the Drop in Fertility Temporary or Permanent?” (Center for Retirement Research at Boston College, 2018), [ https://crr.bc.edu/briefs/is-the-drop-in-fertility-temporary-or-permanent/ ](https://crr.bc.edu/briefs/is-the-drop-in-fertility-temporary-or-permanent/) .",
+            "start": 0,
+            "end": 945,
+            "line": 1,
+            "confidence": "layout-supported",
+            "index": 0,
+            "parent": null,
+            "contentStart": 945,
+            "contentEnd": 19203
+          }
+        ],
+        "references": [],
+        "passages": [
+          {
+            "start": 0,
+            "end": 19203,
+            "parent": 0,
+            "context": [
+              "A. Linn, “Weak Economy Means Fewer Babies (at Least for Now),” _USA Today_ , July 9, 2013, [ https://www.today.com/money/weak-economy-means-fewer-babies-least-now-6c10471907 ](https://www.today.com/money/weak-economy-means-fewer-babies-least-now-6c10471907) ; A. Morse, “Stable Fertility Rates 1990-2019 Mask Distinct Variations by Age,” U.S. Census Bureau, accessed June 15, 2022, [ https://www.census.gov/library/stories/2022/04/fertility-rates-declined-for-younger-women-increased-for-older-women.html ](https://www.census.gov/library/stories/2022/04/fertility-rates-declined-for-younger-women-increased-for-older-women.html) ; A.H. Munnell, A. Chen, and G.T. Sanzenbacher, “Is the Drop in Fertility Temporary or Permanent?” (Center for Retirement Research at Boston College, 2018), [ https://crr.bc.edu/briefs/is-the-drop-in-fertility-temporary-or-permanent/ ](https://crr.bc.edu/briefs/is-the-drop-in-fertility-temporary-or-permanent/) ."
+            ],
+            "text": "1. A. Linn, “Weak Economy Means Fewer Babies (at Least for Now),” _USA Today_ , July 9, 2013, [ https://www.today.com/money/weak-economy-means-fewer-babies-least-now-6c10471907 ](https://www.today.com/money/weak-economy-means-fewer-babies-least-now-6c10471907) ; A. Morse, “Stable Fertility Rates 1990-2019 Mask Distinct Variations by Age,” U.S. Census Bureau, accessed June 15, 2022, [ https://www.census.gov/library/stories/2022/04/fertility-rates-declined-for-younger-women-increased-for-older-women.html ](https://www.census.gov/library/stories/2022/04/fertility-rates-declined-for-younger-women-increased-for-older-women.html) ; A.H. Munnell, A. Chen, and G.T. Sanzenbacher, “Is the Drop in Fertility Temporary or Permanent?” (Center for Retirement Research at Boston College, 2018), [ https://crr.bc.edu/briefs/is-the-drop-in-fertility-temporary-or-permanent/ ](https://crr.bc.edu/briefs/is-the-drop-in-fertility-temporary-or-permanent/) .\n2. M.J.K. Osterman et al., “Births: Final Data for 2020” (National Center for Health Statistics, 2022), [ https://dx.doi.org/10.15620/cdc:112078 ](https://dx.doi.org/10.15620/cdc:112078) .\n3. J. Schachter, P. Borsella, and A. Knapp, “New Population Estimates Show COVID-19 Pandemic Significantly Disrupted MigrationAcross Borders,” U.S Census Bureau, accessed June 13, 2022, [ https://www.census.gov/library/stories/2021/12/net-international-migration-at-lowest-levels-in-decades.html ](https://www.census.gov/library/stories/2021/12/net-international-migration-at-lowest-levels-in-decades.html) .\n4. L. Rogers, “COVID-19, Declining Birth Rates and International Migration Resulted in Historically Small Population Gains,” U.S. Census Bureau, accessed June 14, 2022, [ https://www.census.gov/library/stories/2021/12/us-population-grew-in-2021-slowest-rate-since-founding-of-the-nation.html ](https://www.census.gov/library/stories/2021/12/us-population-grew-in-2021-slowest-rate-since-founding-of-the-nation.html) .\n5. National Center for Education Statistics, “Enrollment in Public Elementary and Secondary Schools, by Region, State, and Jurisdiction: Selected Years, Fall 1990 through Fall 2030,” Digest of Education Statistics, accessed Sept. 1, 2022, [ https://nces.ed.gov/programs/digest/d22/tables/dt22_203.20.asp ](https://nces.ed.gov/programs/digest/d22/tables/dt22_203.20.asp) ; Power to Decide, “Progress Pays Off” (2018), [ https://powertodecide.org/sites/default/files/media/savings-fact-sheet-national.pdf ](https://powertodecide.org/sites/default/files/media/savings-fact-sheet-national.pdf) .\n6. Morse, “Stable Fertility Rates 1990-2019.”\n7. Historical figures were compiled from annual National Vital Statistics Reports and tables provided by the Centers for Disease Control and Prevention.\n8. National Center for Health Statistics, CDC WONDER Online Database: Natality, accessed May 30, 2022, [ http://wonder.cdc.gov/natality-current.html ](http://wonder.cdc.gov/natality-current.html) ; U.S. Census Bureau, Annual Estimates of the Resident Population by Sex, Race, and Hispanic Origin: April 1, 2010 to July 1, 2019, accessed July 20, 2022, [ https://www.census.gov/data/tables/time-series/demo/popest/2010s-state-detail.html ](https://www.census.gov/data/tables/time-series/demo/popest/2010s-state-detail.html) .\n9. E.A. Parrado, “How High Is Hispanic/Mexican Fertility in the United States? Immigration and Tempo Considerations,” _Demography_ 48, no. 3 (2011): 1059-80, [ http://www.jstor.org/stable/41237824 ](http://www.jstor.org/stable/41237824) .\n10. G. Livingston, “Hispanic Women No Longer Account for the Majority of Immigrant Births in the U.S.” (the Pew Research Center, 2019), [ https://www.pewresearch.org/fact-tank/2019/08/08/hispanic-women-no-longer-account-for-the-majority-of-immigrant-births-in-the-u-s/ ](https://www.pewresearch.org/fact-tank/2019/08/08/hispanic-women-no-longer-account-for-the-majority-of-immigrant-births-in-the-u-s/) .\n11. State of Washington Office of Financial Management, “Forecast of the State Population” (2021), [ https://ofm.wa.gov/washington-data-research/population-demographics/population-forecasts-and-projections/state-population-forecast ](https://ofm.wa.gov/washington-data-research/population-demographics/population-forecasts-and-projections/state-population-forecast) .\n12. National Center for Health Statistics, CDC WONDER Online Database: Natality - Mother’s Hispanic Origin, 2007-2020, accessed June 27, 2022, [ https://wonder.cdc.gov/natality-current.html ](https://wonder.cdc.gov/natality-current.html) , [ https://wonder.cdc.gov/controller/saved/D66/D295F356 ](https://wonder.cdc.gov/controller/saved/D66/D295F356) .\n13. S. Pringle, “Arizona Continues Trend of Fewer Babies, in Part Because of Bad Economy,” Cronkite News, Oct. 11, 2012, [ https://cronkitenewsonline.com/2012/10/arizona-continues-trend-of-fewer-babies-in-part-because-of-bad-economy/index.html ](https://cronkitenewsonline.com/2012/10/arizona-continues-trend-of-fewer-babies-in-part-because-of-bad-economy/index.html) .\n14. B.E. Hamilton, J.A. Martin, and M.J.K. Osterman, “Births: Provisional Data for 2021” (National Center for Health Statistics, 2022), [ https://www.cdc.gov/nchs/data/vsrr/vsrr020.pdf ](https://www.cdc.gov/nchs/data/vsrr/vsrr020.pdf) ; National Center for Health Statistics, CDC WONDER Online Database: Natality.\n15. G. Livingston and D. Thomas, “Why Is the Teen Birth Rate Falling?” (the Pew Research Center, 2019), [ https://www.pewresearch.org/fact-tank/2019/08/02/why-is-the-teen-birth-rate-falling/ ](https://www.pewresearch.org/fact-tank/2019/08/02/why-is-the-teen-birth-rate-falling/) .\n16. Colorado Department of Public Health and Environment, “Taking the Unintended out of Pregnancy: Colorado’s Success With Long-Acting Reversible Contraception” (2017), [ https://cdphe.colorado.gov/fpp/about-us/colorados-success-long-acting-reversible-contraception-larc#:~:text=Births%20to%20women%20without%20a,1.2%20years%20among%20all%20women ](https://cdphe.colorado.gov/fpp/about-us/colorados-success-long-acting-reversible-contraception-larc#:~:text=Births%20to%20women%20without%20a,1.2%20years%20among%20all%20women) .\n17. C. DeGroen, “Colorado Fertility: Recent Trends and Expectations of Change” (Colorado State Demography Office, 2017), [ https://drive.google.com/file/d/1LNYxEeHfjbPMMYBLik7-gHx_IgS-ybnu/view ](https://drive.google.com/file/d/1LNYxEeHfjbPMMYBLik7-gHx_IgS-ybnu/view) .\n18. M.S. Kearney, P.B. Levine, and L. Pardue, “The Puzzle of Falling U.S. Birth Rates since the Great Recession,” _Journal of Economic Perspectives_ 36, no. 1 (2022): 151-76, [ https://www.aeaweb.org/articles?id=10.1257/jep.36.1.151 ](https://www.aeaweb.org/articles?id=10.1257/jep.36.1.151) .\n19. Osterman et al., “Births: Final Data for 2020”; U.S. Census Bureau, “Median Age at First Marriage: 1890 to Present” (2021), [ https://www.census.gov/content/dam/Census/library/visualizations/time-series/demo/families-and-households/ms-2.pdf ](https://www.census.gov/content/dam/Census/library/visualizations/time-series/demo/families-and-households/ms-2.pdf) .\n20. Morse, “Stable Fertility Rates 1990-2019”; Osterman et al., “Births: Final Data for 2020.”\n21. M.S. Kearney and P. Levine, “Will Births in the U.S. Rebound? Probably Not.,” Brookings Institution, May 24, 2021, [ https://www.brookings.edu/blog/up-front/2021/05/24/will-births-in-the-us-rebound-probably-not/ ](https://www.brookings.edu/blog/up-front/2021/05/24/will-births-in-the-us-rebound-probably-not/) .\n22. A. Brown, “Growing Share of Childless Adults in U.S. Don’t Expect to Ever Have Children” (the Pew Research Center, 2021), [ https://www.pewresearch.org/fact-tank/2021/11/19/growing-share-of-childless-adults-in-u-s-dont-expect-to-ever-have-children/ ](https://www.pewresearch.org/fact-tank/2021/11/19/growing-share-of-childless-adults-in-u-s-dont-expect-to-ever-have-children/) .\n23. National Center for Health Statistics, CDC WONDER Online Database: Natality.\n24. A.L. Owen, “The Fracking Boom, Labor Structure, and Adolescent Fertility,” _Population Research and Policy Review_ (2022), [ https://doi.org/10.1007/s11113-022-09722-6 ](https://doi.org/10.1007/s11113-022-09722-6) ; P. Springer, “N.D. Baby Boom: State Records 10,000 Birth for First Time in Almost 25 Years,” _INFORUM_ , Jan. 11, 2014, [ https://www.inforum.com/newsmd/nd-baby-boom-state-records-10-000-birth-for-first-time-in-almost-25-years ](https://www.inforum.com/newsmd/nd-baby-boom-state-records-10-000-birth-for-first-time-in-almost-25-years) .\n25. Hamilton, Martin, and Osterman, “Births: Provisional Data for 2021.”\n26. Ibid.; J.A. Martin et al., “Births: Final Data for 2015” (National Center for Health Statistics, 2017), [ https://www.cdc.gov/nchs/data/nvsr/nvsr66/nvsr66_01.pdf ](https://www.cdc.gov/nchs/data/nvsr/nvsr66/nvsr66_01.pdf) ; Osterman et al., “Births: Final Data for 2020”; U.S. Census Bureau, “Live Births, Birth Rates, and Fertility Rates, by Race: United States, 1909-2003” ( [ https://www.cdc.gov/nchs/data/statab/natfinal2003.annvol1_01.pdf ](https://www.cdc.gov/nchs/data/statab/natfinal2003.annvol1_01.pdf) .\n27. M. Stobbe, “U.S. Births Rose Last Year but Still Less Than Before Pandemic,” Associated Press, May 24, 2022, [ https://apnews.com/article/covid-science-health-pandemics-a19eb76d3c0b6077a7c2d1ae92a4a67f ](https://apnews.com/article/covid-science-health-pandemics-a19eb76d3c0b6077a7c2d1ae92a4a67f) .\n28. D. Brighton, S. Trenholm, and B. Kleppner, “Final Report of the Vermont Tax Structure Commission” (2021), [ https://ljfo.vermont.gov/assets/Subjects/Final-Report/10306868b9/TSC-Final-Report-2-8-2021.pdf ](https://ljfo.vermont.gov/assets/Subjects/Final-Report/10306868b9/TSC-Final-Report-2-8-2021.pdf) ; R. Eischens, “State Education Spending Projections Down $326 Million in New Budget Forecast,” _Minnesota Reformer_ , Dec. 7, 2021, [ https://minnesotareformer.com/2021/12/07/state-education-spending-projections-down-326-million-in-new-budget-forecast/ ](https://minnesotareformer.com/2021/12/07/state-education-spending-projections-down-326-million-in-new-budget-forecast/) .\n29. Fitch Ratings, “Fitch Downgrades State of Connecticut Rating to ‘A+’; Outlook Stable,” accessed June 21, 2022, [ https://www.fitchratings.com/research/us-public-finance/fitch-downgrades-state-of-connecticut-rating-to-a-outlook-stable-12-05-2017 ](https://www.fitchratings.com/research/us-public-finance/fitch-downgrades-state-of-connecticut-rating-to-a-outlook-stable-12-05-2017) .\n30. State of California, Governor’s Budget Summary, (2022), [ https://www.ebudget.ca.gov/2022-23/pdf/BudgetSummary/FullBudgetSummary.pdf ](https://www.ebudget.ca.gov/2022-23/pdf/BudgetSummary/FullBudgetSummary.pdf) .\n31. D. Boyd, “Demographics, Aging, and State Taxes” (State and Local Government Finance Project, Rockefeller College, SUNY Albany, 2019), [ https://www.pewtrusts.org/-/media/assets/2020/01/demographics_aging_and_state_taxes.pdf ](https://www.pewtrusts.org/-/media/assets/2020/01/demographics_aging_and_state_taxes.pdf) .\n32. J. Poulette and A. Hecht, “Montana’s Changing Demographics” (Montana Legislative Fiscal Division, 2019), [ https://leg.mt.gov/content/Publications/fiscal/2021-Interim/Jan-2020/Demographic-Report-FINAL.pdf ](https://leg.mt.gov/content/Publications/fiscal/2021-Interim/Jan-2020/Demographic-Report-FINAL.pdf) .\n33. F. Yang, “Policy Changes Could Boost Women’s Participation in U.S. Workforce,” Federal Reserve Bank of Dallas, accessed July 25, 2022, [ https://www.dallasfed.org/research/swe/2020/swe2001/swe2001d.aspx ](https://www.dallasfed.org/research/swe/2020/swe2001/swe2001d.aspx) .\n34. Colorado Governor’s Office of State Planning and Budgeting, Colorado Economic and Fiscal Outlook - March 2022, (2022), [ https://drive.google.com/file/d/1oHD5MwhImciWoCUV6cX5o5v5huy7G9YN/view ](https://drive.google.com/file/d/1oHD5MwhImciWoCUV6cX5o5v5huy7G9YN/view) .\n35. A. Felix and K. Watkins, “The Impact of an Aging U.S. Population on State Tax Revenues,” _Economic Review, Federal Reserve Bank of Kansas City_ (2013): 95-127, [ https://ideas.repec.org/a/fip/fedker/00002.html ](https://ideas.repec.org/a/fip/fedker/00002.html) .\n36. The Pew Charitable Trusts, “How States Raise Their Tax Dollars: FY 2020,” accessed June 21, 2022, [ https://www.pewtrusts.org/en/research-and-analysis/data-visualizations/2021/how-states-raise-their-tax-dollars-fy2020 ](https://www.pewtrusts.org/en/research-and-analysis/data-visualizations/2021/how-states-raise-their-tax-dollars-fy2020) .\n37. Ibid.\n38. Boyd, “Demographics, Aging, and State Taxes.”\n39. For more examples of federal programs, see: Federal Funds Information for States, “2010 Census: Impact on Federal Grant Allocations” (2010), [ https://ffis.org/PUBS/special-analysis/10/1 ](https://ffis.org/PUBS/special-analysis/10/1) .\n40. Brighton, Trenholm, and Kleppner, “Final Report of the Vermont Tax Structure Commission.”\n41. Act 138, H.510, Vermont General Assembly (2022), [ https://legislature.vermont.gov/bill/status/2022/H.510 ](https://legislature.vermont.gov/bill/status/2022/H.510) ; L. Duffort, “Vermont House Gives Tentative Green Light to $1,200 Child Tax Credit,” VTDigger, Feb. 8, 2022, [ https://vtdigger.org/2022/02/08/vermont-house-gives-tentative-green-light-to-1200-child-tax-credit/ ](https://vtdigger.org/2022/02/08/vermont-house-gives-tentative-green-light-to-1200-child-tax-credit/) .\n42. A. Fischer, C. Duncombe, and E. Syverson, “50-State Comparison: K-12 and Special Education Funding,” Education Commission of the States, accessed June 22, 2022, [ https://www.ecs.org/50-state-comparison-k-12-and-special-education-funding/ ](https://www.ecs.org/50-state-comparison-k-12-and-special-education-funding/) .\n43. Pew calculations comparing end-of-session projections and February 2022 estimates. Minnesota Management and Budget, Budget & Economic Forecast: November 2021, (2021), [ https://mn.gov/mmb-stat/000/az/forecast/2021/budget-and-economic-forecast/november-2021-forecast.pdf ](https://mn.gov/mmb-stat/000/az/forecast/2021/budget-and-economic-forecast/november-2021-forecast.pdf) ; Minnesota Management and Budget, Budget & Economic Forecast: February 2022, (2022), [ https://mn.gov/mmb-stat/000/az/forecast/2022/budget-and-economic-forecast/february-2022-forecast.pdf ](https://mn.gov/mmb-stat/000/az/forecast/2022/budget-and-economic-forecast/february-2022-forecast.pdf) .\n44. Minnesota Management and Budget, Budget & Economic Forecast: February 2022; National Center for Education Statistics, “Enrollment in Public Elementary and Secondary Schools”; Western Interstate Commission for Higher Education, “High School Graduate Trends: A Glimpse of the Future Before COVID-19 Intervened,” accessed July 19, 2022, [ https://knocking.wiche.edu/report/ ](https://knocking.wiche.edu/report/) .\n45. National Center for Education Statistics, “Enrollment in Public Elementary and Secondary Schools.”\n46. D. Walters, “Opinion: Enrollment Declines Squeeze Local School Finances in California,” _Times of San Diego_ , Dec. 18, 2021, [ https://timesofsandiego.com/opinion/2021/12/18/opinion-enrollment-declines-squeeze-local-school-finances-in-california/ ](https://timesofsandiego.com/opinion/2021/12/18/opinion-enrollment-declines-squeeze-local-school-finances-in-california/) .\n47. J. Marcus, “Declining Birthrate Means Hard Times Ahead for Colleges,” _The Washington Post_ , May 22, 2021, [ https://www.washingtonpost.com/local/education/college-enrollment-birthrate-decline/2021/05/21/52d7e5a6-ba47-11eb-a5fe-bb49dc89a248_story.html ](https://www.washingtonpost.com/local/education/college-enrollment-birthrate-decline/2021/05/21/52d7e5a6-ba47-11eb-a5fe-bb49dc89a248_story.html) .\n48. Breckinridge Capital Advisors, “College Towns Provide Economic Resilience,” accessed Sept. 21, 2022, [ https://www.breckinridge.com/insights/details/college-towns-provide-economic-resilience/ ](https://www.breckinridge.com/insights/details/college-towns-provide-economic-resilience/) ; National Association of State Budget Officers, “State Expenditure Report” (2021), [ https://higherlogicdownload.s3.amazonaws.com/NASBO/9d2d2db1-c943-4f1b-b750-0fca152d64c2/UploadedImages/SER%20Archive/2021_State_Expenditure_Report_S.pdf ](https://higherlogicdownload.s3.amazonaws.com/NASBO/9d2d2db1-c943-4f1b-b750-0fca152d64c2/UploadedImages/SER%20Archive/2021_State_Expenditure_Report_S.pdf) .\n49. National Association of State Budget Officers, “State Expenditure Report.”\n50. S.D. Hoffman, “By the Numbers: The Public Costs of Teen Childbearing” (National Campaign to Prevent Teen Pregnancy, 2006).\n51. National Center for Health Statistics, CDC WONDER Online Database: Natality.\n52. Hoffman, “Public Costs of Teen Childbearing”; A.S. Ng and K. Kaye, “Teen Childbearing and Child Welfare” (The National Campaign to Prevent Teen and Unplanned Pregnancy, 2013), [ https://www.courts.ca.gov/documents/BTB24-2J-11.pdf ](https://www.courts.ca.gov/documents/BTB24-2J-11.pdf) .\n53. Hoffman, “Public Costs of Teen Childbearing.”\n54. C. Kallen, “State Tax and Expenditure Limitations and Supermajority Requirements: New and Updated Data” (working paper, American Enterprise Institute, Washington, DC, 2017), [ https://www.aei.org/research-products/working-paper/state-tax-and-expenditure-limitations-and-supermajority-requirements-new-and-updated-data/ ](https://www.aei.org/research-products/working-paper/state-tax-and-expenditure-limitations-and-supermajority-requirements-new-and-updated-data/) .\n55. G. Sobetski, The Tabor Revenue Limit, (2018), [ https://leg.colorado.gov/sites/default/files/the_tabor_revenue_limit.pdf ](https://leg.colorado.gov/sites/default/files/the_tabor_revenue_limit.pdf) .\n56. Colorado Governor’s Office of State Planning and Budgeting, Colorado Outlook.\n57. J. Biernacka-Lievestro and A. Fall, “A Third of States Lost Population in 2021,” The Pew Charitable Trusts, April 25, 2022, [ https://www.pewtrusts.org/en/research-and-analysis/articles/2022/04/25/a-third-of-states-lost-population-in-2021 ](https://www.pewtrusts.org/en/research-and-analysis/articles/2022/04/25/a-third-of-states-lost-population-in-2021) .\n58. U.S. Census Bureau, Annual and Cumulative Estimates of the Components of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2021, accessed June 16, 2022, [ https://www2.census.gov/programs-surveys/popest/tables/2020-2021/state/totals/NST-EST2021-COMP.xlsx ](https://www2.census.gov/programs-surveys/popest/tables/2020-2021/state/totals/NST-EST2021-COMP.xlsx) .\n59. Boyd, “Demographics, Aging, and State Taxes.”\n60. Oregon Office of Economic Analysis, Oregon Economic and Revenue Forecast: June 2022, [ https://www.oregon.gov/das/OEA/Documents/forecast0622.pdf ](https://www.oregon.gov/das/OEA/Documents/forecast0622.pdf) .\n61. J. Theal and J. Fleming, “Budget Surpluses Push States’ Financial Reserves to All-Time Highs,” The Pew Charitable Trusts, May 10, 2022, [ https://www.pewtrusts.org/en/research-and-analysis/articles/2022/05/10/budget-surpluses-push-states-financial-reserves-to-all-time-highs ](https://www.pewtrusts.org/en/research-and-analysis/articles/2022/05/10/budget-surpluses-push-states-financial-reserves-to-all-time-highs) ."
+          }
+        ]
+      }
+    },
+    {
+      "id": "uspopulationgrowth/59899_102.txt",
+      "source": "###  Population Ages 25 to 64 Relative to the Population Age 65 or Older in\nCBO’s 2023 and 2024 Projections",
+      "parsed": {
+        "length": 107,
+        "nodes": [
+          {
+            "kind": "markdown-heading",
+            "level": 3,
+            "label": "Population Ages 25 to 64 Relative to the Population Age 65 or Older in",
+            "start": 0,
+            "end": 75,
+            "line": 1,
+            "confidence": "explicit",
+            "index": 0,
+            "parent": null,
+            "contentStart": 75,
+            "contentEnd": 107
+          }
+        ],
+        "references": [],
+        "passages": [
+          {
+            "start": 0,
+            "end": 107,
+            "parent": 0,
+            "context": [
+              "Population Ages 25 to 64 Relative to the Population Age 65 or Older in"
+            ],
+            "text": "###  Population Ages 25 to 64 Relative to the Population Age 65 or Older in\nCBO’s 2023 and 2024 Projections"
+          }
+        ]
+      }
+    },
+    {
+      "id": "uspopulationgrowth/59899_169.txt",
+      "source": "###  CBO’s and Other Agencies’ Projections of Life Expectancy at Birth",
+      "parsed": {
+        "length": 70,
+        "nodes": [
+          {
+            "kind": "markdown-heading",
+            "level": 3,
+            "label": "CBO’s and Other Agencies’ Projections of Life Expectancy at Birth",
+            "start": 0,
+            "end": 70,
+            "line": 1,
+            "confidence": "explicit",
+            "index": 0,
+            "parent": null,
+            "contentStart": 70,
+            "contentEnd": 70
+          }
+        ],
+        "references": [],
+        "passages": [
+          {
+            "start": 0,
+            "end": 70,
+            "parent": 0,
+            "context": [
+              "CBO’s and Other Agencies’ Projections of Life Expectancy at Birth"
+            ],
+            "text": "###  CBO’s and Other Agencies’ Projections of Life Expectancy at Birth"
+          }
+        ]
+      }
+    },
+    {
+      "id": "uspopulationgrowth/Totalfertilityrate_113.txt",
+      "source": "The poverty of the region, and the high [ maternal mortality\n](/wiki/Maternal_death \"Maternal death\") and [ infant mortality\n](/wiki/Infant_mortality \"Infant mortality\") had led to calls from WHO of [\nfamily planning ](/wiki/Family_planning \"Family planning\") and encouragement\nof smaller families.  [34]",
+      "parsed": {
+        "length": 304,
+        "nodes": [],
+        "references": [
+          {
+            "kind": "reference",
+            "value": "/wiki/Maternal_death",
+            "start": 63,
+            "end": 83
+          },
+          {
+            "kind": "reference",
+            "value": "/wiki/Infant_mortality",
+            "start": 127,
+            "end": 149
+          },
+          {
+            "kind": "reference",
+            "value": "/wiki/Family_planning",
+            "start": 219,
+            "end": 240
+          }
+        ],
+        "passages": [
+          {
+            "start": 0,
+            "end": 304,
+            "parent": null,
+            "context": [],
+            "text": "The poverty of the region, and the high [ maternal mortality\n](/wiki/Maternal_death \"Maternal death\") and [ infant mortality\n](/wiki/Infant_mortality \"Infant mortality\") had led to calls from WHO of [\nfamily planning ](/wiki/Family_planning \"Family planning\") and encouragement\nof smaller families.  [34]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "uspopulationgrowth/Totalfertilityrate_114.txt",
+      "source": "###  Asia  [  [ edit\n](/w/index.php?title=Total_fertility_rate&action=edit&section=17 \"Edit\nsection: Asia\") ]",
+      "parsed": {
+        "length": 109,
+        "nodes": [
+          {
+            "kind": "markdown-heading",
+            "level": 3,
+            "label": "Asia  [  [ edit",
+            "start": 0,
+            "end": 20,
+            "line": 1,
+            "confidence": "explicit",
+            "index": 0,
+            "parent": null,
+            "contentStart": 20,
+            "contentEnd": 109
+          }
+        ],
+        "references": [],
+        "passages": [
+          {
+            "start": 0,
+            "end": 109,
+            "parent": 0,
+            "context": [
+              "Asia  [  [ edit"
+            ],
+            "text": "###  Asia  [  [ edit\n](/w/index.php?title=Total_fertility_rate&action=edit&section=17 \"Edit\nsection: Asia\") ]"
+          }
+        ]
+      }
+    }
+  ]
+}

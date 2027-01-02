@@ -1,0 +1,53 @@
+{
+  "config": {
+    "task": "earth_science",
+    "corpusHash": "e97936c85c0a89a525e3a02d02d09263c904d68b8915e827f8a7db7cdd6137cb",
+    "queryHash": "e5c6bf231419bdcd163ccd065dc1dae3e8b49987f7ed1cec263e2cac05be6dd5",
+    "replayHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "batch": 16,
+    "excerpt": 0,
+    "profile": "full",
+    "prompt": "original",
+    "grade": "noul",
+    "maxDocs": 200,
+    "choiceStyle": "ids",
+    "arms": [
+      "lexical"
+    ],
+    "offline": false,
+    "blind": true,
+    "model": "drex-latest",
+    "base": "https://console.nace.ai/v1/systemone",
+    "audit": false,
+    "diversify": true,
+    "version": "0.4.1"
+  },
+  "queries": 28,
+  "arms": {
+    "lexical": {
+      "meanCandidates": 200,
+      "recall": 0.5932333539476397,
+      "oracle": 0.6985560624682366,
+      "addedGold": 27,
+      "rescued": 1,
+      "empty": 3,
+      "fallback": 0,
+      "ndcg10": 0.36859044906632116,
+      "recall100": 0.5865852401566686,
+      "mrr100": 0.4442777460634603
+    }
+  },
+  "unique": {
+    "lexicalOnly": 26,
+    "capabilityOnly": 0,
+    "shared": 1,
+    "lexicalRescue": 1,
+    "capabilityRescue": 0
+  },
+  "posts": 364,
+  "questions": 5600,
+  "inputTokens": 2314493,
+  "outputTokens": 0,
+  "meanMs": 8194.651824999999,
+  "meanUnion": 200
+}

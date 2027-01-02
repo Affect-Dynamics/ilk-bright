@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "methodology": "Offline BM25 vs additive structure-field boosts; same queries, exclusions and gold labels; no inference.",
+  "weights": {
+    "heading": 2,
+    "bold": 1,
+    "link": 0.5
+  },
+  "datasets": {
+    "psychology": {
+      "queries": 101,
+      "documents": 52835,
+      "baseline": {
+        "ndcg10": 0.06702709819923694,
+        "recall100": 0.28560124128971265,
+        "mrr100": 0.07508950009045096
+      },
+      "structure": {
+        "ndcg10": 0.0124148098189597,
+        "recall100": 0.13792120808719527,
+        "mrr100": 0.013517843543449669
+      }
+    }
+  }
+}

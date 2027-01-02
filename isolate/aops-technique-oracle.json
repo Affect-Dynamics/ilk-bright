@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "aops_2019_AMC_12A_Problems/Problem_17",
+    "label": "Newtons Sums",
+    "gold": 2,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_test_intermediate_algebra_1179",
+    "label": "Newtons Sums",
+    "gold": 2,
+    "bm25First": 14,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_intermediate_algebra_513",
+    "label": "Newtons Sums",
+    "gold": 2,
+    "bm25First": 14,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2015_AMC_10B_Problems/Problem_15",
+    "label": "Chicken McNugget Theorem",
+    "gold": 2,
+    "bm25First": 1,
+    "bm25Ndcg": 0.92,
+    "phraseFirst": 1,
+    "phraseNdcg": 1,
+    "phrasePool": 2
+  },
+  {
+    "id": "math_train_counting_and_probability_5024",
+    "label": "Chicken McNugget Theorem",
+    "gold": 2,
+    "bm25First": 1,
+    "bm25Ndcg": 0.613,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.613,
+    "phrasePool": 2
+  },
+  {
+    "id": "math_train_number_theory_7095",
+    "label": "Chicken McNugget Theorem",
+    "gold": 2,
+    "bm25First": 2,
+    "bm25Ndcg": 0.387,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.613,
+    "phrasePool": 2
+  },
+  {
+    "id": "math_train_number_theory_839",
+    "label": "Simons Favorite Factoring Trick",
+    "gold": 4,
+    "bm25First": 35,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_number_theory_7012",
+    "label": "Simons Favorite Factoring Trick",
+    "gold": 4,
+    "bm25First": 35,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2008_AMC_12B_Problems/Problem_16",
+    "label": "Simons Favorite Factoring Trick",
+    "gold": 4,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2000_AIME_I_Problems/Problem_9",
+    "label": "Simons Favorite Factoring Trick",
+    "gold": 4,
+    "bm25First": 35,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_number_theory_7030",
+    "label": "Simons Favorite Factoring Trick",
+    "gold": 4,
+    "bm25First": 35,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2008_AMC_12A_Problems/Problem_15",
+    "label": "Fermats Little Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.645,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_number_theory_7016",
+    "label": "Fermats Little Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.494,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2021_AIME_I_Problems/Problem_14",
+    "label": "Fermats Little Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.645,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2005_IMO_Problems/Problem_4",
+    "label": "Fermats Little Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.494,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2024_AIME_I_Problems/Problem_13",
+    "label": "Fermats Little Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.645,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2017_AMC_10B_Problems/Problem_14",
+    "label": "Fermats Little Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.494,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2005_USAMO_Problems/Problem_2",
+    "label": "Fermats Little Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.645,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_counting_and_probability_5035",
+    "label": "Geometric probability",
+    "gold": 2,
+    "bm25First": 7,
+    "bm25Ndcg": 0.204,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.613,
+    "phrasePool": 1
+  },
+  {
+    "id": "aops_2004_AIME_I_Problems/Problem_10",
+    "label": "Geometric probability",
+    "gold": 2,
+    "bm25First": 7,
+    "bm25Ndcg": 0.204,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.613,
+    "phrasePool": 1
+  },
+  {
+    "id": "math_train_geometry_6173",
+    "label": "Geometric probability",
+    "gold": 2,
+    "bm25First": 237,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 1
+  },
+  {
+    "id": "math_train_geometry_6018",
+    "label": "Ptolemys theorem",
+    "gold": 2,
+    "bm25First": 74,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2023_AIME_I_Problems/Problem_5",
+    "label": "Ptolemys theorem",
+    "gold": 2,
+    "bm25First": 74,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_test_geometry_454",
+    "label": "Ptolemys theorem",
+    "gold": 2,
+    "bm25First": 126,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_counting_and_probability_5011",
+    "label": "Ball and urn",
+    "gold": 8,
+    "bm25First": 2,
+    "bm25Ndcg": 0.16,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2001_AMC_10_Problems/Problem_19",
+    "label": "Ball and urn",
+    "gold": 8,
+    "bm25First": 2,
+    "bm25Ndcg": 0.269,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_test_counting_and_probability_1009",
+    "label": "Ball and urn",
+    "gold": 8,
+    "bm25First": 2,
+    "bm25Ndcg": 0.269,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_counting_and_probability_5131",
+    "label": "Ball and urn",
+    "gold": 8,
+    "bm25First": 3,
+    "bm25Ndcg": 0.126,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2007_AIME_I_Problems/Problem_10",
+    "label": "Ball and urn",
+    "gold": 8,
+    "bm25First": 2,
+    "bm25Ndcg": 0.269,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2018_AMC_8_Problems/Problem_23",
+    "label": "Ball and urn",
+    "gold": 8,
+    "bm25First": 2,
+    "bm25Ndcg": 0.269,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2019_AMC_8_Problems/Problem_25",
+    "label": "Ball and urn",
+    "gold": 8,
+    "bm25First": 2,
+    "bm25Ndcg": 0.269,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2018_AMC_10A_Problems/Problem_11",
+    "label": "Ball and urn",
+    "gold": 8,
+    "bm25First": 2,
+    "bm25Ndcg": 0.269,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2020_AMC_10B_Problems/Problem_25",
+    "label": "Ball and urn",
+    "gold": 8,
+    "bm25First": 2,
+    "bm25Ndcg": 0.269,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2020_AMC_10A_Problems/Problem_24",
+    "label": "Euclidean algorithm",
+    "gold": 4,
+    "bm25First": 1,
+    "bm25Ndcg": 0.71,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.71,
+    "phrasePool": 49
+  },
+  {
+    "id": "math_train_number_theory_7003",
+    "label": "Euclidean algorithm",
+    "gold": 4,
+    "bm25First": 1,
+    "bm25Ndcg": 0.849,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.849,
+    "phrasePool": 49
+  },
+  {
+    "id": "aops_1959_IMO_Problems/Problem_1",
+    "label": "Euclidean algorithm",
+    "gold": 4,
+    "bm25First": 3,
+    "bm25Ndcg": 0.514,
+    "phraseFirst": 3,
+    "phraseNdcg": 0.514,
+    "phrasePool": 49
+  },
+  {
+    "id": "aops_2021_AIME_I_Problems/Problem_10",
+    "label": "Euclidean algorithm",
+    "gold": 4,
+    "bm25First": 1,
+    "bm25Ndcg": 0.71,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.71,
+    "phrasePool": 49
+  },
+  {
+    "id": "aops_2021_AIME_II_Problems/Problem_9",
+    "label": "Euclidean algorithm",
+    "gold": 4,
+    "bm25First": 1,
+    "bm25Ndcg": 0.71,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.71,
+    "phrasePool": 49
+  },
+  {
+    "id": "aops_2007_iTest_Problems/Problem_6",
+    "label": "Factorial",
+    "gold": 4,
+    "bm25First": 4,
+    "bm25Ndcg": 0.168,
+    "phraseFirst": 4,
+    "phraseNdcg": 0.168,
+    "phrasePool": 19
+  },
+  {
+    "id": "math_test_counting_and_probability_838",
+    "label": "Factorial",
+    "gold": 4,
+    "bm25First": 4,
+    "bm25Ndcg": 0.168,
+    "phraseFirst": 4,
+    "phraseNdcg": 0.168,
+    "phrasePool": 19
+  },
+  {
+    "id": "math_train_number_theory_7066",
+    "label": "Factorial",
+    "gold": 4,
+    "bm25First": 4,
+    "bm25Ndcg": 0.168,
+    "phraseFirst": 4,
+    "phraseNdcg": 0.168,
+    "phrasePool": 19
+  },
+  {
+    "id": "aops_1987_IMO_Problems/Problem_1",
+    "label": "Factorial",
+    "gold": 4,
+    "bm25First": 4,
+    "bm25Ndcg": 0.168,
+    "phraseFirst": 4,
+    "phraseNdcg": 0.168,
+    "phrasePool": 19
+  },
+  {
+    "id": "aops_2020_AMC_8_Problems/Problem_12",
+    "label": "Factorial",
+    "gold": 4,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 19
+  },
+  {
+    "id": "aops_2000_AMC_12_Problems/Problem_4",
+    "label": "Fibonacci sequence",
+    "gold": 4,
+    "bm25First": 8,
+    "bm25Ndcg": 0.123,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 9
+  },
+  {
+    "id": "math_train_intermediate_algebra_659",
+    "label": "Fibonacci sequence",
+    "gold": 4,
+    "bm25First": 1,
+    "bm25Ndcg": 0.508,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.39,
+    "phrasePool": 9
+  },
+  {
+    "id": "aops_1990_AIME_Problems/Problem_9",
+    "label": "Fibonacci sequence",
+    "gold": 4,
+    "bm25First": 1,
+    "bm25Ndcg": 0.508,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.39,
+    "phrasePool": 9
+  },
+  {
+    "id": "math_train_intermediate_algebra_477",
+    "label": "Fibonacci sequence",
+    "gold": 4,
+    "bm25First": 1,
+    "bm25Ndcg": 0.508,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.39,
+    "phrasePool": 9
+  },
+  {
+    "id": "aops_1981_IMO_Problems/Problem_3",
+    "label": "Fibonacci sequence",
+    "gold": 4,
+    "bm25First": 1,
+    "bm25Ndcg": 0.39,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.39,
+    "phrasePool": 9
+  },
+  {
+    "id": "aops_2011_AMC_8_Problems/Problem_6",
+    "label": "Principle of Inclusion Exclusion",
+    "gold": 7,
+    "bm25First": 2,
+    "bm25Ndcg": 0.521,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2017_AMC_10B_Problems/Problem_13",
+    "label": "Principle of Inclusion Exclusion",
+    "gold": 7,
+    "bm25First": 2,
+    "bm25Ndcg": 0.521,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2005_AMC_12A_Problems/Problem_18",
+    "label": "Principle of Inclusion Exclusion",
+    "gold": 7,
+    "bm25First": 2,
+    "bm25Ndcg": 0.409,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_counting_and_probability_5047",
+    "label": "Principle of Inclusion Exclusion",
+    "gold": 7,
+    "bm25First": 2,
+    "bm25Ndcg": 0.429,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_counting_and_probability_5048",
+    "label": "Principle of Inclusion Exclusion",
+    "gold": 7,
+    "bm25First": 2,
+    "bm25Ndcg": 0.409,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2020_AIME_II_Problems/Problem_9",
+    "label": "Principle of Inclusion Exclusion",
+    "gold": 7,
+    "bm25First": 2,
+    "bm25Ndcg": 0.521,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_counting_and_probability_5045",
+    "label": "Principle of Inclusion Exclusion",
+    "gold": 7,
+    "bm25First": 2,
+    "bm25Ndcg": 0.409,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2017_AIME_II_Problems/Problem_1",
+    "label": "Principle of Inclusion Exclusion",
+    "gold": 7,
+    "bm25First": 2,
+    "bm25Ndcg": 0.521,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_test_counting_and_probability_430",
+    "label": "Probability",
+    "gold": 3,
+    "bm25First": 3,
+    "bm25Ndcg": 0.235,
+    "phraseFirst": 3,
+    "phraseNdcg": 0.235,
+    "phrasePool": 568
+  },
+  {
+    "id": "math_test_prealgebra_1987",
+    "label": "Probability",
+    "gold": 3,
+    "bm25First": 3,
+    "bm25Ndcg": 0.235,
+    "phraseFirst": 3,
+    "phraseNdcg": 0.235,
+    "phrasePool": 568
+  },
+  {
+    "id": "math_test_counting_and_probability_1003",
+    "label": "Probability",
+    "gold": 3,
+    "bm25First": 15,
+    "bm25Ndcg": 0,
+    "phraseFirst": 15,
+    "phraseNdcg": 0,
+    "phrasePool": 568
+  },
+  {
+    "id": "aops_2007_AIME_II_Problems/Problem_10",
+    "label": "Probability",
+    "gold": 3,
+    "bm25First": 3,
+    "bm25Ndcg": 0.235,
+    "phraseFirst": 3,
+    "phraseNdcg": 0.235,
+    "phrasePool": 568
+  },
+  {
+    "id": "math_train_geometry_317",
+    "label": "Mass Points",
+    "gold": 8,
+    "bm25First": 1,
+    "bm25Ndcg": 0.488,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.539,
+    "phrasePool": 3
+  },
+  {
+    "id": "math_train_geometry_6060",
+    "label": "Mass Points",
+    "gold": 8,
+    "bm25First": 1,
+    "bm25Ndcg": 0.488,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.539,
+    "phrasePool": 3
+  },
+  {
+    "id": "aops_1971_AHSME_Problems/Problem_26",
+    "label": "Mass Points",
+    "gold": 8,
+    "bm25First": 2,
+    "bm25Ndcg": 0.286,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.413,
+    "phrasePool": 3
+  },
+  {
+    "id": "aops_1985_AIME_Problems/Problem_6",
+    "label": "Mass Points",
+    "gold": 8,
+    "bm25First": 1,
+    "bm25Ndcg": 0.379,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.413,
+    "phrasePool": 3
+  },
+  {
+    "id": "aops_1988_AIME_Problems/Problem_12",
+    "label": "Mass Points",
+    "gold": 8,
+    "bm25First": 1,
+    "bm25Ndcg": 0.379,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.413,
+    "phrasePool": 3
+  },
+  {
+    "id": "math_train_geometry_6022",
+    "label": "Mass Points",
+    "gold": 8,
+    "bm25First": 1,
+    "bm25Ndcg": 0.488,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.539,
+    "phrasePool": 3
+  },
+  {
+    "id": "math_train_geometry_6116",
+    "label": "Mass Points",
+    "gold": 8,
+    "bm25First": 1,
+    "bm25Ndcg": 0.488,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.539,
+    "phrasePool": 3
+  },
+  {
+    "id": "aops_2016_AMC_10A_Problems/Problem_19",
+    "label": "Mass Points",
+    "gold": 8,
+    "bm25First": 1,
+    "bm25Ndcg": 0.488,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.539,
+    "phrasePool": 3
+  },
+  {
+    "id": "math_train_geometry_6115",
+    "label": "Mass Points",
+    "gold": 8,
+    "bm25First": 1,
+    "bm25Ndcg": 0.488,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.539,
+    "phrasePool": 3
+  },
+  {
+    "id": "math_train_intermediate_algebra_2060",
+    "label": "Vietas Formulas",
+    "gold": 2,
+    "bm25First": 11,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_algebra_2521",
+    "label": "Vietas Formulas",
+    "gold": 2,
+    "bm25First": 1,
+    "bm25Ndcg": 0.613,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_test_intermediate_algebra_951",
+    "label": "Vietas Formulas",
+    "gold": 2,
+    "bm25First": 1,
+    "bm25Ndcg": 0.613,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_test_algebra_1208",
+    "label": "Geometric Series",
+    "gold": 3,
+    "bm25First": 3,
+    "bm25Ndcg": 0.37,
+    "phraseFirst": 3,
+    "phraseNdcg": 0.235,
+    "phrasePool": 81
+  },
+  {
+    "id": "math_train_intermediate_algebra_1822",
+    "label": "Geometric Series",
+    "gold": 3,
+    "bm25First": 3,
+    "bm25Ndcg": 0.437,
+    "phraseFirst": 3,
+    "phraseNdcg": 0.437,
+    "phrasePool": 81
+  },
+  {
+    "id": "math_train_number_theory_7078",
+    "label": "Geometric Series",
+    "gold": 3,
+    "bm25First": 3,
+    "bm25Ndcg": 0.437,
+    "phraseFirst": 3,
+    "phraseNdcg": 0.437,
+    "phrasePool": 81
+  },
+  {
+    "id": "aops_2009_AMC_12A_Problems/Problem_17",
+    "label": "Geometric Series",
+    "gold": 3,
+    "bm25First": 3,
+    "bm25Ndcg": 0.37,
+    "phraseFirst": 3,
+    "phraseNdcg": 0.235,
+    "phrasePool": 81
+  },
+  {
+    "id": "aops_2021_Fall_AMC_12A_Problems/Problem_12",
+    "label": "Binomial Theorem",
+    "gold": 1,
+    "bm25First": 27,
+    "bm25Ndcg": 0,
+    "phraseFirst": 27,
+    "phraseNdcg": 0,
+    "phrasePool": 51
+  },
+  {
+    "id": "math_test_intermediate_algebra_1812",
+    "label": "Binomial Theorem",
+    "gold": 1,
+    "bm25First": 29,
+    "bm25Ndcg": 0,
+    "phraseFirst": 29,
+    "phraseNdcg": 0,
+    "phrasePool": 51
+  },
+  {
+    "id": "aops_2008_AMC_12A_Problems/Problem_16",
+    "label": "Properties of Logarithms",
+    "gold": 3,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 2
+  },
+  {
+    "id": "aops_2021_AMC_12B_Problems/Problem_9",
+    "label": "Properties of Logarithms",
+    "gold": 3,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 2
+  },
+  {
+    "id": "math_train_intermediate_algebra_1268",
+    "label": "Properties of Logarithms",
+    "gold": 3,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 2
+  },
+  {
+    "id": "aops_2002_AIME_I_Problems/Problem_6",
+    "label": "Properties of Logarithms",
+    "gold": 3,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 2
+  },
+  {
+    "id": "math_train_counting_and_probability_5111",
+    "label": "Triangle Inequality",
+    "gold": 2,
+    "bm25First": 5,
+    "bm25Ndcg": 0.237,
+    "phraseFirst": 5,
+    "phraseNdcg": 0.237,
+    "phrasePool": 74
+  },
+  {
+    "id": "math_train_counting_and_probability_822",
+    "label": "Triangle Inequality",
+    "gold": 2,
+    "bm25First": 5,
+    "bm25Ndcg": 0.237,
+    "phraseFirst": 5,
+    "phraseNdcg": 0.237,
+    "phrasePool": 74
+  },
+  {
+    "id": "math_train_geometry_747",
+    "label": "Triangle Inequality",
+    "gold": 2,
+    "bm25First": 594,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 74
+  },
+  {
+    "id": "math_train_counting_and_probability_5064",
+    "label": "Recursive Series",
+    "gold": 3,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_1994_AIME_Problems/Problem_9",
+    "label": "Recursive Series",
+    "gold": 3,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2015_AMC_12A_Problems/Problem_22",
+    "label": "Recursive Series",
+    "gold": 3,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2022_AMC_10B_Problems/Problem_9",
+    "label": "Recursive Series",
+    "gold": 3,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_algebra_2826",
+    "label": "Central Tendency",
+    "gold": 3,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2019_AMC_10A_Problems/Problem_12",
+    "label": "Central Tendency",
+    "gold": 3,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2016_AMC_10A_Problems/Problem_7",
+    "label": "Central Tendency",
+    "gold": 3,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2000_AMC_12_Problems/Problem_14",
+    "label": "Central Tendency",
+    "gold": 3,
+    "bm25First": null,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2023_AIME_II_Problems/Problem_9",
+    "label": "Power of a Point",
+    "gold": 7,
+    "bm25First": 4,
+    "bm25Ndcg": 0.118,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.909,
+    "phrasePool": 23
+  },
+  {
+    "id": "aops_1971_Canadian_MO_Problems/Problem_1",
+    "label": "Power of a Point",
+    "gold": 7,
+    "bm25First": 30,
+    "bm25Ndcg": 0,
+    "phraseFirst": 2,
+    "phraseNdcg": 0.808,
+    "phrasePool": 23
+  },
+  {
+    "id": "aops_2024_AIME_I_Problems/Problem_10",
+    "label": "Power of a Point",
+    "gold": 7,
+    "bm25First": 4,
+    "bm25Ndcg": 0.118,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.909,
+    "phrasePool": 23
+  },
+  {
+    "id": "aops_2016_AIME_I_Problems/Problem_15",
+    "label": "Power of a Point",
+    "gold": 7,
+    "bm25First": 4,
+    "bm25Ndcg": 0.118,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.909,
+    "phrasePool": 23
+  },
+  {
+    "id": "aops_2022_AIME_I_Problems/Problem_11",
+    "label": "Power of a Point",
+    "gold": 7,
+    "bm25First": 4,
+    "bm25Ndcg": 0.118,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.909,
+    "phrasePool": 23
+  },
+  {
+    "id": "aops_2016_AIME_II_Problems/Problem_10",
+    "label": "Power of a Point",
+    "gold": 7,
+    "bm25First": 4,
+    "bm25Ndcg": 0.118,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.909,
+    "phrasePool": 23
+  },
+  {
+    "id": "aops_2020_AIME_I_Problems/Problem_15",
+    "label": "Power of a Point",
+    "gold": 7,
+    "bm25First": 4,
+    "bm25Ndcg": 0.118,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.913,
+    "phrasePool": 23
+  },
+  {
+    "id": "math_train_geometry_6092",
+    "label": "Power of a Point",
+    "gold": 7,
+    "bm25First": 4,
+    "bm25Ndcg": 0.118,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.909,
+    "phrasePool": 23
+  },
+  {
+    "id": "aops_1998_AIME_Problems/Problem_2",
+    "label": "Picks Theorem",
+    "gold": 2,
+    "bm25First": 107,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "aops_2013_AMC_12A_Problems/Problem_13",
+    "label": "Picks Theorem",
+    "gold": 2,
+    "bm25First": 216,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_geometry_6105",
+    "label": "Picks Theorem",
+    "gold": 2,
+    "bm25First": 107,
+    "bm25Ndcg": 0,
+    "phraseFirst": null,
+    "phraseNdcg": 0,
+    "phrasePool": 0
+  },
+  {
+    "id": "math_train_geometry_6112",
+    "label": "Shoelace Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.645,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.645,
+    "phrasePool": 8
+  },
+  {
+    "id": "aops_2015_AIME_I_Problems/Problem_4",
+    "label": "Shoelace Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.611,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.611,
+    "phrasePool": 8
+  },
+  {
+    "id": "aops_2002_AIME_I_Problems/Problem_10",
+    "label": "Shoelace Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.611,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.611,
+    "phrasePool": 8
+  },
+  {
+    "id": "aops_2019_AIME_I_Problems/Problem_3",
+    "label": "Shoelace Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.611,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.611,
+    "phrasePool": 8
+  },
+  {
+    "id": "math_train_geometry_6078",
+    "label": "Shoelace Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.753,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.753,
+    "phrasePool": 8
+  },
+  {
+    "id": "math_train_geometry_6051",
+    "label": "Shoelace Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.753,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.753,
+    "phrasePool": 8
+  },
+  {
+    "id": "aops_2017_AIME_II_Problems/Problem_3",
+    "label": "Shoelace Theorem",
+    "gold": 6,
+    "bm25First": 1,
+    "bm25Ndcg": 0.753,
+    "phraseFirst": 1,
+    "phraseNdcg": 0.753,
+    "phrasePool": 8
+  }
+]

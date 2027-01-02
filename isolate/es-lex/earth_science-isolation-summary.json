@@ -1,0 +1,60 @@
+{
+  "config": {
+    "task": "earth_science",
+    "corpusHash": "e97936c85c0a89a525e3a02d02d09263c904d68b8915e827f8a7db7cdd6137cb",
+    "queryHash": "e5c6bf231419bdcd163ccd065dc1dae3e8b49987f7ed1cec263e2cac05be6dd5",
+    "replayHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "batch": 16,
+    "excerpt": 600,
+    "arms": [
+      "lexical",
+      "lexical_fused"
+    ],
+    "offline": false,
+    "blind": true,
+    "model": "nace-ai/drex-max-v2",
+    "base": "https://api.deepinfra.com/v1/decisions",
+    "audit": false,
+    "version": "0.4.1"
+  },
+  "queries": 28,
+  "arms": {
+    "lexical": {
+      "meanCandidates": 200,
+      "recall": 0.5932333539476397,
+      "oracle": 0.6985560624682366,
+      "addedGold": 27,
+      "rescued": 1,
+      "empty": 3,
+      "fallback": 0,
+      "ndcg10": 0.257064688575315,
+      "recall100": 0.5734629457843743,
+      "mrr100": 0.38435152214038765
+    },
+    "lexical_fused": {
+      "meanCandidates": 200,
+      "recall": 0.5932333539476397,
+      "oracle": 0.6985560624682366,
+      "addedGold": 27,
+      "rescued": 1,
+      "empty": 3,
+      "fallback": 0,
+      "ndcg10": 0.18898732920515982,
+      "recall100": 0.5794153267367552,
+      "mrr100": 0.27906782336590547
+    }
+  },
+  "unique": {
+    "lexicalOnly": 26,
+    "capabilityOnly": 3,
+    "shared": 1,
+    "lexicalRescue": 1,
+    "capabilityRescue": 1
+  },
+  "posts": 476,
+  "questions": 7000,
+  "inputTokens": 1244105,
+  "outputTokens": 254899,
+  "meanMs": 5610.468532142857,
+  "meanUnion": 200
+}

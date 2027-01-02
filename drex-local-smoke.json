@@ -1,0 +1,81 @@
+{
+  "task": "economics",
+  "queries": [
+    0
+  ],
+  "requestCap": 5,
+  "requests": 5,
+  "rows": [
+    {
+      "queryIndex": 0,
+      "query": "In what way do developed countries steal trillions of dollars from developing countries?\n\nAccording to the Guardian, rich Western countries 'steal' large amounts of money from poor countries, much more than they give in development aid.\n\nIf we add theft through trade in services to the mix, it brings total net resource outflows to about $3tn per year. That’s 24 times more than the aid budget. In other words, for every $1 of aid that developing countries receive, they lose $24 in net outflows. These outflows strip developing countries of an important source of revenue and finance for development. The GFI report finds that increasingly large net outflows have caused economic growth rates in developing countries to decline, and are directly responsible for falling living standards.\n\nI would like to know in what way the money is ‘stolen’, if this is illegal and if this is indeed ‘directly responsible for falling living standards’.",
+      "shortScored": 4,
+      "totalDocuments": 516,
+      "controls": [
+        {
+          "id": "adjustinflation/inflationadjustment2023.txt",
+          "score": 0.0198
+        },
+        {
+          "id": "bell_number/AAAI02cosamechanismpdf.txt",
+          "score": 0.0079
+        },
+        {
+          "id": "bell_number/MurrayandDelhunty2000pdf.txt",
+          "score": 0.0082
+        },
+        {
+          "id": "bid_auction/generaltermsshtml.txt",
+          "score": 0.0193
+        },
+        {
+          "id": "blotto/itemid31283026.txt",
+          "score": 0.0235
+        },
+        {
+          "id": "blotto/negotiationgames.txt",
+          "score": 0.025
+        }
+      ],
+      "pending": true,
+      "fullGroups": [],
+      "negativeCeiling": 0.025,
+      "cutoff": 0.0245,
+      "selectionMode": "top-20",
+      "retained": 4,
+      "goldInCorpus": 1,
+      "goldRetained": 0,
+      "shortRanked": [
+        {
+          "id": "russia_rich/Resourcecurse.txt",
+          "rank": 1,
+          "yes": 0.1242,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "russia_rich/waragainstukrainewhatifrussiawins.txt",
+          "rank": 2,
+          "yes": 0.0353,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "russia_rich/themineralresourcesofukraine.txt",
+          "rank": 3,
+          "yes": 0.0306,
+          "retained": true,
+          "gold": false
+        },
+        {
+          "id": "russia_rich/mining.txt",
+          "rank": 4,
+          "yes": 0.0269,
+          "retained": true,
+          "gold": false
+        }
+      ]
+    }
+  ],
+  "note": "Non-oracle query-relative negative calibration. Full documents are never truncated. Group probabilities are not globally comparable; this is a discovery/coverage diagnostic, not BRIGHT nDCG."
+}
