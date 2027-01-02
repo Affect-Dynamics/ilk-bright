@@ -6,10 +6,13 @@ import {parseArgs} from 'node:util';
 const stem = id => String(id).replace(/_\d+\.txt$/i, '').replace(/\.txt$/i, '');
 const sha = value => createHash('sha256').update(value).digest('hex');
 function firstParagraph(content) {
-  const cleaned = String(content).replace(/\r\n/g,'\n').trim();
-  const paragraphs = cleaned.split(/\n\s*\n/).map(p=>p.trim()).filter(Boolean);
-  const prose = paragraphs.find(p=>p.length>=60 && !/^\s*(?:#|\[|\{|<|title:|id:|url:|source:|category:|tags:)/i.test(p));
-  return prose || paragraphs.find(p=>p.length>=30) || cleaned;
+  const cleaned = String(content).replace(/\r\n?/g, '\n').trim();
+  const blocks = cleaned.split(/\n\s*\n/).map(p => p.trim()).filter(Boolean);
+  // Some BRIGHT exports are single-newline-delimited rather than blank-line-delimited.
+  // Never treat an entire multi-line article as its first paragraph.
+  const candidates = blocks.flatMap(block => block.split(/\n(?=\S)/).map(p => p.trim()).filter(Boolean));
+  const prose = candidates.find(p => p.length >= 60 && !/^(?:#|\[|\{|<|title:|id:|url:|source:|category:|tags:)/i.test(p));
+  return prose || candidates.find(p => p.length >= 30) || candidates[0] || '';
 }
 const readJsonl = async file => (await fs.readFile(file, 'utf8')).split(/\r?\n/).filter(Boolean).map(JSON.parse);
 const discount = rank => 1 / Math.log2(rank + 2);
@@ -88,6 +91,7 @@ async function main() {
         }}
       };
       const raw = JSON.stringify(payload);
+      const paragraphChars = payload.state.document.length;
       const file = path.join(cacheDir,sha(raw)+'.json');
       let result;
       try {result=JSON.parse(await fs.readFile(file,'utf8'));hits++;}
@@ -96,8 +100,8 @@ async function main() {
         const response = await fetch(v.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:raw,signal:AbortSignal.timeout(Number(v['timeout-ms']))});
         const body=await response.text();
         if(!response.ok) {
-          await save({queryIndex:qi,processed:scored.length,total:docs.length,error:'HTTP '+response.status,documentId:doc.id});
-          throw Error('Model rejected first paragraph of '+doc.id+' HTTP '+response.status+': '+body.slice(0,1200)+'; inspect Ollama server logs');
+          await save({queryIndex:qi,processed:scored.length,total:docs.length,error:'HTTP '+response.status,documentId:doc.id,paragraphChars});
+          throw Error('Model rejected first paragraph of '+doc.id+' ('+paragraphChars+' characters) HTTP '+response.status+': '+body.slice(0,1200)+'; inspect Ollama server logs');
         }
         result=JSON.parse(body);
         probability(result.answers?.relevance);
