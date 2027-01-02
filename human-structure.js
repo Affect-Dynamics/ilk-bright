@@ -9,7 +9,7 @@ const patterns=[
   {kind:'numbered',re:/^([ \t]*)(\d+(?:\.\d+)*)([.)])[ \t]+(.+?)\s*$/,level:m=>m[2].split('.').length,label:m=>m[4]},
   {kind:'lettered',re:/^([ \t]*)([A-Z])([.)])[ \t]+(.+?)\s*$/,level:()=>2,label:m=>m[4]}
 ];
-const bareReference=/\b(?:Wikipedia:[^\s,;()[\]]+|\/wiki\/[^\s,;()[\]]+)/g;
+const bareReference=/(?<![\p{L}\p{N}_])(?:Wikipedia:[^\s,;()[\]]+|\/wiki\/[^\s,;()[\]]+)/gu;
 function linesWithOffsets(text){
   const lines=[];let start=0;
   for(let i=0;i<=text.length;i++)if(i===text.length||text[i]==='\n'){
