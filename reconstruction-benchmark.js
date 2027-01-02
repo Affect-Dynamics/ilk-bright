@@ -13,12 +13,13 @@ export function headings(text){
 export function reconstruct(short,long,{neighborChars=240}={}){
   const parents=new Map(long.map(d=>[stem(d.id),d]));
   const grouped=new Map(),matches=new Map();
+  const deferred=[];
   const stats={documents:short.length,exact:0,normalized:0,unmatched:0,repeated:0,withHeading:0,withNeighbor:0};
   for(const d of short){
     const p=parents.get(stem(d.id));if(!p){stats.unmatched++;continue;}
     let at=p.content.indexOf(d.content),method='exact';
     if(at>=0){
-      if(p.content.indexOf(d.content,at+1)>=0){stats.repeated++;stats.unmatched++;continue;}
+      if(p.content.indexOf(d.content,at+1)>=0){stats.repeated++;deferred.push({d,p});continue;}
       stats.exact++;
     }else{
       method='normalized';
@@ -31,6 +32,23 @@ export function reconstruct(short,long,{neighborChars=240}={}){
     const item={id:String(d.id),start:at,end:at+d.content.length,content:d.content,method};
     if(!grouped.has(p.id))grouped.set(p.id,[]);
     grouped.get(p.id).push(item);matches.set(item.id,{item,parent:p});
+  }
+
+  // Repeated text is positioned only when source sequence and known anchors
+  // leave exactly one occurrence. Ambiguous fragments remain untouched.
+  const suffix=id=>{const m=String(id).match(/_(\\d+)\\.txt$/i);return m?Number(m[1]):null;};
+  for(const {d,p} of deferred){
+    const seq=suffix(d.id),items=grouped.get(p.id)||[];
+    if(seq===null){stats.unmatched++;continue;}
+    const before=items.filter(x=>suffix(x.id)!==null&&suffix(x.id)<seq).sort((a,b)=>suffix(b.id)-suffix(a.id))[0];
+    const after=items.filter(x=>suffix(x.id)!==null&&suffix(x.id)>seq).sort((a,b)=>suffix(a.id)-suffix(b.id))[0];
+    if(!before&&!after){stats.unmatched++;continue;}
+    const options=[];let pos=-1;
+    while((pos=p.content.indexOf(d.content,pos+1))>=0)
+      if((!before||pos>=before.start)&&(!after||pos<=after.start))options.push(pos);
+    if(options.length!==1){stats.unmatched++;continue;}
+    const item={id:String(d.id),start:options[0],end:options[0]+d.content.length,content:d.content,method:'sequence-anchored'};
+    items.push(item);grouped.set(p.id,items);stats.exact++;
   }
   const section=new Map(),context=new Map(),audit=[];
   for(const [parentId,items] of grouped){
@@ -75,7 +93,7 @@ async function main(){
   if(!(limit===Infinity||Number.isInteger(limit)&&limit>0)||!Number.isInteger(neighborChars)||neighborChars<0||neighborChars>2000)throw Error('Invalid numeric argument');
   const [short,long,queries]=await Promise.all([load(path.join(v.cache,v.task+'-documents.jsonl')),load(path.join(v.cache,'long',v.task+'-long_documents.jsonl')),load(path.join(v.cache,v.task+'-examples.jsonl'))]);
   const result=evaluate(short,long,queries,{limit,neighborChars});
-  await fs.writeFile(v.out,JSON.stringify({task:v.task,methodology:'Offline BM25 on original fragments vs section inheritance vs section + neighboring fragments; same queries, gold labels, exclusions and candidate budget. No model calls. Exact unique offsets only; unresolved fragments retained.',...result},null,2)+'\n');
+  await fs.writeFile(v.out,JSON.stringify({task:v.task,methodology:'Offline BM25 on original fragments vs section inheritance vs section + neighboring fragments; same queries, gold labels, exclusions and candidate budget. No model calls. Unique exact offsets plus unambiguous sequence-anchored repeats; unresolved fragments retained.',...result},null,2)+'\n');
   console.log(JSON.stringify({queries:result.queries,alignment:result.alignment,summary:result.summary},null,2));console.log('Wrote',v.out);
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(path.resolve(process.argv[1])).href)main().catch(e=>{console.error(e.stack||e.message);process.exitCode=1;});
