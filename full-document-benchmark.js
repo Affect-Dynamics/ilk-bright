@@ -46,16 +46,25 @@ export function evaluateFullDocuments(fragments,parents,examples,{
   const fragmentIndex=indexDocs(fragments),parentIndex=indexDocs(parents);
   const availableParents=new Set(parents.map(p=>stem(p.id)));
   const mapped=fragments.filter(d=>availableParents.has(stem(d.id))).length;
+  const parentFragments=new Map();
+  for(const d of fragments){const key=stem(d.id);if(!parentFragments.has(key))parentFragments.set(key,[]);parentFragments.get(key).push(String(d.id));}
   const rows=[];
   for(const e of examples.slice(0,limit)){
     const terms=queryTerms(e.query),excluded=e.excluded_ids||[];
     const baseline=rank(fragmentIndex,terms,excluded,100);
     const result={id:String(e.id),metrics:{baseline:metrics(baseline,e.gold_ids)},changed:{}};
+    const local=rank(fragmentIndex,terms,excluded,fragmentPool);
+    const source=rank(parentIndex,terms,[],parentPool);
+    const localPositions=new Map(local.map((r,i)=>[r.id,i]));
+    const parentPositions=new Map(source.map((r,i)=>[stem(r.id),i]));
+    const skip=new Set(excluded.map(String));
+    const candidateIds=new Set(local.map(r=>r.id));
+    for(const p of source)for(const id of parentFragments.get(stem(p.id))||[])if(!skip.has(id))candidateIds.add(id);
+    const candidates=[...candidateIds].map(id=>({id,localRank:localPositions.get(id),parentRank:parentPositions.get(stem(id))}));
     for(const weight of weights){
       const name='parent_w'+weight;
-      const ranked=fullDocumentRank(fragmentIndex,parentIndex,fragments,e.query,excluded,{
-        fragmentPool,parentPool,parentWeight:weight
-      });
+      const ranked=candidates.map(c=>({id:c.id,score:(c.localRank===undefined?0:rrf(c.localRank,60))+(c.parentRank===undefined?0:weight*rrf(c.parentRank,60)),localRank:c.localRank}))
+        .sort((a,b)=>b.score-a.score||(a.localRank??Infinity)-(b.localRank??Infinity)||a.id.localeCompare(b.id)).slice(0,100);
       result.metrics[name]=metrics(ranked,e.gold_ids);
       result.changed[name]=baseline.some((r,i)=>r.id!==ranked[i]?.id);
     }
