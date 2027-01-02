@@ -52,14 +52,26 @@ export function summarizeDocuments(docs, {samplesPerSignal = 3} = {}) {
 
 async function* jsonl(file) {
   const {createReadStream} = await import('node:fs');
-  const {createInterface} = await import('node:readline');
-  const rl = createInterface({input: createReadStream(file, {encoding: 'utf8'}), crlfDelay: Infinity});
+  let pending = '';
   let lineNumber = 0;
-  for await (const line of rl) {
+  // Split on LF only. Node readline also splits on Unicode U+2028/U+2029,
+  // which can legitimately occur inside JSON string values.
+  for await (const chunk of createReadStream(file, {encoding: 'utf8'})) {
+    pending += chunk;
+    let newline;
+    while ((newline = pending.indexOf('\n')) !== -1) {
+      const line = pending.slice(0, newline);
+      pending = pending.slice(newline + 1);
+      lineNumber++;
+      if (!line.trim()) continue;
+      try { yield JSON.parse(line); }
+      catch (error) { throw Error(`${file}:${lineNumber}: ${error.message} (line length ${line.length})`); }
+    }
+  }
+  if (pending.trim()) {
     lineNumber++;
-    if (!line.trim()) continue;
-    try { yield JSON.parse(line); }
-    catch (error) { throw Error(`${file}:${lineNumber}: ${error.message} (line length ${line.length})`); }
+    try { yield JSON.parse(pending); }
+    catch (error) { throw Error(`${file}:${lineNumber}: ${error.message} (line length ${pending.length})`); }
   }
 }
 
