@@ -6,6 +6,9 @@ import {parseArgs} from 'node:util';
 const read=async p=>(await fs.readFile(p,'utf8')).trim().split(/\r?\n/).filter(Boolean).map(JSON.parse);
 const stem=id=>String(id).replace(/_\d+\.txt$/i,'').replace(/\.txt$/i,'');
 const hash=s=>createHash('sha256').update(s).digest('hex');
+const ndcg10=(ranked,gold)=>{const dcg=ranked.slice(0,10).reduce((sum,x,i)=>sum+(gold.has(stem(x.id))?1/Math.log2(i+2):0),0);const ideal=Array.from({length:Math.min(10,gold.size)},(_,i)=>1/Math.log2(i+2)).reduce((a,b)=>a+b,0);return ideal?dcg/ideal:null;};
+async function atomicJson(file,value){await fs.mkdir(path.dirname(path.resolve(file)),{recursive:true});const tmp=file+'.tmp-'+process.pid;await fs.writeFile(tmp,JSON.stringify(value,null,2)+'\n');await fs.rename(tmp,file);}
+
 const STOP=new Set('the and for with from that this which what when where would could should about into their there these those have has had were was are how why who whose does did not but can will its use using between among through given based such than more less most some each all any other been being over under also your you they them then only one two three find explain describe determine identify discuss evidence document relevant answer question'.split(' '));
 const terms=s=>[...new Set((String(s).toLowerCase().match(/[a-z]{3,}/g)||[]).filter(t=>!STOP.has(t)))];
 function synopsis(doc,max=1400){
@@ -49,6 +52,13 @@ export async function run({task='economics',data='data',queries=Array.from({leng
  const descriptions=docs.map(doc=>({doc,summary:synopsis(doc)}));
  const corpusIds=new Set(docs.map(d=>stem(d.id)));
  const rows=[];let calls=0;
+ const endpoint=process.env.DREX_ENDPOINT||'https://api.deepinfra.com/v1/systemone';
+ const local=['localhost','127.0.0.1'].includes(new URL(endpoint).hostname);
+ const cap=local?Infinity:requestCap;
+ const progress=out.replace(/\.json$/i,'')+'.progress.json';
+ const startedAll=Date.now();
+ const save=async(active=null)=>{const completed=rows.filter(r=>r.shortComplete&&r.ndcg10!==null);await atomicJson(progress,{task,queries,local,requestCap:local?null:requestCap,requests:calls,updatedAt:new Date().toISOString(),elapsedSeconds:Math.round((Date.now()-startedAll)/1000),completedQueries:completed.length,meanNdcg10:completed.length?completed.reduce((a,r)=>a+r.ndcg10,0)/completed.length:null,metric:'binary gold_ids nDCG@10, local diagnostic; not official BRIGHT score',rows,active});};
+
  for(const qi of queries){
   const ex=examples[qi];if(!ex)throw Error('Unknown query index '+qi);
   const queryTerms=terms(ex.query);
@@ -58,22 +68,25 @@ export async function run({task='economics',data='data',queries=Array.from({leng
   const controls=lexical.slice(0,negatives);
   const items=[...controls.map(item=>({...item,control:true})),...descriptions.map(item=>({...item,control:false}))];
   const scored=[];let pending=false;
+  const gold=new Set((ex.gold_ids||[]).map(stem));
   const started=performance.now();
   console.log('[Drex] Query '+qi+' | '+docs.length+' docs | '+Math.ceil(items.length/shortBatch)+' batches');
   for(let start=0;start<items.length;start+=shortBatch){
    const batch=items.slice(start,start+shortBatch);
    const tick=performance.now();
-   const r=await request(shortPayload(ex.query,batch),data,calls<requestCap);calls+=r.calls;
+   const r=await request(shortPayload(ex.query,batch),data,calls<cap);calls+=r.calls;
    if(r.pending){pending=true;break;}
    batch.forEach((item,i)=>scored.push({...item,score:yesScore(r.data.answers?.['q'+i])}));
    const done=Math.min(start+batch.length,items.length);
+   const partial=scored.filter(x=>!x.control).sort((a,b)=>b.score-a.score||a.doc.id.localeCompare(b.doc.id));
+   await save({queryIndex:qi,scored:partial.length,totalDocuments:docs.length,complete:false,ranked:partial.map((x,i)=>({id:x.doc.id,rank:i+1,score:x.score})),batchesDone:Math.ceil(done/shortBatch),totalBatches:Math.ceil(items.length/shortBatch)});
    const elapsed=(performance.now()-started)/1000;
    const duration=(performance.now()-tick)/1000;
    const rate=done/Math.max(elapsed,0.001);
    const eta=(items.length-done)/Math.max(rate,0.001);
    console.log('[Drex] '+done+'/'+items.length+
      ' | '+(100*done/items.length).toFixed(1)+'%'+
-     ' | calls '+calls+'/'+requestCap+
+     ' | calls '+calls+'/'+(local?'unlimited':requestCap)+
      ' | '+(r.cached?'CACHE':'GPU')+
      ' | '+duration.toFixed(1)+'s'+
      ' | '+rate.toFixed(2)+' docs/s'+
@@ -91,12 +104,14 @@ export async function run({task='economics',data='data',queries=Array.from({leng
   const kept=new Set(retained.map(x=>x.doc.id));
   for(const item of candidates.slice(0,top>0?0:floor))if(!kept.has(item.doc.id)){retained.push(item);kept.add(item.doc.id);}
   retained.sort((a,b)=>b.score-a.score||a.doc.id.localeCompare(b.doc.id));
-  const gold=new Set((ex.gold_ids||[]).map(stem));
+  row.shortComplete=!pending&&row.shortScored===docs.length;
+  row.ndcg10=row.shortComplete?ndcg10(candidates.map(x=>({id:x.doc.id})),gold):null;
+  row.recallAt20=row.shortComplete&&row.goldInCorpus?candidates.slice(0,20).filter(x=>gold.has(stem(x.doc.id))).length/row.goldInCorpus:null;
   row.negativeCeiling=negativeCeiling;row.cutoff=cutoff;row.selectionMode=top>0?'top-'+top:'rejection';row.retained=retained.length;
   row.goldInCorpus=[...gold].filter(id=>corpusIds.has(id)).length;
   row.goldRetained=retained.filter(x=>gold.has(stem(x.doc.id))).length;
   row.shortRanked=candidates.map((x,i)=>({id:x.doc.id,rank:i+1,yes:x.score,retained:kept.has(x.doc.id),gold:gold.has(stem(x.doc.id))}));
-  if(pending||shortOnly){rows.push(row);await fs.writeFile(out,JSON.stringify({task,queries,requestCap,requests:calls,rows,note:'Short-stage diagnostic; full document ranking not run.'},null,2)+'\n');if(pending)break;continue;}
+  if(pending||shortOnly){rows.push(row);await save();await atomicJson(out,{task,queries,requestCap:local?null:requestCap,requests:calls,rows,meanNdcg10:rows.filter(r=>r.ndcg10!==null).length?rows.filter(r=>r.ndcg10!==null).reduce((a,r)=>a+r.ndcg10,0)/rows.filter(r=>r.ndcg10!==null).length:null,note:'Binary gold_ids nDCG@10 diagnostic, not official BRIGHT score.'});if(pending)break;continue;}
   // Full-document groups never discard a surviving document. On context errors, split
   // the group and enqueue both halves. Each survivor is evaluated when budget permits.
   const queue=[];for(let i=0;i<retained.length;i+=fullGroup)queue.push(retained.slice(i,i+fullGroup));
@@ -104,7 +119,7 @@ export async function run({task='economics',data='data',queries=Array.from({leng
    const group=queue.shift();
    const rPayload=fullPayload(ex.query,group);
    let r;
-   try{r=await request(rPayload,data,calls<requestCap);calls+=r.calls;}
+   try{r=await request(rPayload,data,calls<cap);calls+=r.calls;}
    catch(e){
     if(!e.contextExceeded||group.length===1)throw e;
     calls++;const half=Math.ceil(group.length/2);
@@ -135,7 +150,7 @@ export async function run({task='economics',data='data',queries=Array.from({leng
       const subset=pendingGroups.shift();
       if(subset.length===1){winners.push(subset[0]);continue;}
       let r;
-      try{r=await request(fullPayload(ex.query,subset),data,calls<requestCap);calls+=r.calls;}
+      try{r=await request(fullPayload(ex.query,subset),data,calls<cap);calls+=r.calls;}
       catch(e){
        if(!e.contextExceeded||subset.length===1)throw e;
        calls++;const mid=Math.ceil(subset.length/2);
@@ -160,12 +175,14 @@ export async function run({task='economics',data='data',queries=Array.from({leng
    if(!row.tournamentPending&&!row.tournamentStalled&&finalists.length===1){row.winner=finalists[0].doc.id;row.winnerGold=gold.has(stem(row.winner));}
   }
   rows.push(row);
+  await save();
   console.log(JSON.stringify({queryIndex:qi,negativeCeiling,cutoff,retained:row.retained,goldRetained:row.goldRetained,fullGroups:row.fullGroups.length,calls}));
   await fs.writeFile(out,JSON.stringify({task,queries,requestCap,requests:calls,rows,note:'Non-oracle query-relative negative calibration. Full documents are never truncated. Group probabilities are not globally comparable; this is a discovery/coverage diagnostic, not BRIGHT nDCG.'},null,2)+'\n');
   if(row.fullPending||row.tournamentPending||pending)break;
  }
  const report={task,queries,requestCap,requests:calls,rows,note:'Non-oracle query-relative negative calibration. Full documents are never truncated. Group probabilities are not globally comparable; this is a discovery/coverage diagnostic, not BRIGHT nDCG.'};
- await fs.writeFile(out,JSON.stringify(report,null,2)+'\n');return report;
+ report.meanNdcg10=rows.filter(r=>r.ndcg10!==null).length?rows.filter(r=>r.ndcg10!==null).reduce((a,r)=>a+r.ndcg10,0)/rows.filter(r=>r.ndcg10!==null).length:null;
+ await atomicJson(out,report);await save();return report;
 }
 async function main(){
  const {values:v}=parseArgs({options:{task:{type:'string',default:'economics'},data:{type:'string',default:'data'},queries:{type:'string',default:'0-19'},'short-batch':{type:'string',default:'12'},negatives:{type:'string',default:'6'},margin:{type:'string',default:'0.02'},floor:{type:'string',default:'12'},'full-group':{type:'string',default:'5'},'request-cap':{type:'string',default:'200'},'short-only':{type:'boolean',default:false},top:{type:'string',default:'20'},advance:{type:'string',default:'2'},out:{type:'string',default:'drex-rejection.json'}}});
