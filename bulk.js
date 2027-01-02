@@ -26,15 +26,16 @@ export function validateRows(rows,config,expected) {
   if (!Array.isArray(rows)||!rows.length||(expected!==undefined&&rows.length!==expected)) throw Error(`Unexpected ${config} row count: ${rows?.length}; expected ${expected??'nonempty'}`);
   const ids=new Set();
   for(const r of rows) {
-    if(r.id==null||(config==='documents'?typeof r.content!=='string':typeof r.query!=='string'||!Array.isArray(r.gold_ids)||!Array.isArray(r.excluded_ids)))throw Error(`Invalid ${config} row`);
+    if(r.id==null||((config==='documents'||config==='long_documents')?typeof r.content!=='string':typeof r.query!=='string'||!Array.isArray(r.gold_ids)||!Array.isArray(r.excluded_ids)))throw Error(`Invalid ${config} row`);
     const id=String(r.id); if(ids.has(id))throw Error(`Duplicate ${config} ID ${id}`);ids.add(id);
   }
 }
-export async function bulk(task,dir,{revision='main',fetcher=fetch,decode,log=console.log}={}) {
+export async function bulk(task,dir,{revision='main',fetcher=fetch,decode,log=console.log,configs=['documents','examples']}={}) {
   if(!/^[a-z_]+$/.test(task)||!/^[-a-zA-Z0-9_.]+$/.test(revision))throw Error('Invalid task/revision');
   await fs.mkdir(dir,{recursive:true});
   if(!decode){const {asyncBufferFromFile,parquetReadObjects}=await import('hyparquet'); const {compressors}=await import('hyparquet-compressors'); decode=async p=>parquetReadObjects({file:await asyncBufferFromFile(p),compressors});}
-  for(const config of ['documents','examples']){
+  if(!Array.isArray(configs)||!configs.length||configs.some(c=>!['documents','examples','long_documents'].includes(c)))throw Error('Invalid configs');
+  for(const config of configs){
     const output=path.join(dir,`${task}-${config}.jsonl`), raw=path.join(dir,`${task}-${config}.parquet`);
     const exists=async p=>fs.access(p).then(()=>true,()=>false);
     const url=`https://huggingface.co/datasets/xlangai/BRIGHT/resolve/${revision}/${config}/${task}-00000-of-00001.parquet`;
