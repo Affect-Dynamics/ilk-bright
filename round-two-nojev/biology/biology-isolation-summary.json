@@ -1,0 +1,125 @@
+{
+  "config": {
+    "task": "biology",
+    "corpusHash": "f8bf02b6af21160d1c2ecb1cdb2d219eabfcfd987007ce761532e65ffea7e1ef",
+    "queryHash": "eccaf0eeb70a9564b4c8e30013c1ea27a1be26d5e8389175610c430665c8be7d",
+    "replayHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "batch": 10,
+    "offline": true,
+    "blind": true,
+    "model": "jev-latest",
+    "base": "https://api.typesafe.ai/v1/systemone",
+    "audit": false,
+    "version": "0.4.1"
+  },
+  "queries": 101,
+  "arms": {
+    "bm25_100": {
+      "meanCandidates": 100,
+      "recall": 0.31630489972074133,
+      "oracle": 0.36853488115118627,
+      "addedGold": 0,
+      "rescued": 0,
+      "empty": 47,
+      "fallback": 0,
+      "ndcg10": 0.086301863234572,
+      "recall100": 0.31630489972074133,
+      "mrr100": 0.13445302708085008
+    },
+    "bm25_200": {
+      "meanCandidates": 200,
+      "recall": 0.38868367605991366,
+      "oracle": 0.4429692184090836,
+      "addedGold": 22,
+      "rescued": 7,
+      "empty": 40,
+      "fallback": 0,
+      "ndcg10": 0.086301863234572,
+      "recall100": 0.31630489972074133,
+      "mrr100": 0.13445302708085008
+    },
+    "lexical": {
+      "meanCandidates": 200,
+      "recall": 0.428050689684353,
+      "oracle": 0.4814512501402864,
+      "addedGold": 42,
+      "rescued": 11,
+      "empty": 36,
+      "fallback": 0,
+      "ndcg10": 0.09519056589884005,
+      "recall100": 0.29599940763307103,
+      "mrr100": 0.1489250483791463
+    },
+    "capability": {
+      "meanCandidates": 200,
+      "recall": 0.38868367605991366,
+      "oracle": 0.4429692184090836,
+      "addedGold": 22,
+      "rescued": 7,
+      "empty": 40,
+      "fallback": 10100,
+      "ndcg10": 0.086301863234572,
+      "recall100": 0.31630489972074133,
+      "mrr100": 0.13445302708085008
+    },
+    "facets": {
+      "meanCandidates": 200,
+      "recall": 0.4338262672421088,
+      "oracle": 0.48633925754413854,
+      "addedGold": 45,
+      "rescued": 11,
+      "empty": 36,
+      "fallback": 0,
+      "ndcg10": 0.09981240283447322,
+      "recall100": 0.32868113734450377,
+      "mrr100": 0.14520772359334147
+    },
+    "adaptive_facets": {
+      "meanCandidates": 200,
+      "recall": 0.4338262672421088,
+      "oracle": 0.48633925754413854,
+      "addedGold": 45,
+      "rescued": 11,
+      "empty": 36,
+      "fallback": 0,
+      "ndcg10": 0.09455173100184046,
+      "recall100": 0.31630489972074133,
+      "mrr100": 0.13818758214076723
+    },
+    "both": {
+      "meanCandidates": 200,
+      "recall": 0.428050689684353,
+      "oracle": 0.4814512501402864,
+      "addedGold": 42,
+      "rescued": 11,
+      "empty": 36,
+      "fallback": 0,
+      "ndcg10": 0.09519056589884005,
+      "recall100": 0.29599940763307103,
+      "mrr100": 0.1489250483791463
+    },
+    "allocation_90_10": {
+      "meanCandidates": 200,
+      "recall": 0.42854573918930355,
+      "oracle": 0.48177121176411014,
+      "addedGold": 42,
+      "rescued": 11,
+      "empty": 36,
+      "fallback": 1010,
+      "ndcg10": 0.09519056589884005,
+      "recall100": 0.29599940763307103,
+      "mrr100": 0.1489250483791463
+    }
+  },
+  "unique": {
+    "lexicalOnly": 43,
+    "capabilityOnly": 0,
+    "shared": 0,
+    "lexicalRescue": 12,
+    "capabilityRescue": 0
+  },
+  "posts": 0,
+  "questions": 0,
+  "meanMs": 262.04613366336645,
+  "meanUnion": 228.46534653465346
+}

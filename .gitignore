@@ -26,6 +26,7 @@ suite-blind/*/*
 isolation-*/
 *-pilot/
 *-heldout/
+isolate/
 
 # Large generated outputs
 *-report.json
