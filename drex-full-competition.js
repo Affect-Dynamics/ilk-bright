@@ -16,7 +16,7 @@ async function drex(payload,dir,allowed){
  if(!process.env.DEEPINFRA_TOKEN)throw Error('DEEPINFRA_TOKEN required');
  const res=await fetch('https://api.deepinfra.com/v1/systemone',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+process.env.DEEPINFRA_TOKEN},body:serialized,signal:AbortSignal.timeout(180000)});
  const body=await res.text();
- if(!res.ok)throw Error('Drex HTTP '+res.status+' (payload bytes '+Buffer.byteLength(serialized)+'): '+body.slice(0,1200));
+ if(!res.ok){const err=new Error('Drex HTTP '+res.status+' (payload bytes '+Buffer.byteLength(serialized)+'): '+body.slice(0,1200));err.status=res.status;err.contextExceeded=res.status===400&&/over the [\\d,]+-token limit|context.length|context window|too many tokens/i.test(body);throw err;}
  const response=JSON.parse(body);await fs.mkdir(path.dirname(file),{recursive:true});await fs.writeFile(file,JSON.stringify(response,null,2)+'\n');
  return {response,calls:1,cached:false};
 }
@@ -34,12 +34,27 @@ export async function run({task='economics',data='data',queries=[1,2,3],document
   const df=new Map(terms.map(t=>[t,documentTerms.reduce((n,ts)=>n+Number(ts.has(t)),0)]));
   const scored=parents.map((p,i)=>({doc:p,score:terms.reduce((n,t)=>n+(documentTerms[i].has(t)?Math.log(1+(parents.length+1)/(1+df.get(t))):0),0)}));
   scored.sort((a,b)=>b.score-a.score||a.doc.id.localeCompare(b.doc.id));
-  const selected=shuffle(scored.slice(0,documents),seed+qi*7919);
+  let selected=shuffle(scored.slice(0,documents),seed+qi*7919);
   const goldParentIds=new Set((example.gold_ids||[]).map(stem));
-  const candidates=Object.fromEntries(selected.map((s,i)=>['d'+i,'Document ID: '+s.doc.id+'\n\n'+s.doc.content]));
-  const payload={model:'nace-ai/drex-v2.0',state:{query:example.query,instructions:'Compare complete original documents. Choose the one containing the strongest evidence to resolve the query. Judge evidence, not just shared words.'},questions:{best:{type:'choice',instructions:'Which document is the strongest evidence source for the query?',criteria:candidates}}};
-  const response=await drex(payload,data,calls<requestCap);calls+=response.calls;
-  const row={queryIndex:qi,query:example.query,requestBytes:Buffer.byteLength(JSON.stringify(payload)),candidateCount:selected.length,goldParentsInCorpus:[...goldParentIds].filter(id=>parentById.has(id)).length,goldParentsInCandidates:selected.filter(s=>goldParentIds.has(stem(s.doc.id))).length,oracle:false,cacheHit:response.cached||false,documents:selected.map((s,i)=>({id:s.doc.id,reference:'d'+i,characters:s.doc.content.length,discoveryScore:s.score,goldParent:goldParentIds.has(stem(s.doc.id))}))};
+  const removed=[],attempts=[];
+  let payload,response;
+  while(selected.length){
+   const candidates=Object.fromEntries(selected.map((item,i)=>['d'+i,'Document ID: '+item.doc.id+'\\n\\n'+item.doc.content]));
+   payload={model:'nace-ai/drex-v2.0',state:{query:example.query,instructions:'Compare complete original documents. Choose the one containing the strongest evidence to resolve the query. Judge evidence, not just shared words.'},questions:{best:{type:'choice',instructions:'Which document is the strongest evidence source for the query?',criteria:candidates}}};
+   const bytes=Buffer.byteLength(JSON.stringify(payload));
+   if(calls>=requestCap){response={pending:true};break;}
+   try{response=await drex(payload,data,true);calls+=response.calls;attempts.push({documents:selected.length,requestBytes:bytes,status:'success'});break;}
+   catch(err){
+    calls++;attempts.push({documents:selected.length,requestBytes:bytes,status:err.status||'error',contextExceeded:!!err.contextExceeded});
+    if(!err.contextExceeded||selected.length===1)throw err;
+    // Drop the lowest discovery-ranked whole document, not the last shuffled position.
+    const weakest=selected.reduce((idx,item,i)=>item.score<selected[idx].score?i:idx,0);
+    const [drop]=selected.splice(weakest,1);
+    removed.push({id:drop.doc.id,characters:drop.doc.content.length,discoveryScore:drop.score});
+    console.warn('Drex context exceeded. Dropped whole document '+drop.doc.id+'; retrying with '+selected.length+' documents.');
+   }
+  }
+  const row={queryIndex:qi,query:example.query,requestBytes:Buffer.byteLength(JSON.stringify(payload)),candidateCount:selected.length,goldParentsInCorpus:[...goldParentIds].filter(id=>parentById.has(id)).length,goldParentsInCandidates:selected.filter(s=>goldParentIds.has(stem(s.doc.id))).length,oracle:false,cacheHit:response.cached||false,attempts,removedForContext:removed,documents:selected.map((s,i)=>({id:s.doc.id,reference:'d'+i,characters:s.doc.content.length,discoveryScore:s.score,goldParent:goldParentIds.has(stem(s.doc.id))}))};
   if(response.pending)row.pending=true;
   else{
    const answer=response.response.answers?.best;
