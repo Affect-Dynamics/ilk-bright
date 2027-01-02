@@ -1,0 +1,102 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {parseArgs} from 'node:util';
+import {pathToFileURL} from 'node:url';
+import {TASKS} from './bright.js';
+
+export const SIGNALS = {
+  markdownHeading: /^ {0,3}#{1,6}\s+\S/m,
+  setextHeading: /^\S[^\n]*\n(?:={3,}|-{3,})\s*$/m,
+  htmlHeading: /<h[1-6](?:\s[^>]*)?>/i,
+  markdownBold: /\*\*[^*\n]+\*\*|__[^_\n]+__/,
+  htmlEmphasis: /<(?:strong|b|em|i)(?:\s[^>]*)?>/i,
+  markdownLink: /\[[^\]\n]+\]\((?:[^()\n]|\([^()\n]*\))+\)/,
+  htmlLink: /<a\s[^>]*href\s*=/i,
+  markdownList: /^\s{0,3}(?:[-+*]|\d+[.)])\s+\S/m,
+  htmlList: /<(?:ul|ol|li)(?:\s[^>]*)?>/i,
+  fencedCode: /^\s*`{3,}|^\s*~{3,}/m,
+  htmlCode: /<(?:pre|code)(?:\s[^>]*)?>/i,
+  markdownTable: /^\s*\|?.+\|.+\n\s*\|?\s*:?-{3,}:?\s*\|/m,
+  htmlTable: /<table(?:\s[^>]*)?>/i,
+  blockquote: /^\s{0,3}>\s+\S/m,
+  latexMath: /\\\(|\\\[|\$\$|\\begin\{(?:equation|align|gather)\}/
+};
+
+export function auditDocument(content) {
+  if (typeof content !== 'string') throw Error('Document content must be a string');
+  return Object.fromEntries(Object.entries(SIGNALS).map(([name, pattern]) => [name, pattern.test(content)]));
+}
+
+export function summarizeDocuments(docs, {samplesPerSignal = 3} = {}) {
+  const counts = Object.fromEntries(Object.keys(SIGNALS).map(k => [k, 0]));
+  const examples = Object.fromEntries(Object.keys(SIGNALS).map(k => [k, []]));
+  let any = 0, chars = 0, empty = 0;
+  for (const doc of docs) {
+    if (doc?.id == null || typeof doc.content !== 'string') throw Error('Invalid document row');
+    const flags = auditDocument(doc.content);
+    chars += doc.content.length;
+    if (!doc.content.trim()) empty++;
+    if (Object.values(flags).some(Boolean)) any++;
+    for (const [key, found] of Object.entries(flags)) {
+      if (!found) continue;
+      counts[key]++;
+      if (examples[key].length < samplesPerSignal) examples[key].push(String(doc.id));
+    }
+  }
+  const total = docs.length;
+  return {documents: total, meanChars: total ? chars / total : 0, empty, anyStructure: any,
+    signals: Object.fromEntries(Object.keys(SIGNALS).map(k => [k, {
+      documents: counts[k], fraction: total ? counts[k] / total : 0, sampleIds: examples[k]
+    }]))};
+}
+
+async function* jsonl(file) {
+  const {createReadStream} = await import('node:fs');
+  const {createInterface} = await import('node:readline');
+  const rl = createInterface({input: createReadStream(file, {encoding: 'utf8'}), crlfDelay: Infinity});
+  for await (const line of rl) if (line.trim()) yield JSON.parse(line);
+}
+
+async function auditFile(file) {
+  const counts = Object.fromEntries(Object.keys(SIGNALS).map(k => [k, 0]));
+  const examples = Object.fromEntries(Object.keys(SIGNALS).map(k => [k, []]));
+  let total = 0, chars = 0, empty = 0, any = 0;
+  for await (const doc of jsonl(file)) {
+    if (doc?.id == null || typeof doc.content !== 'string') throw Error('Invalid document row in ' + file);
+    total++; chars += doc.content.length;
+    if (!doc.content.trim()) empty++;
+    const flags = auditDocument(doc.content);
+    if (Object.values(flags).some(Boolean)) any++;
+    for (const [key, found] of Object.entries(flags)) if (found) {
+      counts[key]++;
+      if (examples[key].length < 3) examples[key].push(String(doc.id));
+    }
+  }
+  return {documents: total, meanChars: total ? chars / total : 0, empty, anyStructure: any,
+    signals: Object.fromEntries(Object.keys(SIGNALS).map(k => [k, {
+      documents: counts[k], fraction: total ? counts[k] / total : 0, sampleIds: examples[k]
+    }]))};
+}
+
+async function main() {
+  const {values} = parseArgs({options: {
+    cache: {type: 'string', default: 'data'},
+    out: {type: 'string', default: 'structure-audit.json'},
+    tasks: {type: 'string'}
+  }});
+  const tasks = values.tasks ? values.tasks.split(',') : TASKS;
+  if (!tasks.length || new Set(tasks).size !== tasks.length || tasks.some(t => !TASKS.includes(t))) throw Error('Invalid tasks');
+  const datasets = {};
+  for (const task of tasks) {
+    const file = path.join(values.cache, task + '-documents.jsonl');
+    try { await fs.access(file); } catch { throw Error('Missing ' + file + '. Run: node bulk.js --task ' + task + ' --cache ' + values.cache); }
+    datasets[task] = await auditFile(file);
+    console.log(task, datasets[task].documents, 'documents;', datasets[task].anyStructure, 'with detected structure');
+  }
+  const report = {schemaVersion: 1, methodology: 'Regex-based prevalence audit; signals may include false positives; no relevance labels or model calls.', datasets};
+  await fs.writeFile(values.out, JSON.stringify(report, null, 2) + '\n');
+  console.log('Wrote', values.out);
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href)
+  main().catch(e => {console.error(e.message); process.exitCode = 1;});
